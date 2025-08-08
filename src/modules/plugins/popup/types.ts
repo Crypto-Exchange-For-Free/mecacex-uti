@@ -1,0 +1,32 @@
+export interface IPopup {
+    popupId: number;
+    type: string;
+    title: string;
+    body: string;
+    buttonText: string;
+    buttonUrl: string;
+    buttonEventType: string;
+    buttonMetadata: any;
+    startDate: string;
+    endDate: string;
+    imageUrl: string;
+    targetPages: string[];
+    targetDevices: string[];
+    targetCountries: string[];
+    targetUserGroups: string[];
+    targetLoginStatus: any[];
+    closeAfter: any;
+    closeOnEsc: number;
+    showOnLoad: number;
+    showOnClick: number;
+    showOnScroll: number;
+    showAfterDelay: any;
+    doNotShowAgain: number;
+    showOnTimeSpent: any;
+    showOnExitIntent: number;
+    closeOnOverlayClick: number;
+    status: string;
+    createdAt: string;
+    updatedAt: string;
+    active: boolean;
+}

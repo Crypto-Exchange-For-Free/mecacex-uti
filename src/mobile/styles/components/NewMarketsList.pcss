@@ -1,0 +1,229 @@
+.td-mobile-cpn-market-list {
+	--market-increase-btn-color: #20b26c;
+	--market-decrease-btn-color: #df5f67;
+	--star-favorite-color: rgba(51, 55, 69, 1);
+
+	table {
+		width: 100%;
+
+		thead {
+			tr {
+				th {
+					&:last-child {
+    					width: 6.75rem;
+
+						> div {
+							margin: 0;
+						}
+					}
+				}
+			}
+		}
+	}
+
+	&__body {
+		background-color: var(--secondary-background-color);
+		border-radius: var(--mobile-border-radius-small-size);
+		box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.15);
+		margin: 10px 15px;
+		padding: 15px 10px;
+		padding-bottom: 5px;
+
+		&__selection {
+			border-bottom: 1px solid var(--muted-background-color);
+			display: flex;
+			flex-direction: row;
+
+			&__desc {
+				color: var(--muted-background-color);
+				flex-grow: 0;
+				flex-shrink: 0;
+				font-size: var(--fs-text);
+				font-weight: 400;
+				line-height: 16, 5px;
+				padding-right: 45px;
+				width: 100px;
+			}
+
+			&__box {
+				display: flex;
+				flex-direction: row;
+				flex-grow: 8;
+				justify-content: space-between;
+				overflow-x: scroll;
+				padding-bottom: 15px;
+				width: max-content;
+
+				&::-webkit-scrollbar {
+					display: none;
+				}
+
+				&__item {
+					color: var(--muted-background-color);
+					font-size: var(--fs-text);
+					font-weight: 500;
+					line-height: 16.4px;
+					min-width: 50px;
+					position: relative;
+					text-align: center;
+
+					&--active {
+						color: #fff;
+						position: relative;
+
+						&::before {
+							border-bottom: 2px solid #2fb67e;
+							box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.15);
+							content: '';
+							left: 50%;
+							position: absolute;
+							top: 30px;
+							transform: translateX(-50%);
+							width: 100%;
+						}
+					}
+				}
+			}
+		}
+
+		&__info {
+			padding-top: 10px;
+
+			&__item {
+				color: var(--muted-background-color);
+				font-size: var(--fs-caption);
+				font-weight: 400;
+				line-height: 14px;
+				position: relative;
+
+				&__icon {
+					color: var(--muted-background-color);
+					font-size: var(--fs-caption);
+					padding-right: 10px;
+
+					&--active-up {
+						svg {
+							&:first-child {
+								color: #fff !important;
+							}
+						}
+					}
+
+					&--active-down {
+						svg {
+							&:last-child {
+								color: #fff !important;
+							}
+						}
+					}
+
+					&:first-child {
+						padding-right: 0;
+					}
+
+					&:last-child {
+						padding-right: 0;
+					}
+
+					svg {
+						&:last-child {
+							transform: translateY(-100%);
+						}
+					}
+				}
+			}
+		}
+
+		&__markets {
+			&__desc {
+				color: white;
+				font-size: var(--fs-text);
+				font-weight: 500;
+				line-height: 16, 4px;
+				padding-bottom: 5px;
+				padding-top: 5px;
+			}
+
+			&__item {
+				border-bottom: 1px solid var(--main-background-color);
+				cursor: pointer;
+				font-weight: 500;
+				height: 50px;
+				line-height: 1.1em;
+
+				&__start-favorites {
+					color: var(--star-favorite-color);
+				}
+
+				&__start-favorites--checked {
+					color: var(--primary-color);
+				}
+
+				&__pairs {
+					margin-left: 0.375em;
+
+					&__first {
+						color: white;
+						font-size: var(--fs-text);
+						font-weight: 700;
+					}
+
+					&__second {
+						color: var(--system-text-grey-color);
+						font-size: var(--fs-text);
+						font-weight: 400;
+						margin-left: 0.25rem;
+					}
+
+					&__margin,
+					&__vol {
+						color: var(--system-text-grey-color);
+						font-size: var(--fs-caption);
+						font-weight: 600;
+					}
+				}
+
+				&__price {
+					width: 90px;
+
+					&__volume-last,
+					&__volume {
+						font-size: var(--fs-caption);
+						font-weight: 600;
+					}
+
+					&__volume {
+						color: var(--system-text-white-color);
+					}
+
+					&__volume-last {
+						color: var(--system-text-grey-color);
+					}
+				}
+
+				&__btn {
+					border-radius: 3px !important;
+
+					button {
+						align-items: center;
+						background-color: var(--market-increase-btn-color) !important;
+						color: black;
+						display: flex;
+						font-size: var(--fs-text) !important;
+						font-weight: bold;
+						height: 30px;
+						justify-content: center;
+						width: 5.5rem;
+					}
+
+					&--false {
+						button {
+							background-color: var(--market-decrease-btn-color) !important;
+							color: black;
+						}
+					}
+				}
+			}
+		}
+	}
+}

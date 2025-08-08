@@ -1,0 +1,75 @@
+.two-factor-form {
+	--two-factor-bg: #2c2d3a;
+	--message-color: #c3c3c3;
+	--border-from-color: #293b3f;
+
+	align-items: center;
+	background-color: var(--two-factor-bg);
+	border-radius: 15px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 350px;
+	padding-bottom: 40px;
+	position: relative;
+	width: 400px;
+
+	.border-custom {
+		border-bottom: 2px solid var(--main-color);
+		border-bottom-left-radius: 15px;
+		border-bottom-right-radius: 15px;
+		border-left: 2px solid var(--main-color);
+		border-right: 2px solid var(--main-color);
+		bottom: 0;
+		height: 12px;
+		position: absolute;
+		width: 100%;
+	}
+
+	&::before {
+		background: linear-gradient(to bottom, var(--border-from-color), var(--main-color));
+		bottom: 10px;
+		content: '';
+		height: 13%;
+		left: 0;
+		position: absolute;
+		width: 2px;
+	}
+
+	&::after {
+		background: linear-gradient(to bottom, var(--border-from-color), var(--main-color));
+		bottom: 10px;
+		content: '';
+		height: 13%;
+		position: absolute;
+		right: 0;
+		width: 2px;
+	}
+
+	.close-icon {
+		cursor: pointer;
+		font-size: 24px;
+		position: absolute;
+		right: 10px;
+		top: 10px;
+
+		&:hover {
+			opacity: 0.9;
+		}
+	}
+
+	&_text {
+		text-align: center;
+
+		h4 {
+			color: var(--main-color);
+			font-size: 25px;
+			font-weight: 400;
+		}
+
+		p {
+			color: var(--message-color);
+			font-size: 13px;
+		}
+	}
+}

@@ -1,0 +1,8 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+{"ieo_id":1,"name":"BlockCoin","price":"0.25","bonus":"5%","softcap":"10000000","usage":"Blockcoin is a TRC-20 Token designed to be used as a utility payment coin. Blockcoin also supports Metaverse, NFTs, DeFi","tech":"BlockCoin is based on Tron's TRC-20 token architecture","date":"2022-04-1 07:49:22","homepage":"https://blockcoin.co.in","bonus_lockup":"100","whitepaper":"https://blockcoin.co.in/wp-content/uploads/2022/02/BKC-Whitepaper.pdf","hardcap":"30000000","sns":[]}

@@ -1,0 +1,8 @@
+HTTP/2 200 
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Headers: *
+
+[{"id":"usdt-bep20","parent_id":"usdt","blockchain_key":"bsc-main","deposit_enabled":1,"withdrawal_enabled":1,"type":"coin"},{"id":"usdt-trc20","parent_id":"usdt","blockchain_key":"trx-main","deposit_enabled":1,"withdrawal_enabled":1,"type":"coin"}]

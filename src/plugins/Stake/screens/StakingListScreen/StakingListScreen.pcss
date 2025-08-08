@@ -1,0 +1,134 @@
+.desktop-staking-list-screen {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 1rem;
+	margin-top: 1rem;
+	max-height: 100%;
+	padding: 0 10%;
+
+	&__header {
+		margin-bottom: 2rem;
+
+		/* margin: 2rem 0; */
+		margin-top: 2rem;
+
+		&__search {
+			background: var(--main-background-color);
+			border: none;
+			border-radius: 30px;
+			box-sizing: border-box;
+			display: flex;
+			height: 45px;
+			margin-right: 2.5em;
+			position: relative;
+			width: 45%;
+
+			input {
+				background: var(--main-background-color);
+				border: none;
+				border-radius: 50px;
+				color: rgb(var(--rgb-primary-text-color));
+				font-size: 16px;
+				height: 100%;
+				outline: none;
+				padding-left: 2rem;
+				width: 80%;
+			}
+
+			.icon-search {
+				width: 20%;
+			}
+
+			::placeholder {
+				color: rgb(var(--rgb-input-background-color));
+			}
+
+			svg {
+				position: absolute;
+				right: 5%;
+				top: 30%;
+			}
+		}
+
+		.check-box {
+			color: rgb(var(--rgb-silver-28));
+			font-style: normal;
+			font-weight: 600;
+			letter-spacing: 0;
+			line-height: 23px;
+		}
+
+		&__buttons {
+			background: rgb(var(--rgb-body-background-color));
+			border: 1px solid var(--main-color);
+			border-radius: 30px;
+			box-sizing: border-box;
+			display: flex;
+			flex-direction: row;
+			width: 60%;
+
+			&-btn {
+				align-items: center;
+				background-color: transparent;
+				border: none;
+				box-sizing: border-box;
+				color: var(--system-text-white-color, #000);
+				display: flex;
+				font-size: 17px;
+				font-weight: normal;
+				justify-content: center;
+				line-height: 20px;
+				margin: 0;
+				min-height: 45px;
+				outline: none;
+				padding: 3px 7px;
+				text-align: center;
+				transition: ease-in-out 0.1s;
+				width: 25%;
+
+				&:not(:first-child) {
+					border-left: 1px solid rgba(196, 196, 196, 0.28);
+				}
+			}
+
+			&__all {
+				background: var(--main-color);
+				border-bottom-left-radius: 30px;
+				border-top-left-radius: 30px;
+				color: var(--system-text-white-color, #fff);
+			}
+
+			&__upcoming {
+				background: #e06211;
+				color: var(--system-text-white-color, #fff);
+			}
+
+			&__running {
+				background: #2fb67e;
+				color: var(--system-text-white-color, #fff);
+			}
+
+			&__ended {
+				background-color: #bd3421;
+				border-bottom-right-radius: 30px;
+				border-top-right-radius: 30px;
+				color: var(--system-text-white-color, #fff);
+			}
+		}
+	}
+
+	&__body {
+		position: relative;
+
+		&-loading {
+			display: grid;
+			height: 200px;
+			left: 0;
+			margin-top: 50px;
+			place-items: center;
+			position: absolute;
+			top: 20px;
+			width: 100%;
+		}
+	}
+}

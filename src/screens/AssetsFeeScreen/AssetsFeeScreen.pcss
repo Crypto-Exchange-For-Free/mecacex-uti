@@ -1,0 +1,435 @@
+#assets-fee-body {
+	--asset-fee-bg-color: #171923;
+	--asset-fee-border-color: #727b8f;
+
+	background: var(--asset-fee-bg-color);
+	border-bottom-left-radius: 20px;
+	border-bottom-right-radius: 20px;
+	margin-bottom: 50px;
+	padding: 0 2rem 2rem 2rem;
+	width: 80%;
+
+	.assets-fee-body__title {
+		display: flex;
+		font-size: 14px;
+		font-style: normal;
+		font-weight: 600;
+		justify-content: center;
+		line-height: 21px;
+		margin-bottom: 1.6rem;
+	}
+
+	.assets-fee-body__description {
+		color: #fff;
+		font-size: 14px;
+		font-style: normal;
+		font-weight: normal;
+		line-height: 21px;
+	}
+
+	.withdrawLimit__fee__deposit {
+		border-radius: 4px;
+		padding: 12px 18px;
+
+		&__title {
+			color: #ffff;
+			margin-bottom: 1rem;
+			text-align: center;
+		}
+
+		&__deposit {
+			color: #ffff;
+			font-size: 16px;
+			text-align: center;
+		}
+	}
+
+	.withdrawLimit__fee {
+		background-color: var(--header-order-tab-color);
+		border-radius: 4px;
+		padding: 12px 18px;
+
+		&__level {
+			margin-bottom: 1rem;
+			text-align: center;
+		}
+
+		&__limit {
+			color: #ffff;
+			font-size: 16px;
+			text-align: center;
+		}
+	}
+
+	#assets-fee-table {
+		table {
+			border-spacing: 0;
+			position: relative;
+			width: 100%;
+
+			th,
+			td {
+				background-color: transparent !important;
+				color: #fff;
+				cursor: pointer;
+				margin: 0;
+				padding-left: 0;
+				text-align: left !important;
+				transition: all 0.2s;
+			}
+
+			th {
+				font-size: var(--fs-caption);
+			}
+
+			td {
+				font-size: var(--fs-body);
+			}
+
+			th {
+				background-color: var(--profile-header-background-color);
+				border-bottom: 1px solid var(--asset-fee-border-color);
+				color: var(--asset-fee-border-color);
+				padding: 20px 0 10px 0;
+
+				&:first-child {
+					border-top-left-radius: 10px;
+					overflow: hidden;
+				}
+
+				&:last-child {
+					border-top-right-radius: 10px;
+					overflow: hidden;
+				}
+			}
+
+			tr {
+				border-bottom: 1px solid var(--asset-fee-border-color) !important;
+			}
+
+			th:not(:first-child) {
+				text-align: center;
+			}
+
+			tr td:not(:first-child) {
+				text-align: center;
+			}
+
+			tr:hover td {
+				background-color: rgb(71 66 47 / 51%);
+				color: #fff;
+			}
+		}
+
+		.pagination {
+			display: flex;
+			font-size: 1.3rem;
+			justify-content: space-between;
+			margin-top: 10px;
+
+			.pagination-page_number,
+			.pagination-page_select {
+				color: #fff;
+
+				select,
+				input {
+					background-color: var(--main-background-color);
+					border: 1px solid #5d76b5;
+					border-radius: 2px;
+					color: #fff;
+					font-size: 1.3rem;
+					font-size: 1rem;
+					outline: none;
+					padding: 0.3rem 0.5rem 0.3rem 0.5rem;
+					padding: 0.5rem;
+					-webkit-transition: width 0.4s ease-in-out;
+					transition: all 0.2s ease-in-out;
+					width: 200px;
+
+					/* When the input field gets focus, change its width to 100% */
+					:focus {
+						border: 1px solid #9aa9d1;
+						width: 200px;
+					}
+				}
+			}
+
+			.pagination-button-box {
+				button {
+					background-color: rgb(var(--rgb-body-background-color));
+					border: none;
+					border-radius: 5px;
+					color: #fff;
+					cursor: pointer;
+					height: 40px;
+					margin-right: 5px;
+					outline: none;
+					transition: ease-in-out 0.3s;
+					width: 40px;
+				}
+
+				.disabled {
+					background-color: var(--main-background-color);
+					color: #49619e;
+					cursor: not-allowed;
+				}
+			}
+		}
+
+		.empty {
+			background-color: var(--main-background-color);
+			height: 200px;
+			left: 0;
+			padding: 50px 0;
+			position: absolute;
+			top: 35px;
+			width: 100%;
+		}
+	}
+}
+
+.ant-image {
+	width: 100%;
+}
+
+@media screen and (min-width: 1066px) and (max-width: 1200px) {
+	#assets-fee-body,
+	.assets-fee_header,
+	.assets-fee_table-header {
+		width: 90% !important;
+	}
+}
+
+@media screen and (max-width: 1065px) {
+	#assets-fee-body,
+	.assets-fee_header,
+	.assets-fee_table-header {
+		border-radius: 0 !important;
+		width: 100% !important;
+	}
+}
+
+#assets-fee-loading-spinner {
+	.loading-spin {
+		content: '';
+		height: 100%;
+		left: 0;
+		position: absolute;
+		top: 0;
+		width: 100%;
+	}
+}
+
+.assets-fee_header {
+	--asset-fee-bg-color: #171923;
+	--asset-fee-border-color: #727b8f;
+	--asset-fee-header-spot-color: linear-gradient(to right, #2d2b3a, #1a322c);
+	--asset-fee-header-futures-color: linear-gradient(to right, #2d2b3a, #5a4417);
+	--asset-fee-header-spot-tag-color: linear-gradient(to right, #3acc8a, #1e5b40);
+	--asset-fee-header-futures-tag-color: linear-gradient(to right, #face55, #ffc033);
+
+	background: var(--asset-fee-bg-color);
+	border-radius: 20px;
+	margin-bottom: 25px;
+	margin-top: -6rem;
+	padding: 1.6rem;
+	position: sticky;
+	position: -webkit-sticky; /* Safari */
+	width: 80%;
+
+	&_login-text {
+		color: #c3c3c3;
+		display: flex;
+		font-size: 14px;
+		font-weight: 200;
+		gap: 6px;
+		justify-content: center;
+		text-align: center;
+
+		a {
+			color: var(--yellow);
+			font-weight: 500;
+		}
+	}
+
+	&_cards {
+		display: flex;
+		gap: 12px;
+
+		.ant-card {
+			background: var(--asset-fee-bg-color);
+			border: 1px solid var(--asset-fee-border-color);
+			border-radius: 20px;
+
+			.ant-card-head {
+				align-items: center;
+				border-bottom: 1px solid #36434c;
+				border-top-left-radius: 20px;
+				border-top-right-radius: 20px;
+				display: flex;
+				font-size: 36px;
+				height: 35%;
+				justify-content: center;
+
+				&-title {
+					font-size: var(--fs-heading);
+				}
+			}
+
+			&.spot {
+				.ant-card-head {
+					background: var(--asset-fee-header-spot-color);
+				}
+
+				.ant-card-head::after {
+					background: var(--asset-fee-header-spot-tag-color);
+					background-color: red;
+					border-bottom-left-radius: 20px;
+					border-top-right-radius: 19px;
+					bottom: 0;
+					content: 'Enjoy 0 tranding fees';
+					font-size: 12px;
+					height: 1px;
+					position: absolute;
+					right: 0;
+					text-align: center;
+					top: 0;
+					width: 35%;
+				}
+			}
+
+			&.futures {
+				.ant-card-head::after {
+					background: var(--asset-fee-header-futures-tag-color);
+					background-color: red;
+					border-bottom-left-radius: 20px;
+					border-top-right-radius: 19px;
+					bottom: 0;
+					color: #000;
+					content: 'Enjoy the lowest tranding fees';
+					font-size: 12px;
+					height: 1px;
+					position: absolute;
+					right: 0;
+					text-align: center;
+					top: 0;
+					width: 40%;
+				}
+
+				.ant-card-head {
+					background: var(--asset-fee-header-futures-color);
+				}
+
+				.ant-card-body {
+					align-items: center;
+					color: var(--yellow);
+					display: flex;
+					font-size: 30px;
+					justify-content: center;
+					margin-top: 22px;
+				}
+			}
+		}
+	}
+}
+
+.assets-fee_table-header {
+	--asset-fee-bg-color: #171923;
+	--asset-fee-border-color: #727b8f;
+
+	align-items: center;
+	background-color: var(--asset-fee-bg-color);
+	border-bottom: 1px solid var(--asset-fee-border-color);
+	border-top-left-radius: 20px;
+	border-top-right-radius: 20px;
+	display: flex;
+	justify-content: space-between;
+	margin: auto;
+	padding: 20px 0;
+	width: 80%;
+
+	.table-header_title {
+		font-size: var(--fs-subtitle);
+	}
+
+	p {
+		color: var(--system-white-text-color, #ffff);
+		font-size: 20px;
+		font-size: 600;
+		margin-bottom: 0;
+		margin-left: 25px;
+	}
+
+	.search {
+		height: 40px;
+		margin-right: 25px;
+		position: relative;
+		width: 290px;
+
+		&-input {
+			background-color: transparent;
+			border: 1px solid var(--asset-fee-border-color);
+			border-radius: 20px;
+			box-sizing: border-box;
+			color: #fff;
+			font-size: var(--fs-component);
+			height: 100%;
+			left: 0;
+			outline: none;
+			padding-left: 20%;
+			position: absolute;
+			top: 0;
+			width: 100%;
+		}
+
+		&-icon {
+			left: 10%;
+			position: absolute;
+			top: 50%;
+			transform: translate(-50%, -50%);
+		}
+	}
+}
+
+.pagination {
+	display: inline-block;
+	margin-bottom: 0;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+
+.td-pg-wallet__pagination {
+	li {
+		border: none;
+		border-radius: 50%;
+		cursor: pointer;
+		display: inline-block;
+		font-size: 1.2rem;
+		height: 32px;
+		margin: 0 5px;
+		outline: none;
+		text-align: center;
+		width: 32px;
+		width: 32px;
+
+		a {
+			padding: 0.5rem;
+		}
+	}
+
+	.next,
+	.previous {
+		background-color: transparent !important;
+		color: var(--paginate-tab-next-prev-color) !important;
+		font-size: 1.4rem !important;
+	}
+
+	.active {
+		background-color: var(--yellow) !important;
+		color: var(--system-text-white-color) !important;
+	}
+
+	.disabled {
+		cursor: default;
+	}
+}

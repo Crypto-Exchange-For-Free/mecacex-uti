@@ -1,0 +1,8 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+{"id":3,"host_uid":"ID57BA7A5C0B","image_link":"https://i.imgur.com/GoqoFzo.png","description":"nsaGOLD","currency_id":"nsagold","currency_available":["btc","bnb","eth","trx","usdt","busd"],"total_ieo":"10000000000.000000000000000000","remains":"9873622000.000000000000000000","price":"0.000050000000000000","min_buy":"10000000.000000000000000000","start_date":"2022-01-03T00:00:00.000Z","end_date":"2022-01-15T00:00:00.000Z","bonus":"5%","social":null,"uniswap_link":null,"type":"ongoing","allBonus":[{"id":6,"ieo_id":3,"from":"20000001.000000000000000000","to":"100000000.000000000000000000","bonus":"0.100000000000000000"},{"id":5,"ieo_id":3,"from":"10000000.000000000000000000","to":"20000000.000000000000000000","bonus":"0.050000000000000000"}],"progress":98.73622}

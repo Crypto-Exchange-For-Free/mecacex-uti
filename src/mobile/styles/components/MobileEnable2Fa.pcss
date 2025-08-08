@@ -1,0 +1,333 @@
+.mobile-profile-two-factor-auth-new {
+	display: block;
+	margin: 0 auto;
+	width: 100%;
+
+	&__header {
+		border-bottom: 2px solid var(--system-yellow);
+		color: var(--primary-text-color);
+		font-size: calc(var(--gap) * 2.33);
+		font-style: normal;
+		height: calc(var(--gap) * 9.66);
+		line-height: calc(var(--gap) * 9.66);
+		text-transform: uppercase;
+
+		img {
+			cursor: pointer;
+		}
+	}
+
+	&__box-input {
+		input {
+			background-color: #17171a;
+			border: none;
+			border-radius: 10px;
+			height: 50px;
+			outline: none;
+			padding: 0 10px;
+			width: 100%;
+		}
+
+		p {
+			color: #868e9b;
+			font-size: 12px;
+		}
+	}
+
+	&__2fa-guide {
+		font-size: 12px;
+		margin-top: 10px;
+
+		p {
+			margin-bottom: 3px;
+		}
+
+		a {
+			color: #868e9b;
+			text-decoration: underline;
+		}
+	}
+
+	&__copyablefield {
+		display: flex;
+		justify-content: space-between;
+		position: relative;
+		width: 100%;
+
+		&__container {
+			position: relative;
+			width: 100%;
+
+			legend {
+				font-size: 1em;
+				left: 5%;
+				line-height: 1.375em;
+				padding: 0 3px;
+				position: absolute;
+				top: -10px;
+				width: auto;
+				z-index: 5;
+			}
+
+			&__box-copy {
+				width: 100%;
+
+				&__text {
+					background-color: #333745;
+					border-radius: 5px;
+					box-sizing: border-box;
+					font-size: 0.8rem;
+					margin-top: 0;
+					padding: 1.2rem;
+
+					input {
+						background-color: inherit;
+						border-style: hidden;
+						color: #fff;
+						font-size: 1em;
+						font-weight: 600;
+						line-height: 1.375em;
+						overflow: hidden;
+						text-overflow: ellipsis;
+						white-space: nowrap;
+						width: 90%;
+
+						&:focus {
+							outline: none;
+						}
+					}
+				}
+
+				&__btn {
+					position: absolute;
+					right: 10px;
+					top: 18%;
+
+					img {
+						width: 34px !important;
+					}
+				}
+			}
+
+			&:focus-within {
+				legend {
+					color: var(--main-color);
+				}
+			}
+		}
+
+		fieldset {
+			background: inherit;
+			border-radius: calc(var(--gap) * 0.66);
+			flex-grow: 1;
+			overflow: hidden;
+			position: relative;
+			width: 100%;
+
+			.cr-copyable-text-field {
+				padding: calc(var(--gap) * 0.83) calc(var(--gap) * 0.83) calc(var(--gap) * 0.83) var(--gap);
+
+				.input-group {
+					display: flex;
+					flex-direction: row;
+					justify-content: space-between;
+
+					.custom-input {
+						width: 70%;
+
+						label {
+							margin-top: -18px;
+						}
+
+						div {
+							input {
+								border: 1px solid #566e96;
+								border-radius: 50px;
+								box-sizing: border-box;
+								font-size: 1rem;
+							}
+						}
+					}
+
+					.btn-primary {
+						background-color: var(--main-color);
+						border-radius: 0.3rem;
+					}
+				}
+			}
+
+			&:focus-within {
+				overflow: hidden;
+
+				legend {
+					color: var(--input-legend-color-active) !important;
+				}
+			}
+
+			.cr-deposit-crypto__copyable-title {
+				margin-top: calc(var(--gap) * -1.5);
+				position: absolute;
+				width: max-content;
+			}
+
+			.pg-copyable-text-field {
+				&__input {
+					border: none;
+					padding: calc(var(--gap) * 0.83) calc(var(--gap) * 0.83) calc(var(--gap) * 0.83) var(--gap) !important;
+
+					input {
+						border: 1px solid #566e96;
+						border-radius: 50px;
+						box-sizing: border-box;
+						color: var(--input-text-color);
+					}
+				}
+			}
+		}
+	}
+
+	&__body {
+		width: 100%;
+
+		fieldset {
+			border-radius: calc(var(--gap) * 0.6);
+			box-sizing: border-box;
+			color: var(--input-text-color);
+			height: calc(var(--gap) * 6.56);
+			margin: calc(var(--gap) * 2) 0;
+			max-width: 100%;
+			padding-left: 0;
+			width: 100%;
+
+			&:focus-within {
+				border-color: var(--input-border-color-active);
+				color: var(--input-text-color-active);
+			}
+
+			input {
+				background: transparent;
+				border: unset;
+				bottom: 0;
+				color: var(--input-text-color);
+				font-size: calc(var(--gap) * 2);
+				margin-top: calc(var(--gap) * 1.16);
+
+				&::placeholder {
+					color: var(--input-placeholder-color);
+				}
+			}
+		}
+
+		&--input {
+			padding: 0;
+			position: relative;
+			width: 100%;
+
+			.custom-input {
+				padding: 0;
+
+				.input-group {
+					padding: 0;
+
+					input {
+						border: 1px solid var(--mobile-input-border-color);
+						border-radius: 5px;
+						box-sizing: border-box;
+						font-size: 1rem;
+						margin-top: 0;
+						padding: 0;
+						padding-left: 0.625rem;
+					}
+				}
+			}
+		}
+
+		&--text {
+			align-items: center;
+			display: flex;
+			justify-content: center;
+			width: 100%;
+
+			&--last {
+				justify-content: center;
+
+				span {
+					font-size: calc(var(--font-size) * 3);
+				}
+			}
+
+			span {
+				font-size: calc(var(--font-size) * 3);
+			}
+
+			&--group {
+				align-items: center;
+				display: flex;
+				margin: calc(var(--gap) * 2) 0;
+
+				a {
+					color: rgba(var(--main-color));
+				}
+
+				span {
+					font-size: var(--font-size);
+				}
+			}
+
+			.text-title {
+				color: #fff;
+				font-size: 14px;
+			}
+		}
+
+		.mobile-profile-two-factor-auth-new__qr {
+			border-radius: 10px;
+			height: calc(var(--big-gap) * 2.66);
+		}
+
+		.cr-input {
+			width: 100%;
+
+			input {
+				color: var(--input-text-color);
+				font-size: var(--font-size);
+				text-align: left;
+				width: 100%;
+			}
+		}
+	}
+
+	&__form {
+		align-items: center;
+		background: transparent !important;
+		box-shadow: 0 10px 15px var(--shadow-color-level-2);
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+
+		.cr-copyable-text-field {
+			border: none;
+
+			input {
+				margin: 0;
+			}
+		}
+	}
+
+	&__error {
+		color: var(--system-red);
+	}
+
+	&__info {
+		color: var(--input-text-color);
+	}
+
+	.cr-copyable-text-field {
+		border-color: var(--input-border-color);
+
+		input {
+			color: var(--input-text-color);
+			font-size: var(--font-size);
+		}
+	}
+}

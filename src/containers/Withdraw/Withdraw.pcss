@@ -1,0 +1,204 @@
+.ant-modal-body {
+	background-color: var(--body-background-color);
+	color: #737f92;
+}
+
+.cr-withdraw__deep {
+	align-items: center;
+	display: flex;
+	justify-content: space-between;
+	margin-top: calc(var(--gap) * 1.5) !important;
+
+	&__info {
+		&__message {
+			color: var(--system-text-grey-color);
+			font-size: var(--fs-text);
+			font-weight: 400;
+		}
+
+		&__content {
+			font-size: var(--fs-component);
+			font-weight: 600;
+		}
+	}
+
+	&__button {
+		border-radius: 100px;
+		color: rgb(var(--rgb-body-profile-background-color)) !important;
+		font-size: var(--fs-text);
+		font-weight: 700;
+		height: 38px;
+		padding: 0 72px;
+	}
+}
+
+.withdrawNote {
+	--font-color: rgba(162, 167, 185, 1);
+
+	background-color: var(--body-background-color);
+	border-radius: 5px;
+	display: flex;
+	justify-content: flex-start;
+	left: 112%;
+	margin-top: 3em;
+	position: absolute;
+	top: -120px;
+	width: 81.5%;
+	z-index: 5;
+
+	&__right {
+		background-color: inherit;
+		border-radius: 5px;
+		color: var(--font-color);
+		flex-direction: column !important;
+		font-size: var(--fs-caption);
+		font-weight: 400;
+		justify-content: flex-start !important;
+		line-height: 23px;
+		line-height: 15px;
+		padding: 10px 10px 0 10px;
+	}
+}
+
+.cr-withdraw {
+	--label-font-color: rgba(134, 142, 155, 1);
+
+    &__all-button {
+        position: absolute;
+        top: 0;
+        right: 0;
+        padding: 10.5px 16px;
+        color: var(--main-color);
+
+        &::before {
+            content: "";
+            border-left: 1px solid var(--border-color);
+            margin-right: 10.5px;
+        }
+
+        &:hover {
+            cursor: pointer;
+
+        }
+    }
+
+    .custom-input {
+		> label {
+			display: none;
+		}
+
+		.input-group {
+			input.form-control {
+				appearance: none;
+				background: var(--secondary-background-color) !important;
+				border: none;
+				border: 1px solid var(--border-color);
+				border-radius: 10px;
+				font-size: var(--fs-text);
+				font-weight: 500;
+				height: 44px;
+
+				&::-webkit-outer-spin-button,
+				&::-webkit-inner-spin-button {
+					-webkit-appearance: none;
+					-moz-appearance: textfield;
+  					margin: 0;
+				}
+
+				&::placeholder {
+					color: var(--system-text-grey-color) !important;
+					font-size: var(--fs-caption);
+					font-weight: 400;
+				}
+			}
+		}
+	}
+
+	&__group {
+		&__code,
+		&__amount {
+			&__label {
+				align-items: flex-end;
+				color: var(--label-font-color);
+				display: flex;
+				font-size: var(--fs-text);
+				font-weight: 400;
+				justify-content: space-between;
+
+				&__right {
+					color: var(--system-text-grey-color);
+					font-size: var(--fs-caption);
+				}
+			}
+
+			&__info {
+				background-color: rgb(var(--rgb-body-profile-background-color));
+				border-radius: 0 0 10px 10px;
+				padding: 14px;
+
+				.cr-withdraw__summary-field {
+					margin: 0;
+					padding: 0;
+
+					> span.cr-summary-field-content,
+					> span.cr-summary-field-message {
+						color: var(--label-font-color);
+						font-size: var(--fs-text);
+						font-weight: 400;
+					}
+				}
+
+				& > div.cr-summary-field + div.cr-summary-field {
+					span {
+                        margin-top: 8px;
+                    }
+				}
+
+                &--warning {
+                    padding: 14px 13px;
+                    border: 1px solid var(--system-red);
+                    border-top: 0;
+                }
+			}
+		}
+
+        &__amount {
+            .custom-input {
+                .input-group {
+                    input.cr-withdraw__input {
+                        transition: 0ms;
+                        border-radius: 10px 10px 0 0;
+                        border-bottom: none;
+
+                        &--warning {
+                            border-color: var(--system-red);
+                        }
+                    }
+                }
+            }
+        }
+
+		&__address {
+			position: absolute;
+			margin-top: -116px;
+			width: 100%;
+
+            &--warning {
+                border-radius: 10px;
+                border: 1px solid var(--system-red);
+                margin: -1px;
+            }
+		}
+
+        &__code {
+            position: relative;
+            margin-top: 1.5rem;
+        }
+	}
+
+	.pg-beneficiaries {
+		&__title {
+			display: none;
+		}
+	}
+}

@@ -1,0 +1,108 @@
+.ReferralMobile-reward {
+    &__card {
+        padding: 16px;
+        border-bottom: 1px solid var(--beneficiaries-primary-0-1);
+        border-radius: 3px;
+        margin-top: 0.1rem;
+        display: flex;
+        align-items: center;
+        width: 100%;
+    }
+    &__ago {
+        color: #868e9b;
+        font-size: 12px;
+        font-family: Poppins;
+        font-weight: 400;
+        line-height: 15.18px;
+        word-wrap: break-word;
+    }
+    &__status {
+        background: rgba(58, 204, 138, 0.2);
+        padding: 7px 24px;
+        color: var(--primary);
+        max-height: 30px;
+        border-radius: 20px;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: var(--fs-text);
+        &--waiting {
+            background: rgba(23, 25, 35, 1);
+            color: rgba(134, 142, 155, 1);
+        }
+    }
+    &__row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        margin-bottom: 3px;
+        &--flexstart {
+            justify-content: flex-start;
+        }
+    }
+    &__number {
+        font-weight: 700;
+        font-style: italic;
+        font-size: 36px;
+        line-height: 24px;
+        text-align: center;
+        color: var(--primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    &__content {
+        display: flex;
+        align-items: center;
+        font-size: 0.7rem;
+        gap: 1rem;
+        width: 100%;
+    }
+    &__season {
+        color: white;
+        font-weight: 500;
+        font-size: 1rem;
+    }
+    &__warpper {
+        width: 100%;
+    }
+    &__amount {
+        padding: 2px 8px;
+        border-radius: 20px;
+        line-height: 17.71px;
+        font-weight: var(--font-weight-bold);
+        font-size: var(--fs-component);
+        color: var(--primary);
+        border: 1px solid var(--primary);
+    }
+    &__date {
+        padding: 3.5px 8px;
+        border-radius: 20px;
+        line-height: 17.71px;
+        font-weight: var(--font-weight-semibold);
+        font-size: var(--fs-component);
+        color: var(--white);
+    }
+
+    & > &__pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        list-style: none;
+        padding: 0;
+        font-size: var(--fs-text);
+    }
+    &__active {
+        background-color: var(--primary);
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100vh;
+        color: black;
+        font-weight: bold;
+    }
+}

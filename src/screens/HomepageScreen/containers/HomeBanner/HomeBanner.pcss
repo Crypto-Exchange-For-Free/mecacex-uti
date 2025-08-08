@@ -1,0 +1,98 @@
+.home-banner {
+    --header-title-input-placeholder-font-color: rgba(149, 149, 149, 1);
+
+    align-items: center;
+    display: flex;
+    padding-top: 5rem;
+
+    &__title {
+        &--heading {
+            color: var(--primary-text);
+            display: inline-block;
+            font-size: 50px;
+            font-weight: 600;
+            font-weight: 900;
+            margin-bottom: 0;
+        }
+
+        &--sub-title {
+            color: var(--system-text-grey-color);
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin: 1.2rem 0;
+        }
+
+        &__separator {
+            background-color: var(--main-color);
+            height: 6px;
+            margin: 50px 0;
+            width: 60%;
+        }
+    }
+
+    .register-wrapper {
+        background-color: var(--border-color);
+        border-radius: 100px;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 28px;
+        padding: 8px;
+
+        .register-input {
+            background-color: transparent;
+            border: none;
+            color: var(--system-text-white-color);
+            flex-grow: 1;
+            font-size: 16px;
+            font-weight: 400;
+            margin-left: 12px;
+            outline: none;
+
+            &::placeholder {
+                color: var(--header-title-input-placeholder-font-color);
+            }
+
+            &:focus {
+                border: none;
+                outline: none;
+            }
+        }
+
+        .btn-trade {
+            padding: 1rem 3rem;
+        }
+    }
+
+    .register-btn,
+    .btn-trade {
+        background-color: var(--primary);
+        border: none;
+        border-radius: 100px;
+        color: rgb(var(--rgb-subheader-background-color));
+        font-size: 18px;
+        font-weight: 700;
+        outline: none;
+        padding: 0.75rem 2rem;
+        transition: color 0.4s;
+
+        &:hover {
+            background-color: var(--password-strength-meter-strong);
+            box-shadow: 0 10px 20px rgb(7 125 117 / 23%);
+        }
+    }
+
+    &-logo {
+        &__icon {
+            transform: translateY(-4rem);
+            width: 100%;
+        }
+
+        &__gif {
+            position: absolute;
+            width: 41%;
+            top: 40%;
+            left: 44%;
+            transform: translate(-50%, -50%);
+        }
+    }
+}

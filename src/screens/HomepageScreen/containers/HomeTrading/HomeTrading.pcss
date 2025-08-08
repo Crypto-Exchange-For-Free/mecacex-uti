@@ -1,0 +1,226 @@
+.home-trading {
+    --tranding-oppotunity-background-color: rgba(32, 34, 43, 1);
+    --top-coin-top-row-color: rgba(24, 24, 27, 1);
+    --red-chart-color: rgba(223, 95, 103, 1);
+    --trade-button-background-color: rgba(58, 204, 138, 0.05);
+
+    margin-top: 32px;
+
+    &-title {
+        color: var(--system-text-white-color);
+        font-size: 40px;
+        font-weight: 600;
+        margin-bottom: 42px;
+        text-align: center;
+    }
+
+    &__body {
+        position: relative;
+
+        &__top-coin {
+            display: inline-block;
+            width: 59%;
+
+            &__table {
+                background-color: var(--tranding-oppotunity-background-color);
+                border-radius: 15px;
+                text-align: center;
+                width: 100%;
+
+                &__title {
+                    color: var(--system-text-white-color);
+                    font-size: 21px;
+                    font-weight: 700;
+                    padding: 23px 0 19px 34px;
+                    text-align: left;
+                    text-wrap: nowrap;
+                }
+
+                &__top-row {
+                    th {
+                        color: var(--system-text-white-color);
+                        font-size: 12px;
+                        font-weight: 400;
+                        padding-bottom: 11px;
+                        padding-top: 11px;
+                    }
+
+                    th:first-child {
+                        padding-left: 2vw;
+                        text-align: left;
+                        width: 35%;
+                    }
+
+                    th:last-child {
+                        padding-right: 3%;
+                        text-align: right;
+                    }
+                }
+
+                &__empty {
+                    td {
+                        padding: 16.5px 0;
+                        color: transparent;
+
+                        div {
+                            height: 37px;
+                        }
+                    }
+                }
+
+                &__row {
+                    color: var(--system-text-white-color);
+                    font-size: 16px;
+                    font-weight: 700;
+
+                    > * {
+                        padding: 16.5px 0;
+                    }
+
+                    &__coin-label {
+                        padding-left: 2vw;
+                        text-align: left;
+
+                        &__container {
+                            display: inline-block;
+                            height: 100%;
+                            margin-top: 3px;
+                        }
+
+                        &__tag,
+                        &__name {
+                            display: inline-block;
+                        }
+
+                        &__name {
+                            font-weight: 400;
+                            margin-top: 3px;
+                            opacity: 0.5;
+                        }
+
+                        * + * {
+                            margin-left: 10px;
+                        }
+                    }
+
+                    &__change {
+                        color: var(--main-color);
+                    }
+
+                    &__trade-button {
+                        background-color: var(--trade-button-background-color);
+                        border: none;
+                        border-radius: 5px;
+                        color: var(--main-color);
+                        font-size: 14px;
+                        font-weight: 600;
+                        margin-right: 4px;
+                        padding: 7px 10px;
+                    }
+                }
+            }
+        }
+
+        &__info {
+            background-color: var(--tranding-oppotunity-background-color);
+            border-radius: 15px;
+            display: inline-block;
+            margin-left: 2%;
+            position: absolute;
+            top: 0;
+            width: 39%;
+
+            &__title {
+                color: var(--system-text-white-color);
+                font-size: 21px;
+                font-weight: 700;
+                padding: 23px 0 19px 34px;
+                text-align: left;
+            }
+
+            &__table {
+                text-align: center;
+                width: 100%;
+
+                &__empty {
+                    td {
+                        padding: 13.3px 0;
+
+                        div {
+                            height: 38px;
+                        }
+                    }
+                }
+
+                &__row {
+                    color: var(--system-text-white-color);
+                    font-size: 16px;
+                    font-weight: 700;
+
+                    > * {
+                        padding: 13.3px 0;
+                    }
+
+                    &__coin-label {
+                        padding-left: 2vw;
+                        text-align: left;
+
+                        &__tag {
+                            display: inline-block;
+                            height: 100%;
+                            margin-top: 3px;
+                        }
+
+                        &__name {
+                            display: inline-block;
+                            font-weight: 400;
+                            margin-top: 3px;
+                            opacity: 0.5;
+                        }
+
+                        * + * {
+                            margin-left: 10px;
+                        }
+                    }
+
+                    &__change {
+                        color: var(--main-color);
+                        padding-right: 20px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width: 1212px) {
+    .home-trading__body__top-coin,
+    .home-trading__body__info {
+        &__table__row__coin-label {
+            .item-icon {
+                margin-top: -2rem;
+            }
+
+            &__container {
+                margin-left: 10px;
+                margin-top: -4px;
+            }
+
+            &__tag,
+            &__name {
+                display: block;
+                margin-left: 0;
+            }
+
+            &__name {
+                margin-top: -8px;
+            }
+        }
+    }
+
+    .home-trading__body__info {
+        &__title {
+            padding: 19px 0 15px 34px;
+        }
+    }
+}

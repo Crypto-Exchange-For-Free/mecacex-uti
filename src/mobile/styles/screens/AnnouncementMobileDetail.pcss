@@ -1,0 +1,84 @@
+.td-mobile__announcement__detail {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+    margin-bottom: 1rem;
+
+    .td-mobile__announcement__article {
+        border-radius: 8px;
+        height: 100%;
+        min-height: 700px;
+        &__header {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+			margin-top: 1rem;
+            text-decoration: none;
+        }
+        &__heading {
+            color: #fff;
+            font-size: var(--fs-title);
+            font-weight: bold;
+            line-height: 24px;
+            margin: 0;
+        }
+
+        &__tag {
+            display: flex;
+            flex-direction: row;
+			flex-wrap: wrap;
+            gap: 0.5rem;
+			margin-top: 1rem;
+            &__item {
+                font-weight: var(--font-weight-regular);
+                font-size: var(--fs-text);
+                text-align: center;
+				width: max-content;
+                border-radius: 5px;
+                padding: 5px 10px;
+                transition: all 0.3s ease;
+                background: rgba(var(--rgb-system-green), 0.05);
+                color: rgb(var(--rgb-primary-color));
+                padding: 5px 7px;
+                border: none;
+				display: flex;
+				align-items: center;
+				gap: 10px;
+            }
+        }
+
+        &__created {
+            color: #fff;
+            font-size: 10px;
+            line-height: 16px;
+        }
+
+        &__desc {
+            color: #fff;
+            font-size: 14px;
+            font-weight: 800;
+            line-height: 22px;
+            margin-top: 2rem;
+        }
+
+        &__body {
+            p {
+                color: #fff;
+                font-size: 14px;
+                line-height: 28px;
+            }
+
+            a {
+                color: var(--main-color);
+                font-size: 14px;
+                line-height: 28px;
+            }
+        }
+
+        .td-mobile__mecacex__team {
+            color: var(--main-color);
+            font-size: 14px;
+            line-height: 28px;
+        }
+    }
+}

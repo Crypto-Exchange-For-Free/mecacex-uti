@@ -1,0 +1,58 @@
+.td-pg-referral {
+    &__banner {
+        & > img {
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 100%;
+        }
+
+        &__title {
+            color: var(--system-text-white-color);
+            font-size: var(--fs-large-heading);
+            font-weight: var(--font-weight-bold);
+            margin-bottom: 30px;
+            max-width: 26vw;
+        }
+        
+        @media (max-width: 1440px) {
+            &__title {
+                max-width: 40vw;
+            }
+        }
+
+        &__guide {
+            display: flex;
+            gap: 20px;
+            max-width: 40vw;
+            text-align: center;
+
+            &__item {
+                align-items: center;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+
+                &__title {
+                    color: var(--system-text-white-color);
+                    font-size: var(--fs-component);
+                    font-weight: var(--font-weight-bold);
+                    max-width: 126px;
+                }
+
+                &__description {
+                    color: var(--guide-item-text-font-color);
+                    max-width: 130px;
+                }
+
+                &__arrow {
+                    transform: translateY(-40%);
+                }
+            }
+        }
+    }
+
+    &--hightline {
+        color: var(--main-color);
+    }
+}

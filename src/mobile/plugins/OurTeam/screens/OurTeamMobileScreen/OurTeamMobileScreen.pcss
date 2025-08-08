@@ -1,0 +1,97 @@
+.our-team-mobile-screen {
+    margin: 0 12.5%;
+    padding: 24px 0;
+    text-align: center;
+
+    &__title {
+        &__content {
+            font-size: var(--fs-large-heading);
+            font-weight: 800;
+            color: var(--main-color);
+        }
+
+        &__subtitle {
+            margin-top: 16px;
+            font-weight: 600;
+            font-size: var(--fs-subtitle);
+            color: var(--system-text-white-color);
+            opacity: 0.5;
+        }
+    }
+
+    &__description {
+        margin-top: 36px;
+        color: var(--system-text-white-color);
+        font-size: var(--fs-component);
+        font-weight: 400;
+    }
+
+    &__list {
+        margin-top: 8px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+
+        &__item {
+            flex-basis: 77%;
+            margin-top: 32px;
+
+            &__avatar {
+                width: 300px;
+                border-radius: 15px;
+            }
+
+            &__name {
+                margin-top: 8px;
+                font-weight: 600;
+                font-size: var(--fs-subtitle);
+                color: var(--system-text-white-color);
+            }
+
+            &__position {
+                color: var(--system-text-grey-color);
+                font-size: var(--fs-component);
+                font-weight: 400;
+            }
+
+            &__social {
+                &--wrapper{
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                }
+                margin-top: 10px;
+                color: var(--system-text-white-color);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                transition: 0.2s ease;
+                display: flex;
+                justify-content: center;
+                border: 1px solid var(--main-color);
+                border-radius: 2px;
+                padding: 4px;
+
+                &:hover {
+                    transform: translate(1px, -1px);
+                    color: var(--system-text-black-color);
+                    cursor: pointer;
+                    text-decoration: none;
+                    background-color: var(--main-color);
+                    text-decoration: underline;
+                }
+
+                &__icon {
+                    height: 18px;
+                    width: 18px;
+                    margin-right: 6px;
+                }
+
+                &__id {
+                    font-size: var(--fs-component);
+                    font-weight: 400;
+                }
+            }
+        }
+    }
+}

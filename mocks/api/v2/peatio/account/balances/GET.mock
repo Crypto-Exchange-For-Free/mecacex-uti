@@ -1,0 +1,692 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+[
+  {
+    "currency":"busd1",
+    "balance":"10.12",
+    "locked":"0.1"
+  },
+  {
+    "currency":"btc",
+    "balance":"0.21026373",
+    "locked":"0.0",
+	"deposit_address": {
+		"currencies": [
+			"btc"
+		],
+		"address": "13jMYFRyCNFjU1M2Z1FzcwCbYri9b2Szd6",
+		"state": "active"
+	}
+  },
+  {
+    "currency":"eth",
+    "balance":"5.0",
+    "locked":"0.0",
+	"deposit_address": {
+		"currencies": [
+			"eth"
+		],
+		"address": "M2Z1FzcwCbYri9b2Szd613jMYFRyCNFjU1",
+		"state": "active"
+	}
+  },
+  {
+    "currency":"busd",
+    "balance":"5.0",
+    "locked":"0.0"
+  },
+  {
+    "currency":"ltc",
+    "balance":"6.0",
+    "locked":"0.0"
+  },
+  {
+    "currency":"xrp",
+    "balance":null,
+    "locked":"0.0"
+  },
+  {
+    "currency":"zar",
+    "balance":"1000.0",
+    "locked":"0.0"
+  },
+  {
+    "currency":"usd",
+    "balance":"1000.0",
+    "locked":"0.0"
+  },
+  {
+    "currency":"eur",
+    "balance":"1000.0",
+    "locked":"0.0"
+  },
+    {
+        "currency": "acc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "acg",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "ada",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "ada-bep20",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "alt",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "argy",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "avs",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "bbc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "bit",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "bitx",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "bkc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "bnb",
+        "balance": "199969.57702",
+        "locked": "30.4",
+  "deposit_address": {
+	"currencies": [
+		"dash"
+	],
+	"address": "XdTmB9dWEEGwRRWiRNAvLmkUgvdsCJfGzs",
+	"state": "active"
+	}
+    },
+    {
+        "currency": "btc",
+        "balance": "199999.4147713592513",
+        "locked": "0.5817095343",
+        "deposit_address": null
+    },
+    {
+        "currency": "btcs",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "btcz",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "btsc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "busd",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "busd-bep20",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": {
+			"currencies": [
+				"eth"
+			],
+			"address": "M2Z1FzcwCbYri9b2Szd613jMYFRyCNFjU1",
+			"state": "active"
+		}
+    },
+    {
+        "currency": "butk",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "cake",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "cart",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "cau",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "ccc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "clore",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "crnc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "cy",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "czceo",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "dash",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "doge",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "dyn",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "eac",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "efc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "elh",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "eth",
+        "balance": "199991.145017453237",
+        "locked": "8.845249723",
+        "deposit_address": null
+    },
+    {
+        "currency": "eth-bep20",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "evox",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "fec",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "flora",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "fnnc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "frens",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "fsc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "fyt",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "gec",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "gpn",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "grams",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "grlc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "hvq",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "iso",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "jr",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "jump",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "kcn",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "lcn",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "lnc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "lols",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "ltc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "ltrm",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "lvm",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "m",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "mbc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "mewc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "mnbtc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "mona",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "mtbc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "neox",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "nexa",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "nftx",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "novo",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "octa",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "ocv",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "pbug",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "pepew",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "phlox",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "qoge",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "qrk",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "rbl",
+        "balance": "0.0",
+        "locked": "0.0",
+     "deposit_address": {
+		"currencies": [
+			"eth"
+		],
+		"address": "M2Z1FzcwCbYri9b2Szd613jMYFRyCNFjU1",
+		"state": "active"
+	}
+    },
+    {
+        "currency": "rc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "rod",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "rtm",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "rvc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "rvn",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "rxd",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "satox",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "shares",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "shib",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "skydoge",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "smudge",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "soh",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "space",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "sugar",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "taft",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "tdc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "tom",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "trx",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "tusd",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "tusd-bep20",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "tzu",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "usdc",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "usdc-bep20",
+        "balance": "0.0",
+        "locked": "0.0",
+        "deposit_address": null
+    },
+    {
+        "currency": "usdt",
+        "balance": "189499.07428201178",
+        "locked": "10497.3172997159",
+        "deposit_address": null
+    },
+    {
+        "currency": "usdt-bep20",
+        "balance": "0.0",
+        "locked": "0.0",
+		"deposit_address": {
+		"currencies": [
+			"eth"
+		],
+		"address": "M2Z1FzcwCbYri9b2Szd613jMYFRyCNFjU1",
+		"state": "active"
+	}
+    }
+]

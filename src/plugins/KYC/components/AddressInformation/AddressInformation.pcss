@@ -1,0 +1,44 @@
+.address-information {
+	--kyc--title-text-color: rgba(195, 195, 195, 1);
+
+	&__form {
+		h2 {
+			color: var(--system-text-white-color);
+			font-size: var(--fs-title);
+			margin-bottom: 0 !important;
+		}
+
+		p {
+			color: var(--kyc--title-text-color);
+			font-size: var(--fs-component);
+			font-weight: 400;
+			margin-bottom: 20px !important;
+			margin-top: 10px;
+		}
+
+		.form-group {
+			display: flex;
+			flex-direction: column;
+			margin-bottom: 2rem;
+
+			.form-control {
+				background: transparent;
+				border: 1px solid var(--kyc-border-color);
+				border-radius: 30px;
+				color: #ffff;
+				font-size: 14px;
+				height: 45px;
+				padding: 0 20px;
+			}
+
+			input:-webkit-autofill,
+			input:-webkit-autofill:hover,
+			input:-webkit-autofill:focus {
+				border: 1px solid var(--kyc-border-color) !important;
+				-webkit-box-shadow: 0 0 0 1000px var(--new-verify-account-bg) inset !important;
+				-webkit-text-fill-color: var(--input-text-color) !important;
+				transition: background-color 5000s ease-in-out 0s !important;
+			}
+		}
+	}
+}

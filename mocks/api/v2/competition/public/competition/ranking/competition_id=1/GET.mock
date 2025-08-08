@@ -1,0 +1,31 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+[
+{
+	"id": 1,
+	"competition_id": "1",
+	"uid": "UID2323",
+	"email": "121@gmail.com",
+	"member_id": "1",
+	"rank": "1",
+	"volume": "100000",
+	"award": "2323",
+	"total_amount": "12121"
+},
+{
+	"id": 2,
+	"competition_id": "1",
+	"uid": "UID23234",
+	"email": "121@gmail.com",
+	"member_id": "2",
+	"rank": "9",
+	"volume": "9999",
+	"award": "2323",
+	"total_amount": "12121"
+}
+]

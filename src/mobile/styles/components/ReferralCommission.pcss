@@ -1,0 +1,110 @@
+.referralMobile-commission {
+    &__body {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        gap: 16px;
+        &:nth-child(1) {
+            margin-top: 16px;
+        }
+    }
+    &__title {
+        color: white;
+        font-size: var(--fs-title);
+        font-family: Inter;
+        font-weight: 700;
+        word-wrap: break-word;
+        margin: 20px 0;
+    }
+    &__card {
+        background-color: #171923;
+        border: 1px solid #232530;
+        border-radius: 3px;
+        margin-top: 0.1rem;
+        border-radius: 10px;
+        width: 100%;
+        &__container {
+            padding: 10px 14px;
+        }
+        &__status {
+            background: rgba(58, 204, 138, 0.2);
+            padding: 7px 24px;
+            color: var(--primary);
+            max-height: 30px;
+            border-radius: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: var(--fs-text);
+            &--waiting {
+                background: rgba(23, 25, 35, 1);
+                color: rgba(134, 142, 155, 1);
+            }
+        }
+        &__total {
+            color: black;
+            font-size: 14px;
+            font-family: Poppins;
+            font-weight: 600;
+            line-height: 17.71px;
+            word-wrap: break-word;
+        }
+        &__footer {
+            background-color: var(--primary);
+            font-weight: 600;
+            padding: 10px 14px;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+            color: #fff;
+            margin-top: 0.3rem;
+        }
+        &__id {
+            color: #fff;
+        }
+        &__email {
+            color: white;
+            font-size: 14px;
+            font-family: Poppins;
+            font-weight: 600;
+            line-height: 17.71px;
+            word-wrap: break-word;
+        }
+        &__date {
+            margin-top: 4px;
+            color: #868e9b;
+            font-size: 12px;
+            font-family: Poppins;
+            font-weight: 400;
+            line-height: 15.18px;
+            word-wrap: break-word;
+        }
+        &__row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.7rem;
+            color: var(--customization-text-contrast-color);
+        }
+    }
+    & > &__pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        list-style: none;
+        padding: 0;
+        font-size: var(--fs-text);
+    }
+    &__active {
+        background-color: var(--primary);
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100vh;
+        color: black;
+        font-weight: bold;
+    }
+}

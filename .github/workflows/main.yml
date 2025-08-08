@@ -1,0 +1,81 @@
+name: Build and Deploy
+
+on:
+    push:
+        branches:
+            - development
+
+env:
+    SERVER_NAME: 'DEV-server'
+    GITHUB_REPO_URL: 'github.com/Financex-exchange/mecacex.git'
+    REPO_NAME: 'mecacex-ui-jenkins-autobuild'
+    APP_PATH: '/home/${{ secrets.SSH_USER }}'
+    UI_PATH: '/home/${{ secrets.SSH_USER }}/mecacex-ui-jenkins-autobuild'
+    OPENDAX_PATH: '/home/${{ secrets.SSH_USER }}/opendax-new'
+
+jobs:
+    build-and-deploy:
+        runs-on: ubuntu-latest
+
+        steps:
+            - name: Checkout repository
+              uses: actions/checkout@v2
+
+            - name: Set up SSH
+              uses: webfactory/ssh-agent@v0.5.3
+              with:
+                  ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+
+            - name: Get commit hash
+              id: commit
+              run: echo "::set-output name=hash::$(git rev-parse --short HEAD)"
+
+            - name: Clone repository on server
+              run: |
+                  ssh -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SERVER_IP }} << 'EOF'
+                  cd "${{ env.APP_PATH }}" || exit
+                  if [ ! -d "${{ env.REPO_NAME }}" ]; then
+                    echo "Folder does not exist. Cloning repository..."
+                    git clone "ssh://git@${{ env.GITHUB_REPO_URL }}" "${{ env.REPO_NAME }}"
+                  else
+                    echo "Folder already exists. No need to clone."
+                  fi
+                  EOF
+
+            - name: Checkout to development branch
+              run: |
+                  ssh -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SERVER_IP }} << EOF
+                    cd "${{ env.UI_PATH }}" &&
+                    git checkout development
+                  EOF
+
+            - name: Pull latest changes
+              run: |
+                  ssh -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SERVER_IP }} << EOF
+                    cd "${{ env.UI_PATH }}" &&
+                    git pull origin development
+                  EOF
+
+            - name: Build docker image
+              run: |
+                  ssh -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SERVER_IP }} << EOF
+                    cd "${{ env.UI_PATH }}" &&
+                    docker build -t automation/ui-test:${{ steps.commit.outputs.hash }} .
+                  EOF
+
+            - name: Replace frontend tag in opendax
+              run: |
+                  ssh -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SERVER_IP }} << EOF
+                    cd "${{ env.OPENDAX_PATH }}" &&
+                    sed -i "s|frontend:.*|frontend: automation/ui-test:${{ steps.commit.outputs.hash }}|g" "${{ env.OPENDAX_PATH }}/config/app.yml" &&
+                    echo "Frontend tag replaced successfully!"
+                  EOF
+
+            - name: Restart opendax
+              run: |
+                  ssh -o StrictHostKeyChecking=no ${{ secrets.SSH_USER }}@${{ secrets.SERVER_IP }} << EOF
+                    cd "${{ env.OPENDAX_PATH }}"
+                    gem install bundler -v  2.4.22 &&
+                    bundle install &&
+                    rake render:config && rake service:frontend
+                  EOF

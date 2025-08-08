@@ -1,0 +1,101 @@
+.referral-mobile {
+    padding: 15px;
+    position: relative;
+
+    &__scrollButton {
+        position: fixed;
+        width: 160px;
+        bottom: 81px;
+        left: 75%;
+        transform: translateX(-50%);
+        padding: 7px 24px;
+        color: var(--primary);
+        max-height: 30px;
+        border-radius: 20px;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: var(--fs-text);
+        gap: 10px;
+        background-color: black; 
+        border: 1px solid var(--button-percentage-background-color-hover);
+        cursor: pointer;
+        opacity: 0;
+        animation: fadeIn 1s forwards 1s, slideIn 0.5s forwards, borderPulse 1s infinite;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transition: border-color 0.3s;
+        z-index: 10;
+
+        &:hover {
+            border-color: var(--primary);
+        }
+
+        &__icon {
+            font-size: 20px;
+            animation: iconPulse 1.5s infinite;
+        }
+    }
+
+    &__tabs {
+        &__title {
+            color: white;
+            font-size: var(--fs-title);
+            font-weight: 700;
+            word-wrap: break-word;
+            margin: 20px 0;
+        }
+        & > .td-tabs .td-tabs-nav-list {
+            flex: 1;
+            justify-content: space-between;
+        }
+        & > .app-tabs .td-tabs-tab {
+            padding: 8px 0px;
+        }
+        & > .app-tabs .td-tabs-tab-active {
+            color: var(--primary);
+        }
+    }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes iconPulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes borderPulse {
+    0%, 100% {
+        border-color: var(--button-percentage-background-color-hover);
+    }
+    50% {
+        border-color: var(--primary);
+    }
+}

@@ -1,0 +1,88 @@
+.referral {
+	padding: 4.0625rem 3.8%;
+}
+
+.td-pg-referral {
+	--guide-item-text-font-color: rgba(134, 142, 155, 1);
+	--rank-box-background-color: rgba(51, 54, 69, 1);
+	--rank-box-font-color: rgba(134, 142, 155, 1);
+	--rank-box-stat-background-color: rgba(58, 204, 138, 0.15);
+
+	overflow-x: hidden;
+	padding-bottom: 3rem;
+
+	&__loggedIn {
+		&__userLogIn {
+			background-position: center;
+			background-repeat: no-repeat;
+			background-size: cover;
+			height: 20vh;
+
+			/* background-color: #0000;
+				opacity: .5; */
+			position: relative;
+
+			&__wrapper {
+				&__desription {
+					color: #fff;
+					font-size: 14px;
+					line-height: 21px;
+					margin-bottom: 20px;
+				}
+
+				&__login {
+					align-items: center;
+					display: flex;
+					justify-content: center;
+
+					button {
+						background-color: var(--main-color);
+						border: none;
+						border-radius: 10px;
+						color: #fff;
+						padding: 6px 20px;
+						text-transform: uppercase;
+					}
+
+					p {
+						color: #fff;
+						font-size: 13px;
+						line-height: 19px;
+						margin-bottom: 0;
+						margin-left: 10px;
+						margin-top: 0;
+
+						span {
+							color: #00bbf9;
+							cursor: pointer;
+							font-size: 13px;
+							line-height: 19px;
+							margin-left: 10px;
+
+							&:hover {
+								border-bottom: 1px solid #fff;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+
+	&__detail {
+		background: var(--body-background-color);
+		padding: 50px 10%;
+
+		&__container {
+			h2 {
+				margin-bottom: 50px;
+				text-align: center;
+			}
+
+			&__notice {
+				background: var(--profile-header-background-color);
+				padding: 26px 60px;
+			}
+		}
+	}
+}

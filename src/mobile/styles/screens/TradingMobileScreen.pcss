@@ -1,0 +1,260 @@
+.trading-mobile-screen {
+    --space: 4px;
+
+    padding-bottom: 100px;
+    padding-top: 0;
+
+    .td-mobile-cpn-current-market-info {
+        &__name {
+            &__first {
+                color: var(--white);
+            }
+        }
+
+        &__header {
+            &__info {
+                max-height: 0;
+                opacity: 0;
+                transition: max-height 0.3s ease;
+
+                &.expended {
+                    max-height: 300px;
+                    opacity: 1;
+                    padding: calc(var(--space) * 2) 0;
+                }
+            }
+
+            &__price {
+                &__title {
+                    margin-bottom: calc(var(--space) * 2);
+                }
+
+                &__value {
+                    background-color: unset;
+                    font-size: 24px;
+                    font-weight: bold;
+                    padding: 0;
+                }
+            }
+
+            &__change {
+                &__item {
+                    display: flex;
+                    font-size: 12px;
+                    justify-content: space-between;
+                    line-height: 1.75;
+
+                    & span:first-child {
+                        margin-right: calc(var(--space) * 2);
+                    }
+
+                    & span:last-child {
+                        color: var(--white);
+                    }
+                }
+            }
+        }
+    }
+
+    .btn-submit-wrapper {
+        background-color: var(--body-background-color);
+        border: 1px solid var(--border-color);
+        border-top: 1px solid var(--border-color);
+        bottom: calc(var(--m-height-nav));
+        box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.15);
+        left: 0;
+        padding: calc(var(--space) * 2);
+        position: fixed;
+        width: 100%;
+
+        .btn-submit-order {
+            border-radius: 100px;
+            color: rgb(var(--rgb-text-primary-color));
+            font-size: 14px;
+            font-weight: bold;
+        }
+    }
+
+    .td-tabs .td-tabs-nav-list {
+        justify-content: space-around;
+        width: 100%;
+    }
+
+    &__tabs {
+        background: var(--secondary-background-color);
+        box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.15);
+        margin: 0 calc(var(--mobile-main-padding-size) * -1);
+
+        .td-tabs .td-tabs-nav-list {
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .td-tabs-nav-list:not(.mobile-trading-orders__tabs .td-tabs-nav-list) {
+            background-color: var(--mobile-main-background-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+    }
+
+    .mobile-trading-orders {
+        margin-top: -25px;
+
+        .td-tabs .td-tabs-nav-list {
+            justify-content: flex-start;
+
+            .td-tabs-tab {
+                padding-left: 10px;
+                padding-right: 10px;
+            }
+        }
+
+        &__tabs {
+            .td-tabs-nav .td-tabs-extra-content {
+                display: block;
+                height: auto;
+            }
+        }
+
+        &__head {
+            align-items: center;
+            display: flex;
+            gap: 0.5rem;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+
+            span {
+                align-items: center;
+                color: var(--main-color);
+                display: flex;
+                font-size: 14px;
+                font-weight: normal;
+                height: 32px;
+                letter-spacing: 0.1px;
+            }
+
+            svg {
+                path {
+                    fill: var(--main-color);
+                }
+            }
+        }
+    }
+
+    .td-tabs-content-holder {
+        height: 100%;
+    }
+
+    .td-recent-trades__markets,
+    .td-recent-trades__yours {
+        height: 100%;
+        overflow-x: hidden;
+        overflow-y: scroll;
+        position: relative;
+
+        &__negative {
+            color: var(--asks);
+        }
+
+        &__positive {
+            color: var(--bids);
+        }
+
+        .td-table-container {
+            padding: 10px;
+
+            .td-table {
+                background: transparent;
+                height: 100%;
+                width: 100%;
+
+                .td-table__head {
+                    background: transparent;
+                    display: block;
+                    height: 22px;
+
+                    tr {
+                        background: transparent;
+                        display: flex;
+                        padding-right: 20px;
+
+                        th {
+                            background-color: transparent;
+                            color: #848e9c;
+                            font-size: var(--fs-text);
+                            font-weight: 400;
+                            padding: 2px 0 !important;
+                            text-align: right;
+                            width: calc(100% / 3);
+
+                            &:first-child {
+                                text-align: left;
+                            }
+                        }
+                    }
+                }
+
+                .td-table__body {
+                    background: transparent;
+                    color: #fff;
+                    padding-right: 15px;
+
+                    /* height: calc(100% - 22px); */
+                    ::-webkit-scrollbar {
+                        -webkit-appearance: none;
+                        width: 5px;
+                    }
+
+                    ::-webkit-scrollbar-thumb {
+                        background-color: #c4c4c4;
+                        border-radius: 4px;
+                        box-shadow: 0 0 1px rgba(255, 255, 255, 0.5);
+                    }
+
+                    tr {
+                        background: transparent;
+
+                        td.td-table__empty:nth-child(2) {
+                            text-align: center;
+                        }
+
+                        td {
+                            background-color: transparent;
+                            color: #fff;
+                            font-size: var(--fs-text);
+                            padding: 3px 0 !important;
+                            text-align: right;
+
+                            &:first-child {
+                                text-align: left;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.header-create-order {
+    align-content: end;
+    margin-left: 20px;
+
+    span:nth-child(even) {
+        margin-left: 12px;
+    }
+
+    span {
+        cursor: pointer;
+        font-size: 16px;
+        padding: 0 1em;
+    }
+
+    span.active {
+        border-bottom: 2px solid var(--primary-color);
+        color: var(--white);
+        font-weight: bold;
+        transition: 0.3s border-color;
+    }
+}

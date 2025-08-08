@@ -1,0 +1,34 @@
+.launchpad-card__tag {
+    --bg-tag: rgba(58, 204, 138, 0.1);
+    --bg-commission: rgba(255, 163, 0, 0.1);
+    --cl--commission: rgba(255, 163, 0, 1);
+    --bg-end: rgba(197, 197, 197, 0.1);
+    --cl--end: rgba(197, 197, 197, 1);
+
+    border-radius: 4px;
+    padding: 6px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: var(--font-weight-regular);
+    font-size: var(--fs-component);
+
+    &--active {
+        background-color: var(--bg-tag);
+        color: var(--primary);
+    }
+
+    &--commission {
+        background-color: var(--bg-commission);
+        color: var(--cl--commission);
+    }
+    &--completed {
+        background-color: var(--bg-end);
+        color: var(--cl--end);
+    }
+
+    &--closed {
+        background-color: var(--bg-end);
+        color: var(--cl--end);
+    }
+}

@@ -1,0 +1,44 @@
+.form-history__tooltip {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    display: inline-block;
+    position: relative;
+
+    &--pending {
+        background-color: #806000c7;
+        color: #ffc107;
+    }
+
+    &--completed {
+        background-color: var(--bids-level-1);
+        color: var(--primary);
+    }
+
+    &--failed {
+        background-color: #dc3545;
+        color: #fff;
+    }
+
+    &__error {
+        position: absolute;
+        padding: 4px 8px;
+        background-color: var(--red);
+        width: max-content;
+        border-radius: 4px;
+        top: 50%;
+        right: 100%;
+        transform: translate(100%, -50%);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    &:hover .form-history__tooltip__error {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(71%, -50%);
+    }
+}

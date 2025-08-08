@@ -1,0 +1,144 @@
+.td-pg-wallet {
+  --bg-color: rgb(51 55 79 / 27%);
+  --bg--active-color: rgba(23, 25, 35, 1);
+  --header--bg: rgba(58, 204, 138, 0.05);
+  padding-bottom: 50px;
+
+  table {
+	border-spacing: 0;
+    height: 30px;
+    position: relative;
+    width: 100%;
+    border-bottom: 2px solid rgb(52 54 69);
+
+	& > tbody {
+      transition: height 0.5s ease; 
+      overflow: hidden;
+    }
+    td:first-child {
+      padding-left: 2rem;
+    }
+
+    th:first-child {
+      border-radius: 10px 0 0 10px;
+      padding-left: 2rem;
+    }
+
+    th:last-child {
+      border-radius: 0 10px 10px 0px;
+      text-align: center;
+    }
+
+    th,
+    td {
+      color: #fff;
+      cursor: pointer;
+      font-size: 14px;
+      margin: 0;
+      padding-bottom: 7px;
+      padding-left: 10px;
+      padding-right: 10px;
+      padding-top: 7px;
+      text-align: justify;
+      text-align: center;
+      transition: all 0.2s;
+    }
+
+    th {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .highlight {
+      &:nth-child(even) {
+		    background-color: var(--bg-color);
+      }
+    }
+
+    th {
+      background-color: var(--header--bg);
+      color: #fff;
+    }
+
+    tr:hover td {
+      background-color: var(--body-background-color-level-2);
+      color: #fff;
+    }
+  }
+
+  &__pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+
+    li {
+      align-items: center;
+      background-color: transparent;
+      border: none;
+      color: #fff;
+      cursor: pointer;
+      display: flex;
+      font-size: 14px;
+      height: 30px;
+      justify-content: center;
+      outline: none;
+      text-align: center;
+      width: 30px;
+    }
+
+    .active {
+      background-color: var(--main-color) !important;
+	    color: #fff !important;
+      border-radius: 50%;
+    }
+  }
+
+  .empty {
+    background-color: var(--body-background-color);
+    height: 200px;
+    left: 0;
+    padding: 50px 0;
+    position: absolute;
+    top: 35px;
+    width: 100%;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.hidden {
+  opacity: 0;
+}
+
+.slide-down {
+  animation: slideDown 0.25s ease-in-out forwards;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hidden {
+  opacity: 0;
+}
+
+.slide-down {
+  animation: slideDown 0.25s ease-in-out forwards;
+}

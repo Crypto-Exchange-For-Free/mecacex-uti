@@ -1,0 +1,137 @@
+.wallet-sidebar {
+    --title-bg-color: rgba(51, 54, 69, 1);
+    --sidebar-bg-color: #171923;
+    --active-sidebar: #20222b;
+
+    background-color: transparent;
+    border-radius: 1rem;
+    color: var(--system-text-white-color);
+    height: 4.75rem;
+    width: 15%;
+    &__item{ 
+        border-radius: 10px;
+        border: 1px solid var(--inin, #20222B);
+        position: relative;
+        z-index: 1; 
+        .wallet-sidebar__title.radius{
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+        &:last-child{
+            margin-top: 20px;
+
+           
+        }
+    }
+    &__title {
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        padding: 14px 20px;
+        background-color: var(--sidebar-bg-color);
+
+        & > * {
+            display: inline-block;
+        }
+
+		&__icon {
+			margin-right: 10px;
+            padding: 1px;
+		}
+
+        &__label {
+            &.active {
+                color: var(--main-color);
+            }
+            cursor: pointer;
+            color: var(--system-text-white-color);
+            font-size: var(--fs-text);
+            font-weight: 600;
+            margin: 3px 0 0 0;
+        }
+    }
+
+    &__list {
+        background-color: var(--sidebar-bg-color);
+        cursor: pointer;
+        padding:  0.5rem;
+        overflow: hidden; 
+        transition: max-height 0.3s ease; 
+        &.collapsed {
+            max-height: 0;
+            padding: 0 0.5rem;
+            
+        }
+
+        &.expanded {
+            max-height: 500px; 
+            padding: 0 0.5rem;
+            border-bottom-left-radius: 10px;
+            border-bottom-right-radius: 10px;
+        }
+        &___child{
+            transition: max-height 0.3s ease; 
+            &.collapsed {
+                max-height: 0;
+                padding: 0; 
+            }
+    
+            &.expanded {
+                max-height: 500px; 
+                padding: 0; 
+            }
+        }
+        &__item--active,
+        &__item {
+            padding: 10px 20px;
+            position: relative;
+            &:last-child{
+                margin-bottom: 10px;
+            }
+            & > * {
+                display: inline-block;
+            }
+
+            &__icon {
+                border: none;
+                height: 20px;
+                position: absolute;
+                width: 20px;
+            }
+
+            &__label {
+                font-size: var(--fs-text);
+                font-weight: 500;
+                margin-left: 18px;
+            }
+
+            &--active {
+                background-color: var(--active-sidebar);
+                border-radius: 10px;
+
+                .wallet-sidebar__list__item__label {
+                    color: var(--main-color) !important;
+                }
+            }
+				
+            &-child, &-child-active {
+				width: 100%;
+                margin-left: 16px;
+				padding: 10px;
+				margin-bottom: 2px;
+                border-radius: 10px;
+                &__label {
+                    font-size: 13px;
+                    font-weight: 500;
+
+                }
+            }
+			&-child-active{
+				background-color: #1d1e25;
+				color: var(--main-color);
+			}
+        }
+    }
+}

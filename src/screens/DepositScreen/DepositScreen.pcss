@@ -1,0 +1,56 @@
+#deposit-screen {
+	--border-color: rgba(35, 37, 48, 1);
+	--table-header-font-color: rgba(162, 167, 185, 1);
+	overflow: hidden;
+	color: #fff;
+	display: flex;
+	padding: 0;
+	position: relative;
+	.deposit-wrapper {
+		flex-grow: 1;
+
+		.deposit-title {
+			font-size: var(--fs-title);
+			font-weight: 900;
+			margin: 10px 0 24px 20px;
+		}
+
+		.deposit-container {
+			background: var(--body-background-color);
+			border: var(--border-color) 1px solid;
+			position: relative;
+
+			&__network {
+				padding: 0 15px;
+				width: 100%;
+			}
+
+			&__address {
+				background: var(--body-background-color);
+				border-left: 3px solid var(--main-color);
+			}
+		}
+
+		.deposit-history {
+			.td-pg-wallet {
+				background-color: var(--body-background-color);
+				border: 1px solid var(--border-color);
+				padding-bottom: 15px;
+
+				table {
+					th {
+						background-color: var(--body-background-color);
+						color: var(--table-header-font-color);
+						font-size: var(--fs-caption);
+						font-weight: 400;
+
+						&:first-child,
+						&:last-child {
+							border-radius: 0;
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,289 @@
+.cnt-order-book {
+    --height-progress: 24px;
+    --height-progress-wrapper: 48px;
+
+    bottom: 0;
+    color: white;
+    height: calc(100% - 6px);
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+
+    &-progress-wrapper {
+        align-items: center;
+        border-top: 1px solid var(--border-item-color);
+        display: flex;
+        height: var(--height-progress-wrapper);
+        padding: 0 10px;
+    }
+
+    &-progress {
+        border-radius: 5px;
+        display: flex;
+        height: var(--height-progress);
+        justify-content: center;
+        width: 100%;
+
+        .buy {
+            background-color: #19362a;
+            position: relative;
+
+            &-ratio {
+                color: #20b26c;
+                inset-inline-start: 10px;
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                z-index: 10;
+            }
+        }
+
+        .sell {
+            background-color: #3c1d1f;
+            position: relative;
+
+            &-ratio {
+                color: #e35561;
+                inset-inline-end: 10px;
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                z-index: 10;
+            }
+        }
+
+        .split {
+            height: var(--height-progress);
+            overflow: hidden;
+            position: relative;
+            width: 14px;
+        }
+
+        .split::before {
+            border-left: 14px solid #19362a;
+            border-top: 24px solid #3c1d1f;
+            bottom: 0;
+            content: '';
+            left: 0;
+            position: absolute;
+            right: 0;
+            top: 0;
+            transform: rotateX(180deg);
+            z-index: 1;
+        }
+    }
+
+    .order-book-content {
+        height: calc(100% - var(--height-progress-wrapper));
+    }
+
+    .td-order-book {
+        height: 100%;
+
+        .select-precision {
+            width: 100px;
+        }
+
+        &-item__negative {
+            color: var(--header-negative-text-color);
+        }
+
+        &-item__positive {
+            color: var(--header-positive-text-color);
+        }
+
+        &-tooltip {
+            bottom: 200px;
+        }
+
+        &-header {
+            background-color: inherit;
+            border-bottom: 1px solid var(--border-item-color);
+            height: 50px;
+            padding: 10px;
+
+            svg {
+                cursor: pointer;
+            }
+
+            &__title {
+                h3 {
+                    color: #fff;
+                    font-size: 16px;
+                    font-weight: bold;
+                    line-height: 22px;
+                    margin-bottom: 0px;
+                    margin-left: 10px;
+                    margin-top: 5px;
+                }
+            }
+        }
+
+        &-tbheader {
+            color: #848e9c;
+            display: flex;
+            font-size: 1rem;
+            height: 40px;
+            padding: 6px 10px;
+
+            > div {
+                flex: 1;
+            }
+        }
+
+        &-ticker {
+            background-color: inherit;
+            border: 1px solid var(--border-item-color);
+            border-left: none;
+            border-right: none;
+            font-size: 14px;
+            height: 40px;
+            padding: 10px;
+
+            &__last-price {
+                font-size: 18px;
+                line-height: 25px;
+            }
+
+            &__usd {
+                color: #848e9c;
+                padding-left: 1.5rem !important;
+            }
+        }
+
+        &-table {
+            display: block;
+            padding: 0 10px;
+
+            &--all {
+                height: calc((100% - 42px - 40px - 70px - 15px) / 2);
+            }
+
+            &--orther {
+                height: calc(100% - 42px - 40px - 70px);
+            }
+
+            thead,
+            tbody {
+                display: block;
+
+                /* tr:nth-child(-n):hover ~ tr {
+                    background-color: #222530;
+                } */
+                tr {
+                    background-color: transparent;
+                    cursor: pointer;
+                    display: block;
+                    display: flex;
+                    justify-content: space-between;
+
+                    &:hover,
+                    &.active {
+                        background-color: #222530;
+                    }
+
+                    &:hover {
+                        border-bottom: 1px dashed hsla(0, 0%, 100%, 0.3);
+                    }
+
+                    th {
+                        display: flex;
+                    }
+
+                    td {
+                        flex: 1;
+                        text-align: left;
+                    }
+                }
+            }
+
+            tbody {
+                height: 100%;
+                overflow-y: scroll;
+
+                tr {
+                    margin-bottom: 1px;
+                    margin-top: 1px;
+
+                    td {
+                        height: 100%;
+                    }
+                }
+            }
+
+            &.td-reverse-table-body {
+                tbody {
+                    transform: rotate(180deg);
+
+                    .td-order-book-table__empty_data {
+                        transform: rotate(180deg);
+                    }
+
+                    tr {
+                        direction: rtl;
+
+                        td {
+                            transform: rotate(180deg);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.cnt-order-book-tr {
+    position: relative;
+    z-index: 5;
+
+    &__tooltip {
+        border-radius: 5px;
+
+        & .arrow:before {
+            border-left-color: var(--primary);
+        }
+        & .tooltip-inner {
+            background-color: #2b2e33;
+            box-shadow: 0 6px 30px 0 rgba(0, 0, 0, 0.4);
+            min-width: 220px;
+            max-width: 340px;
+        }
+        &__content {
+            font-size: 1rem;
+            line-height: 1.5;
+            padding: 2px;
+            text-align: left;
+        }
+        span {
+            display: inline-block;
+            min-width: 90px;
+        }
+    }
+
+    &__show-percent-right {
+        background: rgba(47, 182, 126, 0.4);
+        height: 100%;
+        left: unset;
+        position: absolute;
+        right: 0;
+        top: 0;
+        z-index: -5;
+    }
+
+    &__show-percent-left {
+        background: rgba(224, 30, 90, 0.2);
+        height: 100%;
+        left: 0;
+        position: absolute;
+        right: unset;
+        top: 0;
+        z-index: -5;
+    }
+}
+
+.select-precision-item {
+    .ant-select-item-option-content {
+        font-size: var(--fs-small);
+    }
+}

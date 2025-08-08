@@ -1,0 +1,54 @@
+.Referral-reward {
+    &__number {
+        font-weight: 700;
+        font-style: italic;
+        font-size: 36px;
+        line-height: 24px;
+        text-align: center;
+        color: var(--primary);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    &__amount {
+        padding: 2px 8px;
+        border-radius: 20px;
+        line-height: 17.71px;
+        font-weight: var(--font-weight-bold);
+        font-size: var(--fs-component);
+        color: var(--primary);
+        border: 1px solid var(--primary);
+        max-width: 100px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    &__date {
+        padding: 3.5px 8px;
+        border-radius: 20px;
+        line-height: 17.71px;
+        font-weight: var(--font-weight-semibold);
+        font-size: var(--fs-component);
+        color: var(--white);
+    }
+    &__status {
+        background: rgba(58, 204, 138, 0.2);
+        padding: 7px 24px;
+        color: var(--primary);
+        max-height: 30px;
+        border-radius: 20px;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: var(--fs-text);
+        max-width: 100px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        &--waiting {
+            background: rgba(23, 25, 35, 1);
+            color: rgba(134, 142, 155, 1);
+        }
+    }
+}

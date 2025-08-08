@@ -1,0 +1,38 @@
+.launchpad-mobile-detail-register {
+    &__list {
+        border-radius: 4px;
+    }
+    &__item {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        font-weight: 400;
+        font-size: 14px;
+        padding: 8px;
+        &__icon {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            & > img {
+                width: 20px;
+                height: 20px;
+                border-radius: 100%;
+                object-fit: contain;
+            }
+
+            & > span {
+                color: #ff9500;
+            }
+        }
+        &__info {
+            margin-right: auto;
+            color: #fff;
+        }
+
+        &__bonus{
+            color: var(--primary);
+            font-weight: bold;
+        }
+    }
+}

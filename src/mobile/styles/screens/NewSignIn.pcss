@@ -1,0 +1,233 @@
+.td-mobile-screen-login {
+	--mobile-login-label-color: #868e9b;
+	--mobile-login-bg-color: #171923;
+	--mobile-login-input-color: #20222b;
+
+    bottom: 0;
+	display: flex;
+	flex-direction: column;
+	font-size: 0.875rem;
+    left: 0;
+	position: fixed;
+    right: 0;
+    top: 0;
+
+	&__header {
+		align-items: center;
+		display: flex;
+		justify-content: space-between;
+		padding: 1.5rem 1rem;
+		width: 100%;
+
+		a {
+			color: var(--main-color) !important;
+			font-size: 16px;
+			font-weight: 600;
+
+			&:hover {
+				opacity: 0.8;
+			}
+		}
+
+		img {
+			cursor: pointer;
+		}
+	}
+
+	&__welcome {
+		align-items: center;
+		display: flex;
+		font-size: 16px;
+		font-weight: 600;
+		gap: 5px;
+		padding: 8px 16px 18px 16px;
+
+		p {
+			color: var(--system-white-text-color, #ffff);
+			margin: 0;
+            width: 168px;
+		}
+
+		img {
+			height: 15px;
+			width: 95px;
+		}
+	}
+
+	&__body {
+		align-items: center;
+		display: flex;
+
+		&__form {
+			background: var(--mobile-login-bg-color);
+			border-radius: 10px;
+			box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.15);
+			display: flex;
+			flex-direction: column;
+		    min-height: 840px;
+			padding: 2em 1em;
+
+			&__title {
+				color: #c4c4c4;
+				font-size: 1.5em;
+				font-weight: 600;
+				margin-bottom: 0.5em;
+				text-align: center;
+			}
+
+			&__description {
+				color: #dadada;
+				font-size: 0.85em;
+				font-weight: 300;
+				line-height: 1.02125em;
+				margin-bottom: 1.6em;
+				text-align: center;
+			}
+
+			&__site {
+				align-items: center;
+				background: rgba(var(--rgb-mobile-bg-container), 0.03);
+				border: 1px solid rgba(var(--rgb-yellow), 0.35);
+				border-radius: 100px;
+				display: inline-flex;
+				font-size: 0.85em;
+				font-weight: 300;
+				justify-content: center;
+				line-height: 0.87875em;
+				margin: 0 auto;
+				margin-bottom: 2em;
+				min-width: 14.375em;
+				padding: 0.3em 2em;
+				width: fit-content;
+
+				&__lock {
+					svg {
+						box-sizing: border-box;
+						color: var(--system-yellow);
+						fill: var(--system-yellow);
+						font-size: 24px;
+						height: 1.2em;
+						margin: 0 4px 0 0;
+						min-width: 0;
+						width: 1em;
+					}
+				}
+
+				&__name {
+					color: #c4c4c4;
+					font-weight: 300;
+
+					span {
+						color: var(--system-yellow);
+					}
+				}
+			}
+
+			&__label {
+				margin-bottom: 0.8em;
+
+				&__input {
+					background: var(--mobile-login-input-color);
+					border: none;
+					border-radius: 6px;
+					height: 44px;
+					padding: 0.7em 1em;
+				}
+			}
+
+			&__submit {
+				margin-bottom: 1.2em;
+				text-align: center;
+
+				&__btn {
+					background-color: var(--main-color);
+					border: none;
+					border-radius: 54px;
+					font-size: 1.1em;
+					font-weight: 400;
+					height: max-content;
+					height: 50px;
+					line-height: 1.18em;
+					margin: 0 auto;
+					padding: 0.5em;
+					width: 90%;
+
+					&:hover {
+						background-color: var(--main-color);
+						opacity: 0.8;
+					}
+				}
+			}
+
+			&__links {
+				display: flex;
+				font-size: 12px;
+				font-weight: 300;
+				gap: 0.5em;
+
+				& > * {
+					color: rgb(0, 100, 217);
+					line-height: 1.2em;
+					text-align: center;
+
+					&:first-child {
+						color: var(--mobile-login-label-color);
+						flex-grow: 1;
+						font-size: 1em;
+						line-height: 1.2em;
+					}
+				}
+			}
+		}
+	}
+
+	&__footer {
+		color: rgb(var(--rgb-mobile-gray-color-2));
+		font-size: 0.85em;
+		font-weight: 400;
+		margin-top: 4.5em;
+		text-align: center;
+	}
+
+	.ant-form-item {
+		&-label {
+			padding-bottom: 2px;
+
+			> label {
+				color: var(--mobile-login-label-color);
+				font-size: 0.975em;
+				font-weight: 400;
+				letter-spacing: 0.5px;
+				line-height: 1.2em;
+			}
+		}
+
+		input:-webkit-autofill,
+		input:-webkit-autofill:hover,
+		input:-webkit-autofill:focus {
+			-webkit-box-shadow: 0 0 0 1000px var(--mobile-login-input-color) inset !important;
+			-webkit-text-fill-color: var(--input-text-color) !important;
+			transition: background-color 5000s ease-in-out 0s !important;
+		}
+
+		&-control {
+			&-input {
+				&-content {
+					& > input,
+					span > input {
+						font-weight: 300 !important;
+					}
+				}
+
+				& > span {
+					top: 45% !important;
+				}
+			}
+		}
+	}
+
+	.ant-form-item-has-error .ant-input,
+ .ant-form-item-has-error .ant-input-affix-wrapper {
+			background-color: var(--mobile-login-input-color) !important;
+	}
+}

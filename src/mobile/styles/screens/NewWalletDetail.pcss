@@ -1,0 +1,206 @@
+.td-mobile-wallet-detail {
+	--wallet-button-bg-color: rgba(51, 55, 69, 1);
+	--withdraw-button-color: rgba(134, 142, 155, 1);
+	--header-bg-color: rgba(20, 20, 23, 1);
+
+	background: var(--mobile-main-background-color);
+	padding: var(--mobile-main-padding-lr-size);
+	padding-top: 1em;
+
+	a,
+	a:hover,
+	a:focus,
+	a:active {
+		text-decoration: none;
+	}
+
+	&__header {
+		align-items: center;
+		background: var(--header-bg-color);
+		box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+		display: grid;
+		grid-template-columns: 1fr 2fr 1fr;
+		height: 3.75em;
+		left: 0;
+		padding: 1em;
+		position: fixed;
+		top: 0;
+		width: 100%;
+		z-index: 9999;
+
+		&__goback {
+			cursor: pointer;
+		}
+
+		&__title {
+			color: var(--system-text-white-color);
+			font-size: var(--fs-title);
+			font-weight: 600;
+			margin: 0;
+			text-align: center;
+		}
+
+		&__history {
+			align-items: center;
+			display: flex;
+			font-size: var(--fs-caption);
+			justify-content: flex-end;
+			text-align: right;
+
+			&,
+			&:hover,
+			&:focus,
+			&:active {
+				color: rgb(var(--rgb-mobile-gray-color-2));
+			}
+
+			svg {
+				margin-left: 0.5em;
+			}
+		}
+	}
+
+	&__panel {
+		background-color: var(--body-background-color);
+		border: 1px solid var(--border-color);
+		border-radius: 20px;
+		box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+		margin-top: 1em;
+		padding: 1.25em 0.5em;
+		padding-top: 0;
+
+		&__title {
+			background-color: rgba(var(--rgb-main-background-color), 0.5);
+			color: #fff;
+			font-size: var(--fs-heading);
+			font-weight: 600;
+			left: -3%;
+			padding-bottom: 0.25em;
+			padding-left: 1em;
+			padding-top: 1.125em;
+			position: relative;
+			width: 106%;
+		}
+
+		&__row--contrast,
+		&__row {
+			display: flex;
+			font-size: var(--fs-text);
+			font-weight: 400;
+			justify-content: space-between;
+			margin-top: 0.75em;
+			padding: 0 0.75em;
+
+			&__number {
+				color: var(--system-text-grey-color);
+				text-align: right;
+
+				&__estimate {
+					color: var(--muted-background-color);
+				}
+			}
+
+			&--contrast {
+				.td-mobile-wallet-detail__panel__row__text {
+					color: var(--system-text-white-color);
+				}
+
+				.td-mobile-wallet-detail__panel__row__number {
+					color: var(--main-color);
+				}
+			}
+		}
+
+		&__buttons {
+			display: flex;
+			font-weight: 600;
+			gap: 1em;
+			justify-content: space-around;
+			padding-bottom: 1em;
+			padding-top: 1.625em;
+
+			&__btn {
+				background-color: var(--system-red);
+				border-radius: 100px;
+				box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+				color: var(--body-background-color);
+				font-size: var(--fs-text);
+				padding: 0.5em 1.25em;
+				text-align: center;
+				width: 45%;
+
+				&:hover {
+					color: #fff;
+					opacity: 0.8;
+				}
+
+				&--main-color {
+					background: rgb(var(--rgb-yellow));
+					border-color: rgb(var(--rgb-yellow));
+					color: var(--body-background-color);
+
+					&:hover {
+						opacity: 0.9;
+					}
+				}
+			}
+		}
+	}
+
+	&__market {
+		border-radius: 5px;
+		margin-top: var(--mobile-main-margin-size);
+		padding: 1.25em 0.5em;
+
+		&__title {
+			color: #fff;
+			font-size: var(--fs-title);
+			font-weight: 600;
+			margin-bottom: 0.5em;
+			margin-left: 0.65em;
+		}
+
+		&__list {
+			display: flex;
+			flex-wrap: wrap;
+			justify-content: space-between;
+
+			&__item {
+				align-items: center;
+				background-color: var(--body-background-color);
+				border: 1px solid var(--border-color);
+				border-radius: 10px;
+				display: flex;
+				flex-basis: 48%;
+				margin-top: 1rem;
+
+				&__content {
+					flex-grow: 1;
+
+					&__market-pair {
+						color: var(--system-text-white-color);
+						font-size: var(--fs-text);
+						font-weight: 600;
+						margin: 1rem;
+					}
+
+					&__subtitle {
+						font-weight: 400;
+						margin: 0.875rem;
+						margin-top: -0.5rem;
+                        font-size: var(--fs-text);
+
+						span {
+                            font-weight: 600;
+						}
+					}
+				}
+
+				&__icon {
+					padding: 1rem;
+					transform: rotate(180deg);
+				}
+			}
+		}
+	}
+}

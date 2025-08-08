@@ -1,0 +1,67 @@
+#withdraw-history {
+	--table-header-font-color: rgba(162, 167, 185, 1);
+
+	.react-tabs {
+		background-color: var(--body-background-color);
+		border: 1px solid var(--border-color);
+		padding-bottom: 15px;
+
+		.td-pg-wallet {
+			padding: 0;
+		}
+
+		.rc-tabs-nav-list {
+			display: flex;
+			flex-direction: row;
+			justify-content: space-between;
+
+			.rc-tabs-tab {
+				border-bottom: 4px solid transparent;
+				font-size: 14px;
+				padding: 5px 0;
+				transition: ease-in-out 0.2s;
+				width: 100%;
+
+				.rc-tabs-tab-btn {
+					border: none;
+					cursor: pointer;
+					outline: none;
+					text-align: center;
+				}
+
+				:hover {
+					color: #fff;
+					font-weight: bold;
+				}
+			}
+
+			.rc-tabs-tab-active {
+				border-bottom: 4px solid var(--main-color);
+				color: #fff;
+				font-weight: bold;
+			}
+
+			.rc-tabs-ink-bar {
+				display: none;
+			}
+		}
+
+		table {
+			thead {
+				tr {
+					th:last-child,
+					th:first-child {
+						border-radius: 0;
+					}
+
+					th {
+						background-color: var(--body-background-color);
+						color: var(--table-header-font-color);
+						font-size: 12px;
+						font-weight: 400;
+					}
+				}
+			}
+		}
+	}
+}

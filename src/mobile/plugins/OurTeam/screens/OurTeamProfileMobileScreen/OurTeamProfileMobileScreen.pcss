@@ -1,0 +1,96 @@
+.our-team-profile-mobile {
+    margin-bottom: 40px;
+    margin-top: 10px;
+    padding: 0 3vw;
+    width: 100vw;
+
+    &__back-button {
+        border-radius: 10px;
+        color: rgba(255, 255, 255, 0.6);
+        display: block;
+        font-size: 32px;
+        margin: 8px;
+        padding-left: 14px;
+        width: 56px;
+
+        &:hover {
+            background-color: rgb(13 9 0);
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+    }
+
+    &__divider {
+        background-color: rgba(255, 255, 255, 0.2);
+        height: 2px;
+        margin: 30px 0;
+    }
+
+    &__profile {
+        &__avatar {
+            border-radius: 12px;
+            height: 110vw;
+            object-fit: cover;
+            width: 94vw;
+        }
+
+        &__information {
+            margin-top: 24px;
+
+            &__name {
+                background: var(--main-color-gradient);
+                background-clip: text;
+                color: transparent;
+                font-size: 40px;
+                font-weight: 600;
+            }
+
+            &__position {
+                color: var(--system-text-white-color);
+                font-size: 28px;
+                font-weight: 400;
+            }
+
+            &__description {
+                color: rgba(198, 198, 198, 1);
+                font-size: 18px;
+            }
+
+            &__contact {
+                &__wrapper {
+                    margin-top: 8px;
+                }
+            }
+
+            &__icons {
+                margin-top: 30px;
+
+                .our-team-profile-mobile__profile__information__icon + .our-team-profile-mobile__profile__information__icon {
+                    margin-left: 12px;
+                }
+
+                .our-team-profile-mobile__profile__information__icon {
+                    display: inline-block;
+
+                    > svg {
+                        color: var(--system-text-white-color);
+                        height: 33px;
+                        text-decoration: none;
+                        width: 33px;
+                    }
+                }
+            }
+        }
+    }
+
+    &__description {
+        background-color: transparent !important;
+        color: var(--system-text-white-color) !important;
+        margin-top: 40px;
+
+        * {
+            background-color: transparent !important;
+            color: var(--system-text-white-color) !important;
+        }
+    }
+}

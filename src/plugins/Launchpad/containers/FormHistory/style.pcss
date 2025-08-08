@@ -1,0 +1,120 @@
+.form-history {
+    --history-screen-background-color: #171923;
+    height: max-content;
+    position: relative;
+    border-radius: 10px;
+    min-width: 500px;
+    background-color: var(--history-screen-background-color);
+    border-radius: 10px;
+    margin-top: 82px;
+    margin-bottom: 42px;
+    padding: 10px;
+
+    &__title {
+        font-weight: 600;
+        font-size: 34px;
+        color: #f2f4f6;
+    }
+    &__info {
+        font-size: 10px;
+        &__lable {
+            font-weight: 400;
+            color: #53826d;
+        }
+    }
+
+    &__purchase,
+    &__total-tokens {
+        display: flex;
+        justify-content: end;
+        flex-direction: flex;
+        font-weight: bold;
+        gap: 8px;
+        & > img {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+        }
+    }
+
+    &__total-tokens {
+        color: #ffa300;
+    }
+
+    &__tooltip {
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: bold;
+        text-align: center;
+        display: inline-block;
+        position: relative;
+
+        &--cancelled {
+            background-color: #6c757d;
+            color: #fff;
+        }
+
+        &--new {
+            background-color: var(--primary);
+            color: #fff;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 10px;
+            margin-left: 8px;
+        }
+
+        &__error {
+            position: absolute;
+            padding: 4px 8px;
+            background-color: var(--red);
+            width: max-content;
+            border-radius: 4px;
+            top: 50%;
+            right: 100%;
+            transform: translate(100%, -50%);
+            opacity: 0;
+            visibility: hidden;
+            transition: transform 0.3s ease, opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        &:hover .form-history__tooltip__error {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(71%, -50%);
+        }
+    }
+
+    &__transaction {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 20px 0px;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

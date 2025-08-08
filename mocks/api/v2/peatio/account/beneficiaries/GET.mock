@@ -1,0 +1,45 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+[
+  {
+    "id": 8,
+    "currency": "usdt-bep20",
+    "uid": "ID787E383938",
+    "name": "111",
+    "description": null,
+    "data": {
+      "address": "0x0000000000000000000000000000000000000000"
+    },
+    "state": "pending",
+    "sent_at": "2024-10-20T11:10:43+02:00"
+  },
+  {
+    "id": 7,
+    "currency": "usdt",
+    "uid": "ID787E383938",
+    "name": "111111111",
+    "description": null,
+    "data": {
+      "address": "0x0000000000000000000000000000000000000000"
+    },
+    "state": "active",
+    "sent_at": "2024-10-20T10:59:55+02:00"
+  },
+  {
+    "id": 4,
+    "currency": "bnb",
+    "uid": "ID787E383938",
+    "name": "test",
+    "description": null,
+    "data": {
+      "address": "0xA5F249F401bA8931899a364d8E2699b5FA1D87a9"
+    },
+    "state": "active",
+    "sent_at": "2024-10-15T16:47:01+02:00"
+  }
+]

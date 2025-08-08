@@ -1,0 +1,5 @@
+export const HIDDEN_MARKET_LIST_FETCH='hiddenMarket/FETCH'
+export const HIDDEN_MARKET_LIST_DATA='hiddenMarket/DATA'
+export const MEME_MARKET_LIST_FETCH='memeMarket/FETCH'
+export const MEME_MARKET_LIST_DATA='memeMarket/DATA'
+export const MEME_MARKET_LIST_ERROR='memeMarket/ERROR'

@@ -1,0 +1,439 @@
+.td-mobile-screen-withdraw {
+	--withdraw-input-label-font-color: rgba(134, 142, 155, 1);
+
+	padding: 0 var(--mobile-main-padding-size);
+
+	#mobile-withdraw-screen {
+		.withdraw-wrapper {
+			background: var(--body-background-color);
+			border: 1px solid var(--border-color);
+			border-radius: 20px;
+
+			.wallet-step-column {
+				margin: 1.625em 0.625em 0 1em;
+			}
+
+			.withdraw-container {
+                .wallet-step-column {
+                    &__item {
+                        &:nth-child(2) {
+                            margin-top: 99px;
+                        }
+                    }
+                }
+
+				&__address {
+					margin-top: 44px;
+					width: 100%;
+				}
+			}
+		}
+
+		#withdraw-info {
+			border: none;
+			height: fit-content;
+			min-height: 0;
+			width: 100%;
+
+			.withdraw-info__container {
+				margin: 0;
+				width: 100%;
+
+                .coin-modal__header__title {
+                    font-size: var(--fs-subtitle);
+                    color: var(--system-text-white-color);
+                    font-weight: 600;
+                }
+
+				&__selection {
+					position: relative;
+
+					.mobile-select-modal-trigger {
+						height: 100%;
+						left: 0;
+						position: absolute;
+						top: 0;
+						width: 100%;
+						z-index: 101;
+					}
+
+					&__title {
+						color: var(--system-text-white-color);
+						font-size: var(--fs-component);
+						margin: 14px 0 15px 0;
+					}
+
+					> div:last-child {
+						margin: 0;
+						width: 100%;
+					}
+
+					.wallet-select-currency-info {
+						font-size: var(--fs-component);
+					}
+				}
+			}
+		}
+
+		#withdraw-address {
+			width: 100%;
+
+            #mobile-select-modal {
+                .coin-modal__header__title {
+                    font-size: var(--fs-subtitle);
+                    font-weight: 600;
+                    color: var(--system-text-white-color);
+                }
+            }
+
+			.react-tabs {
+				&__loading {
+					left: 0;
+					z-index: 999;
+				}
+			}
+
+			.withdraw-address {
+				&__title {
+					font-size: var(--fs-component);
+					margin: 0;
+				}
+
+				.cr-withdraw__group__address {
+					position: absolute;
+					top: 4px;
+					width: 100%;
+                    margin-top: -120px;
+
+                    &--warning {
+                        border: 1px solid var(--system-red);
+                        border-radius: 10px;
+                        margin: -1px;
+                        width: calc(100% + 2px);
+                    }
+
+					.pg-beneficiaries {
+						&__add {
+							font-size: var(--fs-component);
+							padding: 1.5rem;
+
+							&__icon {
+								margin-right: -10px;
+							}
+
+							&__label {
+								font-size: var(--fs-text);
+								font-weight: 400;
+							}
+						}
+
+						.td-mobile-modal__header {
+							display: none;
+						}
+
+						.td-mobile-modal__block--open {
+							background-color: transparent;
+						}
+
+						.beneficiaries-add-address-modal {
+							display: flex;
+							justify-content: center;
+							padding: 0 2rem;
+
+							.cr-email-form {
+								width: 100%;
+
+								&__option-inner {
+									font-size: var(--fs-title);
+								}
+
+								&__group {
+									> div {
+										font-size: var(--fs-component);
+									}
+
+									input {
+										font-size: var(--fs-component);
+										padding-left: 1.5rem;
+									}
+								}
+
+								&__submit-button-wrapper {
+									button {
+										font-size: var(--fs-subtitle);
+										height: 2.5rem;
+									}
+								}
+							}
+						}
+					}
+				}
+
+				.react-dropdown {
+					margin: 0;
+
+					.mobile-select-modal-trigger {
+						height: 100%;
+						left: 0;
+						position: absolute;
+						top: 0;
+						width: 100%;
+						z-index: 101;
+					}
+				}
+
+				.cr-withdraw {
+					&__summary-field {
+						margin-top: 0.5em;
+
+						> span {
+							font-size: var(--fs-caption);
+						}
+					}
+
+                    &__all-button {
+                        color: red;
+                        font-size: var(--fs-component);
+                        font-weight: 400;
+                        position: absolute;
+                        top: 50%;
+                        color: var(--main-color);
+                        z-index: 3;
+                        transform: translateY(-50%);
+                    }
+
+					&__deep {
+						align-items: center;
+						display: flex;
+						justify-content: space-between;
+						margin: 0.8em 0;
+
+						&__content {
+							&__label {
+								color: var(--system-text-grey-color);
+								font-size: var(--fs-text);
+								font-weight: 500;
+							}
+
+							&__value {
+								color: var(--system-text-white-color);
+								font-size: var(--fs-text);
+								font-weight: 600;
+							}
+						}
+
+						button {
+							border-radius: 1000px;
+							color: var(--mobile-main-background-color);
+							font-size: var(--fs-text);
+							font-weight: 700;
+							padding: 0.6rem 2rem;
+						}
+					}
+
+					&__group {
+						&__code,
+						&__amount {
+							&__label {
+								color: var(--withdraw-input-label-font-color);
+								font-size: var(--fs-text);
+								font-weight: 500;
+
+								&--right {
+									font-size: var(--fs-text);
+									font-weight: 500;
+									opacity: 0.8;
+									position: absolute;
+									right: 0;
+									top: 0;
+								}
+							}
+
+							.custom-input {
+								.input-group {
+									input.cr-withdraw__input {
+										font-size: var(--fs-component);
+										font-weight: 500;
+
+										&::placeholder {
+											color: var(--system-text-grey-color) !important;
+											font-size: var(--fs-text);
+											font-weight: 400;
+										}
+									}
+								}
+							}
+						}
+
+						&__amount {
+                            &__info {
+                                background-color: var(--border-color);
+                                border-radius: 0 0 10px 10px;
+                                padding: 0 0 8px 0;
+
+                                &--warning {
+                                    border: 1px solid var(--system-red);
+                                    border-top: none;
+                                }
+
+								.cr-withdraw__summary-field {
+									margin: 0;
+									padding: 0.5rem 1rem 0 1rem;
+
+									.cr-summary-field-content,
+									.cr-summary-field-message {
+										color: var(--withdraw-input-label-font-color);
+										font-size: var(--fs-text);
+										font-weight: 400;
+									}
+								}
+
+                                & > div.cr-withdraw__summary-field + div.cr-withdraw__summary-field {
+                                    span {
+                                        margin: 0;
+                                    }
+                                }
+							}
+
+							input {
+								border-radius: 10px 10px 0 0;
+								margin: 0;
+							}
+
+                            input.cr-withdraw__input--warning {
+                                border: 1px solid var(--system-red);
+                                border-bottom: none;
+                            }
+						}
+
+                        &__code {
+                            position: relative;
+                            margin-top: 1.5rem;
+
+                            .custom-input {
+                                .input-group {
+                                    input.form-control {
+                                        border-radius: 10px;
+                                    }
+                                }
+                            }
+                        }
+					}
+				}
+			}
+
+			.content {
+				margin-top: 84px;
+
+				&__wrapper {
+					margin: 0.75em 0 0 0;
+					width: 100%;
+
+                    .blur-disabled {
+                        font-size: var(--fs-component);
+                    }
+				}
+
+				&__title {
+					font-size: var(--fs-component);
+					padding-top: 4px;
+				}
+			}
+
+			.pg-wallet {
+				&__enable-2fa-message {
+					font-size: var(--fs-text);
+					text-align: center;
+				}
+
+				&__enable-2fa-button {
+					background: var(--primary);
+					border-radius: 23.5px;
+					font-size: var(--fs-component);
+					font-weight: 600;
+				}
+			}
+		}
+	}
+
+	&__header {
+		align-items: center;
+		box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+		display: flex;
+		height: 3.75em;
+		left: 0;
+		padding: 1em;
+		top: 0;
+		width: 100%;
+		z-index: 9999;
+
+		&__back,
+		&__close {
+			cursor: pointer;
+		}
+
+		&__title {
+			color: var(--system-text-white-color);
+			flex: 2;
+			font-size: var(--fs-title);
+			margin: 0 20px;
+		}
+	}
+
+	&__body {
+		background: var(--body-background-color);
+		border-radius: 5px;
+		box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+		padding: 0.5em var(--mobile-main-padding-size);
+		position: relative;
+
+		&__dropdown {
+			align-items: center;
+			background: #151513;
+			border: 1px solid #292827;
+			border-radius: 10px;
+			color: #fff;
+			cursor: pointer;
+			display: flex;
+			justify-content: space-between;
+			padding: 13px 19px;
+
+			&__coin {
+				align-items: center;
+				display: flex;
+				gap: 10px;
+
+				& > img {
+					height: 28px;
+					padding: 3.231px;
+					width: 28px;
+				}
+
+				& > .coin__id {
+					color: #fff;
+					font-size: var(--fs-subtitle);
+					font-weight: 600;
+					line-height: 24px;
+					text-transform: uppercase;
+				}
+			}
+		}
+
+		&__title {
+			color: #fff;
+			margin-top: 1em;
+		}
+
+		&__form {
+			align-items: center;
+			display: flex;
+			min-height: 50vh;
+			overflow: hidden;
+
+			> :first-child {
+				flex: 0 0 100%;
+				width: 100%;
+			}
+		}
+	}
+}

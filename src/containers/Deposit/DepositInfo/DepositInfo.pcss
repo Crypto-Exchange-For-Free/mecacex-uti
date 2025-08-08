@@ -1,0 +1,166 @@
+#deposit-info {
+    --amount-info-label-font-color: rgba(101, 107, 126, 1);
+    --amount-info-bg-color: rgba(58, 204, 138, 0.05);
+
+    height: 168px;
+
+    .deposit-info__container {
+        position: relative;
+
+        &__header {
+            &__mode {
+                background: transparent;
+                border: none;
+                font-size: 1.5rem;
+                outline: none;
+                padding: 15px;
+            }
+
+            &__mode--active {
+                background: #222;
+                color: #ffff;
+                font-weight: 600;
+            }
+
+            &__selection {
+                padding: 15px;
+            }
+        }
+
+        .deposit-info__wrapper {
+            left: 100%;
+            margin-top: 26px;
+            position: absolute;
+            top: 0;
+            width: calc(90% - 76px);
+            z-index: 1;
+
+            .cr-wallet-item__single {
+                margin: 0;
+            }
+
+            .info-grid {
+                width: 100%;
+            }
+
+            .deposit-info__amount {
+                background-color: var(--amount-info-bg-color);
+                border-radius: 10px;
+                margin: 0 5%;
+                margin-left: 7%;
+                padding: 21px 25px;
+                width: 90%;
+
+                &__title {
+                    font-size: var(--fs-component);
+                }
+
+                &__item {
+                    position: relative;
+                    width: 100%;
+
+                    > * {
+                        display: inline-block;
+                    }
+
+                    &__label {
+                        color: var(--amount-info-label-font-color);
+                        font-size: var(--fs-text);
+                        font-weight: 400;
+                    }
+
+                    &__content {
+                        color: var(--system-text-white-color);
+                        font-size: var(--fs-text);
+                        font-weight: 500;
+                        position: absolute;
+                        right: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    .deposit-info__search-coin {
+        position: relative;
+        width: 95%;
+
+        &__label {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 19px;
+            margin-top: 24px;
+        }
+
+        > div:last-child {
+            width: 100%;
+        }
+
+        .deposit-info__recommend-list {
+            margin-top: 19px;
+
+            > * + * {
+                margin-left: 5%;
+            }
+
+            &__item {
+                display: inline-block;
+
+                > * {
+                    display: inline-block;
+                }
+
+                &__icon {
+                    height: 26px;
+                    width: 26px;
+                }
+
+                &__label {
+                    color: var(--system-text-white-color);
+                    font-size: 12px;
+                    font-weight: 600;
+                    margin-left: 10px;
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+
+    .deposit-info-tip {
+        /* background: var(--main-background-color); */
+        border-radius: 10px;
+        color: rgba(162, 167, 185, 1);
+        font-size: var(--fs-caption);
+        font-weight: 400;
+        margin: 0 10px;
+        padding: 20px 10px;
+
+        &__title {
+            font-size: var(--fs-component);
+            font-weight: 600;
+            color: var(--system-text-white-color);
+        }
+
+        &__list {
+            &__item {
+                margin-top: 4px;
+                display: flex;
+                justify-content: space-between;
+
+                &__value {
+                    color: var(--main-color);
+
+                    &__unit {
+                        color: var(--system-text-white-color);
+                    }
+                }
+            }
+        }
+    }
+}
+
+.deposit-step-title {
+    font-size: var(--fs-subtitle);
+    font-weight: 600;
+    margin-bottom: 16px;
+}

@@ -1,0 +1,98 @@
+.mobile-recent-trade {
+	.td-recent-trades__markets,
+	.td-recent-trades__yours {
+		height: 100%;
+		overflow-x: hidden;
+		overflow-y: scroll;
+		position: relative;
+
+		&__negative {
+			color: var(--asks);
+		}
+
+		&__positive {
+			color: var(--bids);
+		}
+
+		.td-table-container {
+			bottom: 0;
+			display: flex;
+			flex-direction: column;
+			left: 0;
+			padding: 10px;
+			position: absolute;
+			right: 0;
+			top: 0;
+
+			.td-table {
+				background: transparent;
+				height: 100%;
+				width: 100%;
+
+				.td-table__head {
+					background: transparent;
+					display: block;
+					height: 22px;
+
+					tr {
+						background: transparent;
+						display: flex;
+						padding-right: 20px;
+
+						th {
+							background-color: transparent;
+							color: #848e9c;
+							font-size: 0.75em;
+							font-weight: 400;
+							padding: 2px 0 !important;
+							text-align: right;
+							width: calc(100% / 3);
+
+							:first-child {
+								text-align: left;
+							}
+						}
+					}
+				}
+
+				.td-table__body {
+					background: transparent;
+					color: #fff;
+					height: calc(100% - 22px);
+					padding-right: 15px;
+
+					::-webkit-scrollbar {
+						-webkit-appearance: none;
+						width: 5px;
+					}
+
+					::-webkit-scrollbar-thumb {
+						background-color: #c4c4c4;
+						border-radius: 4px;
+						box-shadow: 0 0 1px rgba(255, 255, 255, 0.5);
+					}
+
+					tr {
+						background: transparent;
+
+						td.td-table__empty:nth-child(2) {
+							text-align: center;
+						}
+
+						td {
+							background-color: transparent;
+							color: #fff;
+							font-size: 0.75em;
+							padding: 3px 0 !important;
+							text-align: right;
+
+							:first-child {
+								text-align: left;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

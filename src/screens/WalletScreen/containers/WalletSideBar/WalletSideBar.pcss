@@ -1,0 +1,93 @@
+.wallet-container-sidebar {
+	--sidebar-header-bg-color: rgba(51, 54, 69, 1);
+
+	margin: 0;
+	position: relative;
+	transition: all 0.5s;
+	width: 15%;
+
+	&--active {
+		width: 8rem;
+	}
+
+	&__header {
+		background-color: var(--sidebar-header-bg-color);
+		border-radius: 10px;
+		padding: 14px 20px;
+
+		* {
+			display: inline-block;
+		}
+
+		&__content {
+			color: var(--system-text-white-color);
+			font-size: 14px;
+			font-weight: 600;
+			margin-left: 10px;
+		}
+	}
+
+	&-menu {
+		align-items: center;
+		color: #999;
+		display: flex;
+		font-size: 0.875rem;
+		font-weight: 600;
+		height: 3.375rem;
+		justify-content: space-between;
+		line-height: 1.375rem;
+		padding: 0 1.25rem;
+
+		&__icon {
+			color: #000;
+			cursor: pointer;
+			font-size: 2rem;
+
+			&:hover {
+				color: var(--main-color);
+			}
+		}
+	}
+
+	&-list {
+		font-size: 1.2rem;
+		padding: 0 16px;
+		text-align: left;
+		width: 100%;
+
+		&__item {
+			align-items: center;
+			color: #fff;
+			display: flex;
+			margin-left: 36px;
+			padding: 1.25rem 0;
+			position: relative;
+
+			&__icon {
+				font-size: 1.2rem;
+				margin-right: 0.5rem;
+				margin-right: 4px;
+			}
+
+			&:hover {
+				backdrop-filter: var(--main-color) !important;
+				color: var(--main-color) !important;
+				cursor: pointer;
+			}
+
+			&--active {
+				backdrop-filter: var(--main-color) !important;
+				color: var(--main-color) !important;
+
+				/* &::after {
+					background-color: var(--main-color);
+					content: '';
+					height: 28px;
+					left: -14px;
+					position: absolute;
+					width: 2px;
+				} */
+			}
+		}
+	}
+}

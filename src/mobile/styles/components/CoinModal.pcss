@@ -1,0 +1,222 @@
+.coin-modal {
+	--footer-bg-color: rgba(51, 55, 69, 1);
+	--trending-item-bg-color: rgba(47, 49, 64, 1);
+
+	background: rgba(0, 0, 0, 0.81);
+	bottom: 0;
+	left: 0;
+	opacity: 0;
+	position: fixed;
+	right: 0;
+	top: 0;
+	transition: opacity 0.2s ease, visibility 0.2s ease;
+	visibility: hidden;
+	z-index: 999999;
+
+	&__container {
+		background-color: var(--subheader-background-color);
+		border-radius: 25px 25px 0 0;
+		bottom: 0;
+		display: flex;
+		flex-direction: column;
+		left: 0;
+		min-height: 70vh;
+		opacity: 0;
+		position: absolute;
+		right: 0;
+		transform: translateY(100%);
+		transition: opacity 0.3s ease, transform 0.5s ease; /* Combine transitions into one */
+	}
+
+	&__header {
+		position: relative;
+
+		&__title {
+			color: var(--system-text-grey-color);
+			font-weight: 400;
+			padding: 20px;
+			text-align: center;
+		}
+
+		&__search {
+			padding-bottom: 0.5rem;
+			position: relative;
+			text-align: center;
+
+			&__icon {
+				left: 2rem;
+				position: absolute;
+				top: 0.5rem;
+				transform: translateY(12%);
+			}
+
+			&__input {
+				background-color: rgb(var(--rgb-main-background-color));
+				border: none;
+				border-radius: 1000px;
+				color: var(--system-text-white-color);
+				font-size: var(--fs-text);
+				font-weight: 500;
+				outline: none;
+				padding: 0.5rem 1.25rem;
+				padding-left: 3.25rem;
+				width: 94%;
+
+				&::placeholder {
+					color: var(--system-text-grey-color);
+					font-size: var(--fs-caption);
+					font-weight: 400;
+				}
+			}
+		}
+
+		&__close {
+			align-items: center;
+			border-radius: 100vh;
+			color: white;
+			cursor: pointer;
+			display: flex;
+			font-weight: 600;
+			height: 30px;
+			justify-content: center;
+			position: absolute;
+			right: 2%;
+			top: 50%;
+			transform: translateY(-50%);
+			width: 30px;
+
+			& > span {
+				color: var(--main-color);
+				font-size: var(--fs-heading);
+			}
+		}
+
+		&__trending {
+			margin: 1rem 25px;
+
+			&__title {
+				color: var(--system-text-white-color);
+				font-size: var(--fs-text);
+				font-weight: 600;
+			}
+
+			&__list {
+				display: flex;
+				margin-top: 0.625rem;
+
+				&__item {
+					align-items: center;
+					background-color: var(--trending-item-bg-color);
+					border-radius: 1000px;
+					display: flex;
+					margin-right: 0.625rem;
+					margin-right: 0.75rem;
+					padding: 0.25rem;
+
+					.select-item {
+						img {
+							width: 1.5rem !important;
+						}
+
+						.label-primary {
+							color: var(--system-text-white-color);
+							font-size: var(--fs-text);
+							font-weight: 600;
+							margin-left: 0.375rem;
+						}
+
+						.label-secondary {
+							display: none;
+						}
+					}
+				}
+			}
+		}
+
+		&__body-title {
+			color: var(--system-text-white-color);
+			font-size: var(--fs-text);
+			font-weight: 600;
+			margin: 0 25px;
+		}
+	}
+
+	&__body {
+		max-height: 51vh;
+		overflow-y: auto;
+
+		&::-webkit-scrollbar {
+			width: 10px;
+		}
+
+		&::-webkit-scrollbar-thumb {
+			background: #fff;
+			border-radius: 8px;
+		}
+
+		&::-webkit-scrollbar-track {
+			background: rgba(0, 0, 0, 0.81);
+		}
+	}
+
+	&__item {
+		border-bottom: 1px solid var(--trending-item-bg-color);
+		color: #fff;
+		cursor: pointer;
+		font: 16px/25px Poppins, sans-serif;
+		font-style: normal;
+		font-weight: 600;
+		margin: 0 25px;
+		padding: 10px 8px;
+
+		&.coin-modal__item--active {
+			background-color: var(--profile-header-background-color, /* Add a fallback color here */);
+			border: 1px solid var(--system-yellow, /* Add a fallback color here */);
+			font-weight: bold;
+		}
+
+		.select-item {
+			display: flex;
+
+			.label-primary {
+				color: var(--system-text-white-color);
+				font-size: var(--fs-text);
+				font-weight: 600;
+				margin-left: 0.5rem;
+			}
+
+			.label-secondary {
+				color: var(--system-text-grey-color);
+				flex-basis: 40%;
+				font-size: var(--fs-caption);
+				font-weight: 400;
+				margin-left: auto;
+			}
+		}
+	}
+
+	&__footer {
+		background-color: var(--footer-bg-color);
+		border-radius: 1000px;
+		border-top: 0.5rem solid var(--subheader-background-color);
+		cursor: pointer;
+		font: 500 16px/24px Poppins, sans-serif;
+		margin-bottom: 20px;
+    	margin-left: 3vw;
+		margin-top: auto;
+		padding: 10px 0;
+		text-align: center;
+		width: 94vw;
+	}
+
+	&.coin-modal--active {
+		opacity: 1;
+		transition: opacity 0.2s ease, visibility 0.2s ease;
+		visibility: visible;
+
+		.coin-modal__container {
+			opacity: 1;
+			transform: translateY(0%);
+		}
+	}
+}

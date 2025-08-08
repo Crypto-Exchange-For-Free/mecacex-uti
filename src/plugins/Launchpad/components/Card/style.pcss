@@ -1,0 +1,190 @@
+.launchpad-card {
+    --texttext: #677185;
+    --description-text: #868e9b;
+    --bg-tag: #3acc8a;
+    --bg-tag-rgba: rgba(58, 204, 138, 0.1);
+    --bg: #232530;
+
+    font-size: 16px;
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    gap: 20px;
+    text-decoration: none;
+    color: var(--texttext);
+    background: var(--bg);
+    border-radius: 20px;
+    padding: 20px;
+
+    &:hover {
+        text-decoration: none;
+    }
+
+    &__banner {
+        position: relative;
+    }
+
+    &__tag {
+        text-decoration: none;
+        &:hover {
+            text-decoration: none;
+            
+        }
+        &-container {
+            position: absolute;
+            top: 6%;
+            left: 6%;
+        }
+    }
+
+    &__body {
+        width: calc(100% - 470px);
+        flex-wrap: wrap;
+    }
+
+    &__banner {
+        grid-column: span 1;
+        background-color: var(--banner-bg);
+        text-align: center;
+        color: var(--banner-text);
+        &__bg {
+            width: 340px;
+            object-fit: contain;
+        }
+
+        &__token {
+            width: 70px;
+            height: 70px;
+            border-radius: 100%;
+            overflow: hidden;
+        }
+
+        &__content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -32%);
+        }
+        &__title {
+            font-weight: 700;
+            font-size: 20px;
+            color: #fff;
+            margin-top: 12px;
+        }
+        &__price {
+            font-weight: 400;
+            font-size: 12px;
+            color: #868e9b;
+        }
+    }
+
+    &__body {
+        background-color: var(--body-bg);
+        color: var(--body-text);
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+
+        &__row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+    }
+
+    &__title {
+        font-weight: var(--font-weight-semibold);
+        font-size: var(--fs-title);
+        color: var(--white);
+    }
+
+    &__subtitle {
+        font-weight: var(--font-weight-bold);
+        font-size: 16px;
+        color: var(--description-text);
+        margin: 10px 0px 0 0;
+    }
+
+    &__info {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+
+        &-container {
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+        }
+        &-label {
+            font-weight: var(--font-weight-regular);
+            font-size: var(--fs-component);
+            color: var(--texttext);
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        &-value {
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--fs-component);
+            color: var(--white);
+        }
+    }
+
+    &__timer {
+        display: flex;
+        justify-content: space-between;
+        font-weight: var(--font-weight-regular);
+        font-size: var(--fs-component);
+        color: var(--texttext);
+
+        &-countdown {
+            display: flex;
+            gap: 0.5rem;
+        }
+    }
+
+    &__link {
+        display: block;
+        margin-top: 1rem;
+        font-family: var(--font-family);
+        font-weight: var(--font-weight-regular);
+        font-size: var(--fs-component);
+        text-decoration: none;
+        text-decoration-skip-ink: none;
+        color: var(--primary);
+
+        &--active {
+            border-radius: 40px;
+            padding: 6px 16px;
+            background-color: var(--primary);
+            color: var(--white);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 143%;
+            letter-spacing: 0.01em;
+            width: max-content;
+            margin-top: 10px;
+            text-decoration: none;
+            transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+
+            &:hover {
+                color: black;
+                background-color: rgb(var(--rgb-text-primary-color));
+                transform: scale(1.05);
+                color: var(--primary);
+                text-decoration: none;
+                img {
+                    fill: black;
+                    transition: fill 0.3s ease;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,126 @@
+.our-team-profile {
+    left: 0;
+    margin: 15px 16px 123px 16px;
+    max-width: 1185px;
+    right: 0;
+
+    &__back-button {
+        border-radius: 10px;
+        color: rgba(255, 255, 255, 0.6);
+        display: block;
+        font-size: 40px;
+        margin: 8px;
+        padding-left: 14px;
+        width: 70px;
+
+        &:hover {
+            background-color: rgb(13 9 0);
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+    }
+
+    .our-team-profile__profile {
+        display: flex;
+
+        .our-team-profile__profile__avatar {
+            border-radius: 12px;
+            height: 560px;
+            object-fit: cover;
+            width: 47%;
+        }
+
+        .our-team-profile__profile__information {
+            margin-left: 78px;
+            width: 51%;
+
+            .our-team-profile__profile__information__name {
+                background: var(--main-color-gradient);
+                background-clip: text;
+                color: transparent;
+                font-size: 36px;
+                font-weight: 800;
+                line-height: 54px;
+            }
+
+            .our-team-profile__profile__information__position {
+                color: var(--system-text-white-color);
+                font-size: 24px;
+                font-weight: 500;
+                line-height: 36px;
+            }
+
+            .our-team-profile__profile__information__description {
+                color: #c6c6c6;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 27px;
+                margin-top: 27px;
+            }
+
+            .our-team-profile__profile__information__divider {
+                border: 1px rgba(255, 255, 255, 0.2) solid;
+                margin-top: 37px;
+            }
+
+            .our-team-profile__profile__information__contact {
+                margin-top: 44px;
+
+                &__link {
+                    text-decoration: none;
+                }
+
+                .our-team-profile__profile__information__contact__item {
+                    color: #c6c6c6;
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 22px;
+                    margin-top: 20px;
+
+                    & > span {
+                        color: var(--system-text-white-color);
+                        display: inline-block;
+                        font-weight: 700;
+                        width: 120px;
+                    }
+                }
+            }
+
+            .our-team-profile__profile__information__icons {
+                font-size: 28px;
+                margin-top: 32px;
+                text-decoration: none;
+
+                a {
+                    color: var(--system-text-white-color);
+
+                    &:hover {
+                        color: #bbb;
+                    }
+                }
+
+                > a + a {
+                    margin-left: 25px;
+                }
+            }
+        }
+    }
+
+    .our-team-profile__description {
+        background-color: transparent !important;
+        color: var(--system-text-white-color) !important;
+        margin-top: 88px;
+
+        * {
+            background-color: transparent !important;
+            color: var(--system-text-white-color) !important;
+        }
+    }
+}
+
+@media (min-width: 1185px) {
+    .our-team-profile {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}

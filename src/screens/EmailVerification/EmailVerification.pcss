@@ -1,0 +1,97 @@
+.pg-emailverification-container {
+	--border-color: rgba(35, 37, 48, 1);
+	--background-color: rgba(23, 25, 35, 1);
+	--text-color: rgba(167, 169, 183, 1);
+
+	align-items: flex-start;
+    background: rgba(0, 0, 0, 0.5);
+	background-size: cover;
+	display: flex;
+	height: 170%;
+	height: calc(100vh - calc(var(--gap) * 9.84));
+	justify-content: center;
+	position: absolute;
+	width: 100%;
+    z-index: 2;
+
+	.pg-emailverification {
+		align-items: center;
+		background-color: var(--background-color);
+		border: 1px solid var(--border-color);
+		border-radius: 20px;
+		box-shadow: 0 10px 15px var(--shadow-color-level-2);
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		margin-top: 12%;
+		padding: 1rem;
+		position: relative;
+		width: calc(var(--big-gap) * 7.07);
+
+		&-close {
+			background-color: rgba(17, 18, 24, 1);
+			border-radius: 100px;
+			color: rgba(126, 126, 126, 1);
+			cursor: pointer;
+			font-size: 16px;
+			margin: 12px;
+			position: absolute;
+			right: 0;
+			top: 0;
+		}
+
+		&-title {
+			align-items: center;
+			color: var(--primary-text-color);
+			display: flex;
+			font-size: calc(var(--big-gap) * 0.23);
+			font-size: 24px;
+			font-weight: 600;
+			height: var(--big-gap);
+			justify-content: center;
+			width: 100%;
+		}
+
+		&-body {
+			display: flex;
+			flex-direction: column;
+			height: calc(var(--big-gap) * 3.6);
+			justify-content: space-around;
+
+			&-text {
+				align-items: center;
+				color: var(--text-color);
+				display: flex;
+				font-size: calc(var(--big-gap) * 0.27);
+				justify-content: center;
+				padding: 0 calc(var(--big-gap) * 0.9);
+				text-align: center;
+			}
+
+			&-container {
+				align-items: center;
+				display: flex;
+				justify-content: center;
+
+				&-button {
+					background: none;
+					border: none;
+					color: var(--secondary-contrast-cta-color);
+					cursor: pointer;
+					font-size: 16px !important;
+					font-size: calc(var(--big-gap) * 0.23);
+					font-weight: 700 !important;
+					outline: none;
+					padding: 8px;
+					text-decoration: underline;
+					transition: 0.2s;
+
+					&:hover {
+						color: var(--primary-text-color);
+						transition: 0.2s;
+					}
+				}
+			}
+		}
+	}
+}

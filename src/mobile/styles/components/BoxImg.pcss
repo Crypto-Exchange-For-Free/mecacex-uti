@@ -1,0 +1,57 @@
+.td-mobile-screen {
+    &__box-img {
+        height: 55vw;
+        max-height: 27.5em;
+        padding-bottom: var(--mobile-main-padding-size);
+        padding-top: var(--mobile-main-padding-size);
+        position: relative;
+        width: 100vw;
+
+        .td-mobile-cpn-loading {
+            height: 100%;
+            margin: 0;
+
+            img {
+                width: 3em;
+            }
+        }
+
+        .slick-dots {
+            bottom: -72px;
+            position: absolute;
+            transform: translateY(-2.5em);
+
+            li {
+                width: 14px;
+
+                .mobile-home-slider_custom-paging {
+                    background-color: #677185;
+                    border-radius: 5px;
+                    height: 4px;
+                    width: 20px;
+                }
+            }
+
+            .slick-active {
+                .mobile-home-slider_custom-paging {
+                    background-color: var(--main-color);
+                    border-radius: 5px;
+                    height: 4px;
+                    width: 20px;
+                }
+            }
+        }
+
+        .slick-slide {
+            padding: 0 var(--mobile-main-padding-size);
+
+            img {
+                border-radius: 0.625em;
+                display: block;
+                height: 50vw;
+                object-fit: cover;
+                width: inherit;
+            }
+        }
+    }
+}

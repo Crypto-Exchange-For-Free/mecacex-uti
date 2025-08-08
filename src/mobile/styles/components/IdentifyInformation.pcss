@@ -1,0 +1,137 @@
+.mobile-identify__information {
+	&__form {
+		h2 {
+			color: var(--main-color);
+			font-size: var(--fs-title);
+			margin-bottom: 0 !important;
+			margin-top: 16px;
+		}
+
+		h4 {
+			color: #fff;
+			font-size: var(--fs-subtitle);
+			margin-bottom: 16px !important;
+			margin-top: 10px;
+			font-weight: 400;
+		}
+
+		.form-group {
+			display: flex;
+			flex-direction: column;
+			margin-bottom: 1rem;
+			font-size: var(--fs-component);
+			.ant-select-selector{
+				border: none !important;
+				box-shadow: none !important;
+	
+			}
+			label{
+				font-weight: 600;
+			}
+			&__selected {
+				align-items: center;
+				background: var(--input-bg-color);
+				border: 1px solid var(--input-border-color);
+				border-radius: 8px;
+				display: flex;
+				height: 45px;
+				justify-content: center;
+				padding: 0 20px;
+				
+				&__country {
+					background:  var(--input-bg-color);
+					border: none;
+					width: 100%;
+					color: #fff;
+
+					&:focus-visible {
+						outline: none;
+					}
+				}
+			}
+
+			.form-control {
+				border: 1px solid var(--input-border-color);
+				border-radius: 8px;
+				color: #ffff;
+				font-size: 14px;
+				height: 45px;
+				padding: 0 20px;
+				background:  var(--input-bg-color);
+				&:focus-visible {
+					border: 1px solid var(--main-color);
+				}
+			}
+
+			.dateOfBirth {	
+					.ant-picker {
+						background: var(--input-bg-color);
+						border: none;
+						border: 1px solid var(--input-border-color);
+						border-radius: 8px;
+						height: 45px;
+						width: 100%;
+					}
+
+					.ant-picker-focused {
+						border-color: none;
+						border-right-width: none;
+						box-shadow: none;
+						outline: 0;
+					}
+
+					.ant-picker-input {
+						display: flex;
+						justify-content: between;
+					}
+			}
+		}
+	}
+
+	&__action {
+		margin-top: 6rem;
+
+		.btn__anebled {
+			background: var(--main-color);
+			border: navajowhite;
+			border-radius: 30px;
+			color: #fff;
+			cursor: pointer;
+			outline: none;
+			padding: 12px 60px;
+		}
+
+		.btn_disabled {
+			background: var(--button-primary-cta-background-color-disabled);
+			border: none;
+			border-radius: 30px;
+			cursor: not-allowed;
+			outline: none;
+			padding: 12px 60px;
+		}
+	}
+
+	[type='date'] {
+		background: #fff url(https://cdn1.iconfinder.com/data/icons/cc_mono_icon_set/blacks/16x16/calendar_2.png) 97% 50%
+			no-repeat;
+	}
+
+	[type='date']::-webkit-inner-spin-button {
+		display: none;
+	}
+
+	[type='date']::-webkit-calendar-picker-indicator {
+		opacity: 0;
+	}
+
+	.input-dob {
+		background-color: var(--body-background-color);
+		border: none;
+		color: var(--system-text-white-color, #fff);
+		outline: none;
+	}
+	
+}
+.ant-picker-panel-container{
+	background: var(--body-background-color) !important;
+}

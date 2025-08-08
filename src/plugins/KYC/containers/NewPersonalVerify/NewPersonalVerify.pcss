@@ -1,0 +1,76 @@
+.personal-verify {
+	.form-group__selected,
+ .dateOfBirth,
+ .form-control {
+		border-radius: 10px !important;
+	}
+
+	.dateOfBirth {
+		width: 100%;
+	}
+
+	.input-dob {
+		width: 30%;
+	}
+
+	&__modal {
+		&__back {
+			cursor: pointer;
+			display: inline-block;
+			font-size: 1.4rem;
+			margin-bottom: 1rem;
+
+			&:hover {
+				color: var(--main-color);
+			}
+		}
+	}
+
+	&__bottom {
+		&__button {
+			&__enabled {
+				background: var(--main-color);
+				border: navajowhite;
+				border-radius: 30px;
+				color: #fff;
+				cursor: pointer;
+				outline: none;
+				padding: 12px 60px;
+			}
+
+			&__disabled {
+				background: var(--button-primary-cta-background-color-disabled);
+				border: navajowhite;
+				border: none;
+				border-radius: 30px;
+				cursor: not-allowed;
+				outline: none;
+				padding: 12px 60px;
+			}
+		}
+	}
+
+	input:-webkit-autofill {
+		-webkit-box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		-webkit-text-fill-color: #ffff !important;
+	  }
+
+	  input:-webkit-autofill:focus {
+		-webkit-box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		-webkit-text-fill-color: #ffff !important;
+	  }
+
+	  input:-webkit-autofill:hover {
+		-webkit-box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		-webkit-text-fill-color: #ffff !important;
+	  }
+
+	  input:-webkit-autofill:active {
+		-webkit-box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		box-shadow: 0 0 0 1000px var(--input-bg-color, #171923) inset !important;
+		-webkit-text-fill-color: #ffff !important;
+	  }
+}

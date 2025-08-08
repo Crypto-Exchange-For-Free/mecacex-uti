@@ -1,0 +1,29 @@
+@import './containers/styles.pcss';
+
+/* @import './components/styles.pcss'; */
+
+.desktop-wallet-screen {
+	--bg-color: rgba(23, 25, 35, 1);
+	--border-color: rgba(35, 37, 48, 1);
+	--hover-tab-color: #f4a203;
+	--primary: #4a30d2;
+	--text-white-color: #fff;
+	--text-back-color: #000;
+
+	display: flex;
+	min-height: calc(100vh - 96px);
+
+	.desktop-wallet-screen-main {
+		flex-grow: 1;
+		height: 100%;
+
+		&__content {
+			&__container {
+				background-color: var(--bg-color);
+				border: 1px solid var(--border-color);
+
+				/* height: calc(100vh - 96px); */
+			}
+		}
+	}
+}

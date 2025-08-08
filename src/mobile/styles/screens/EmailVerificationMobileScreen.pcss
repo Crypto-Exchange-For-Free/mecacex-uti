@@ -1,0 +1,65 @@
+/* stylelint-disable */
+.pg-mobile-app {
+  .td-mobile-modal__block--open {
+    margin: 0 20px;
+  }
+  .td-mobile-email-verification {
+    .td-mobile-modal__header {
+      display: none;
+      &-title {
+        font-size: 12px;
+        flex: 2;
+        color: var(--primary-text-color);
+        text-align: left;
+      }
+      &-close {
+        flex: 0;
+      }
+      &-back {
+        display: none;
+      }
+    }
+    .pg-emailverification-container {
+      background: unset;
+      height: auto;
+
+      .pg-emailverification {
+        background: #212433;
+        box-shadow: none;
+        margin: 0;
+        &-title {
+          font-size: 20px;
+        }
+        &-body {
+          &-text {
+            padding: 0 12px;
+            font-size: 14px;
+            color: #A7A9B7;
+            text-align: left;
+          }
+
+          &-container {
+            &-button {
+              background: var(--button-primary-cta-background-color);
+            }
+          }
+        }
+      }
+    }
+    .pg-emailverification-body {
+      background: unset;
+	  height: calc(var(--big-gap)* 3)
+    }
+    .pg-emailverification-body-container {
+      button {
+        margin: 0 13px;
+        font-size: 14px;
+        text-transform: uppercase;
+		background-color: var(--main-color);
+		height: 44px;
+		border-radius: 20px;
+        color: var(--primary-text-color);
+      }
+    }
+  }
+}

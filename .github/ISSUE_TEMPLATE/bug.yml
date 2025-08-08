@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug encountered in Exchange
+labels: ['bug']
+
+body:
+    - type: markdown
+      attributes:
+          value: Thanks for taking the time to fill out this bug report!
+
+    - type: dropdown
+      id: bug-location
+      attributes:
+          label: In which step did you encounter the bug?
+          options:
+              - Desktop
+              - Mobile
+      validations:
+          required: true
+
+    - type: textarea
+      id: bug-description
+      attributes:
+          label: Bug description
+          description: >
+              Please enter a description
+      validations:
+          required: false
+
+    - type: textarea
+      id: steps-to-reproduce
+      attributes:
+          label: Steps to reproduce the problem
+          description: >
+              Please Enter Steps to reproduce the problem
+      validations:
+          required: false

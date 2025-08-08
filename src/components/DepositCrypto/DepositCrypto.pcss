@@ -1,0 +1,225 @@
+.cr-deposit-crypto {
+	--copyable-input-bg-color: rgba(35, 37, 48, 1);
+
+	background: transparent;
+	color: var(--table-text-color);
+	display: flex;
+	flex-direction: column;
+	font-size: var(--font-size);
+	padding: 0.5em;
+
+	div:nth-child(1) {
+		display: flex;
+		justify-content: space-between;
+	}
+
+	&__create {
+		align-items: center;
+		justify-content: center !important;
+		padding-top: calc(var(--gap) * 2);
+	}
+
+	.cr-deposit-info {
+		background-color: inherit;
+		font-size: calc(var(--gap) * 2.3);
+		line-height: 25px;
+		margin-bottom: calc(var(--gap) * 3);
+		width: 56%;
+	}
+
+	&__address {
+		border: var(--border-color) 1px solid;
+		border-radius: 10px;
+		padding: 20px 27px;
+
+		&__label {
+			font-size: var(--fs-text);
+			font-weight: 400;
+		}
+	}
+
+	&__copyable {
+		align-items: center;
+		display: flex;
+		justify-content: space-between;
+		margin-top: calc(var(--gap) * 6);
+
+		.input-group {
+			flex-direction: column;
+		}
+
+		input#copy_deposit_undefined {
+			background-color: var(--copyable-input-bg-color) !important;
+			border: none;
+			border-radius: 7px !important;
+			font-size: var(--fs-component);
+			font-weight: 500;
+			padding: 23px;
+			width: 110%;
+		}
+		input#copy_deposit_display {
+			background-color: var(--copyable-input-bg-color) !important;
+			border: none;
+			border-radius: 7px !important;
+			font-size: var(--fs-component);
+			font-weight: 500;
+			padding: 23px;
+			width: 110%;
+		}
+
+		fieldset {
+			&:focus,
+			&:focus-within {
+				.cr-deposit-crypto__copyable-area {
+					border-color: var(--input-border-color-active);
+				}
+			}
+		}
+
+		.custom-input {
+			width: 83%;
+		}
+
+		&-title {
+			background-color: inherit;
+			color: var(--table-text-color);
+			font-size: calc(var(--gap) * 2);
+			margin-left: var(--gap);
+		}
+
+		&-area {
+			margin-top: calc(var(--gap) * -1.1);
+
+			.input-group {
+				&:first-child {
+					border-radius: 0.3rem;
+
+					&:focus-within {
+						border-color: var(--input-border-color-active);
+
+						label,
+						legend {
+							color: var(--input-legend-color-active);
+						}
+					}
+				}
+
+				&-append {
+					margin-top: 11px;
+
+					button {
+						background-color: var(--main-color) !important;
+						border: none !important;
+						color: rgb(var(--rgb-body-profile-background-color));
+						font-size: var(--fs-text);
+						font-weight: 600;
+						font-weight: 700;
+						padding: 9px 45px;
+					}
+				}
+			}
+		}
+		&-getwidth{
+			font-size:var(--fs-component) ;
+			position: absolute;
+			left: -9999px;
+		}
+
+		.cr-copyable-text-field {
+			&__input {
+				background: inherit;
+
+				input {
+					background: unset;
+					color: var(--input-background-color);
+				}
+			}
+		}
+	}
+
+	&__qr-code {
+		left: 172px;
+		position: absolute;
+		top: 72%;
+		z-index: 10;
+
+		&__data {
+			background-color: white;
+			margin-left: -32px;
+			margin-top: 20px;
+			padding: 0.5rem;
+
+			::before {
+				background-color: white;
+				content: "";
+				height: 9px;
+				left: 6px;
+				position: absolute;
+				top: 37px;
+				transform: rotate(45deg);
+				width: 9px;
+			}
+		}
+	}
+
+	.qr-code {
+		svg {
+			border: 1px solid var(--primary-text-color);
+		}
+	}
+}
+
+.note {
+	display: flex;
+	justify-content: flex-start;
+
+	&__right {
+		background-color: inherit;
+		color: #f4ecf7;
+		flex-direction: column !important;
+		font-size: var(--fs-text);
+		justify-content: flex-start !important;
+		line-height: 25px;
+		margin-bottom: calc(var(--gap) * 3);
+		width: 70%;
+
+		.textnote {
+			&__textj {
+				color: wheat;
+				font-weight: 600;
+			}
+		}
+	}
+
+	&__left {
+		flex-direction: column !important;
+		float: left;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.cr-deposit-crypto {
+		padding: 0;
+
+		.cr-deposit-info {
+			text-align: center;
+			width: 100%;
+		}
+
+		.cr-deposit-crypto__copyable-area {
+			height: calc(var(--gap) * 5);
+
+			.input-group {
+				align-items: center;
+
+				input {
+					font-size: 0.85em;
+				}
+
+				.input-group-append {
+					height: 2.65em;
+				}
+			}
+		}
+	}
+}

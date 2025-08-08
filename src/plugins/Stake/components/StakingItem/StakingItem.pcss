@@ -1,0 +1,171 @@
+.desktop-staking-list-screen__staking-list__stake-item {
+	border-bottom: 1pt solid rgb(var(--rgb-silver-28));
+
+	&__sold-out-badge {
+		background-color: rgb(var(--rgb-bombay));
+		border-radius: 2px;
+		color: rgb(var(--rgb-raven));
+		font-size: 12px;
+		font-weight: 600;
+		padding: 0.3em 0.8em;
+		position: absolute;
+		right: 0;
+		text-align: center;
+		top: 0;
+	}
+
+	.progress-bar {
+		background-color: var(--main-color);
+	}
+
+	&__btn {
+		border-radius: 4px;
+		box-sizing: border-box;
+		cursor: pointer;
+		display: inline-flex;
+		font-size: 14px;
+		font-weight: 600;
+		justify-content: center;
+		min-height: 24px;
+		min-width: 90px;
+		outline: none;
+		overflow: hidden;
+		text-align: center;
+		text-overflow: ellipsis;
+
+		/* transition-duration: 0.4s; */
+
+		&--stake {
+			background-color: var(--main-color);
+			color: var(--system-text-white-color, #fff);
+			padding: 4px 12px;
+		}
+
+		&--stake:hover {
+			background-color: var(--header-table-background-color);
+			color: var(--system-text-white-color);
+		}
+
+		&--sold-out {
+			background-color: rgb(var(--rgb-header-background-color));
+			border: 1px solid rgb(var(--rgb-thunder-bird));
+			color: rgb(var(--rgb-thunder-bird));
+			padding: 4px;
+			width: 100px;
+		}
+
+		&--sold-out:hover {
+			color: rgb(var(--rgb-thunder-bird));
+		}
+
+		&--upcoming {
+			background-color: rgb(var(--rgb-header-background-color));
+			border: 1px solid var(--main-color);
+			color: var(--main-color);
+			padding: 4px;
+			width: 100px;
+		}
+
+		&--upcomging:hover {
+			color: var(--main-color);
+		}
+
+		&--view {
+			background-color: rgb(var(--rgb-header-background-color));
+			border: 1px solid var(--main-color);
+			color: var(--main-color);
+			padding: 4px;
+			width: 100px;
+		}
+
+		&--view:hover {
+			color: var(--main-color);
+		}
+	}
+
+	&__img {
+		border-radius: 20px;
+		box-sizing: border-box;
+		flex: 0 0 auto;
+		height: 30px;
+		margin: 0 1em 0 0;
+		max-width: 100%;
+		min-width: 0;
+		width: 30px;
+	}
+
+	&__estAPY {
+		box-sizing: border-box;
+		color: var(--green);
+		font-size: 16px;
+		font-weight: 600;
+
+		/* width: 40px; */
+	}
+
+	&__durations {
+		.durations__btn {
+			align-items: center;
+			appearance: none;
+			background-color: transparent;
+			border: 1px solid grey;
+			border-radius: 4px;
+			box-shadow: none;
+			box-sizing: border-box;
+			color: var(--system-text-white-color, #000);
+			cursor: pointer;
+			display: flex;
+			font-size: 14px;
+			font-weight: 500;
+			justify-content: center;
+			margin: 0 6px 3px 0;
+			min-height: 24px;
+			min-width: 52px;
+			outline: none;
+			overflow: hidden;
+			padding: 6px 12px;
+			text-align: center;
+			text-decoration: none;
+			text-overflow: ellipsis;
+			user-select: none;
+			white-space: nowrap;
+			width: 36px;
+			word-break: keep-all;
+		}
+
+		.active {
+			border: 1px solid var(--main-color);
+			color: rgb(var(--rgb-primary-text-color));
+			font-weight: 800;
+		}
+	}
+
+	&__locked-amount {
+		color: rgb(var(--rgb-default-text-color));
+		font-size: 16px;
+		font-style: normal;
+		font-weight: 600;
+	}
+
+	&__progress {
+		font-size: 10px;
+		height: 5%;
+		margin-top: 2%;
+	}
+
+	&__timer {
+		&__countdown {
+			flex-direction: row;
+
+			&__item {
+				border: 1px solid var(--main-color);
+				flex: 1 1 auto;
+				font-size: 1rem;
+				margin: 5px;
+				padding: 0.25rem 1rem;
+				text-align: center;
+				width: 70px;
+			}
+		}
+	}
+}

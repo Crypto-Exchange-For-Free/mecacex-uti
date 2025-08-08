@@ -1,0 +1,143 @@
+.identify__information {
+	--kyc--title-text-color: rgba(195, 195, 195, 1);
+
+	&__form {
+		h2 {
+			color: var(--system-text-white-color);
+			font-size: var(--fs-title);
+			margin-bottom: 0 !important;
+		}
+
+		p {
+			color: var(--kyc--title-text-color);
+			font-size: var(--fs-component);
+			font-weight: 400;
+			margin-bottom: 20px !important;
+			margin-top: 10px;
+		}
+		.ant-select-selector{
+			border: none !important;
+			box-shadow: none !important;
+
+		}
+		.form-group {
+			input:-webkit-autofill,
+			input:-webkit-autofill:hover,
+			input:-webkit-autofill:focus {
+				border: 1px solid var(--kyc-border-color) !important;
+				-webkit-box-shadow: 0 0 0 1000px var(--new-verify-account-bg) inset !important;
+				-webkit-text-fill-color: var(--input-text-color) !important;
+				transition: background-color 5000s ease-in-out 0s !important;
+			}
+
+			display: flex;
+			flex-direction: column;
+			margin-bottom: 2rem;
+
+			&__selected {
+				align-items: center;
+				background: transparent;
+				border: 1px solid var(--kyc-border-color);
+				border-radius: 30px;
+				color: #ffff;
+				display: flex;
+				height: 45px;
+				justify-content: center;
+				padding: 0 20px;
+
+				&__country {
+					background: transparent;
+					border: none;
+					color: #ffff;
+					width: 100%;
+
+					&:focus-visible {
+						outline: none;
+					}
+				}
+			}
+
+			.form-control {
+				background: var(--header-background-color);
+				border-radius: 30px;
+				color: #ffff;
+				font-size: 14px;
+				height: 45px;
+				padding: 0 20px;
+			}
+
+			.dateOfBirth {
+				align-items: center;
+				background: transparent;
+				border: 1px solid var(--kyc-border-color);
+				border-radius: 30px;
+				display: flex;
+				height: 45px;
+				padding: 0 10px;
+
+				.ant-picker {
+					border: none;
+					flex-grow: 1 !important;
+				}
+
+				.ant-picker-focused {
+					border-color: none;
+					border-right-width: none;
+					box-shadow: none;
+					outline: 0;
+				}
+			}
+		}
+
+		.kyc-fullname-input {
+			background: transparent !important;
+			border: 1px solid var(--kyc-border-color) !important;
+		}
+	}
+
+	&__action {
+		margin-top: 6rem;
+
+		.btn__anebled {
+			background: var(--main-color);
+			border: navajowhite;
+			border-radius: 30px;
+			color: #fff;
+			cursor: pointer;
+			outline: none;
+			padding: 12px 60px;
+		}
+
+		.btn_disabled {
+			background: var(--button-primary-cta-background-color-disabled);
+			border: navajowhite;
+			border: none;
+			border-radius: 30px;
+
+			/* color: var(--button-primary-cta-text-color-disabled); */
+			cursor: not-allowed;
+			outline: none;
+			padding: 12px 60px;
+		}
+	}
+
+	[type='date'] {
+		background: #fff url(https://cdn1.iconfinder.com/data/icons/cc_mono_icon_set/blacks/16x16/calendar_2.png) 97% 50%
+			no-repeat;
+	}
+
+	[type='date']::-webkit-inner-spin-button {
+		display: none;
+	}
+
+	[type='date']::-webkit-calendar-picker-indicator {
+		opacity: 0;
+	}
+
+	.input-dob {
+		background-color: var(--header-background-color);
+		border: none;
+		color: var(--system-text-white-color, #fff);
+		outline: none;
+	}
+}

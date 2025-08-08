@@ -1,0 +1,77 @@
+.referral-container-content {
+    max-width: 45vw;
+    background-color: rgb(var(--rgb-body-background-color));
+    border: 1px solid rgba(var(--rgb-border-color), 1);
+    border-radius: 10px;
+    padding: 38px 47px;
+
+    &__item {
+        display: flex;
+        margin-bottom: 21px;
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        &__data-field {
+            background-color: rgba(var(--rgb-border-color), 1);
+            border-radius: 7px;
+            display: flex;
+            flex: 1;
+
+            &__tag {
+                color: rgba(var(--rgb-text-grey), 1);
+                font-size: var(--fs-component);
+                font-weight: var(--font-weight-semibold);
+                margin: 20px;
+            }
+
+            &__content {
+                background-color: transparent;
+                border: none;
+                color: var(--rgb-text-white);
+                flex: 1;
+                font-size: var(--fs-medium);
+                font-weight: var(--font-weight-medium);
+                margin: 20px 0;
+                outline: none;
+                width: 0;
+            }
+        }
+
+        &__button--primary,
+        &__button {
+            background-color: rgba(var(--rgb-component-background-color), 1);
+            border-radius: 7px;
+            cursor: pointer;
+            margin-left: 12px;
+            padding: 20px;
+
+            &__qr-code {
+                background-color: var(--rgb-text-white);
+                cursor: default;
+                padding: 10px;
+                position: absolute;
+                transform: translate(-50%, 22%);
+                transition: fade 0.5s linear;
+            }
+        }
+
+        &__button--primary {
+            background-color: var(--primary);
+        }
+
+        &__invite {
+            background-color: var(--primary);
+            color: rgb(var(--rgb-text-white));
+            border-radius: 100px;
+            cursor: pointer;
+            font-size: var(--fs-component);
+            font-weight: var(--font-weight-bold);
+            margin-top: 26px;
+            padding: 12px;
+            text-align: center;
+            width: 100%;
+        }
+    }
+}

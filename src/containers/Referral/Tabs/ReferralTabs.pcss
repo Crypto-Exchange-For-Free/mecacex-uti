@@ -1,0 +1,94 @@
+.Referral-tabs {
+    margin-top: 2%;
+
+    &__header {
+        align-items: center;
+        border-bottom: 1px solid rgb(var(--rgb-border-color));
+        display: flex;
+        gap: 20px;
+
+        &__item {
+            cursor: pointer;
+            font-size: var(--fs-component);
+            font-weight: var(--font-weight-bold);
+            padding: 20px 14px;
+            position: relative;
+            transition: all 0.5s ease;
+
+            &.active {
+                color: rgb(var(--rgb-text-white));
+
+                &::after {
+                    background: rgb(var(--rgb-primary-color));
+                    border-radius: 10px;
+                    bottom: 0;
+                    content: '';
+                    height: 3px;
+                    left: 0;
+                    position: absolute;
+                    width: 100%;
+                }
+            }
+        }
+    }
+
+    &__body {
+        padding: 38px 0;
+    }
+
+    &__overview {
+        display: grid;
+        gap: 23px;
+        grid-template-columns: repeat(4, 1fr);
+
+        &__card {
+            align-items: end;
+            background: rgb(var(--rgb-body-background-color));
+            border: 1px solid rgb(var(--rgb-border-color));
+            color: rgb(var(--rgb-text-white));
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            padding: 35px;
+        }
+
+        &__lable {
+            font-size: var(--fs-component);
+            font-weight: var(--font-weight-regular);
+            text-align: right;
+        }
+
+        &__title {
+            font-size: var(--fs-title);
+            font-weight: var(--font-weight-bold);
+            text-align: right;
+        }
+    }
+
+    &__status {
+        background: rgba(58, 204, 138, 0.2);
+        padding: 7px 24px;
+        color: var(--primary);
+        max-height: 30px;
+        border-radius: 20px;
+        font-weight: 600;
+        text-transform: uppercase;
+        font-size: var(--fs-text);
+        max-width: 100px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        &--waiting {
+            background: rgba(23, 25, 35, 1);
+            color: rgba(134, 142, 155, 1);
+        }
+    }
+
+    &__currency {
+        background-color: rgba(33, 125, 83, 0.91);
+        border-radius: 4px;
+        color: var(--rgb-text-white);
+    }
+}

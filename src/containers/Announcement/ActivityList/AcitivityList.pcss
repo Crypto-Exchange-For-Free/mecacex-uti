@@ -1,0 +1,142 @@
+@keyframes text-moving-leftright {
+	0%,
+	20% {
+		left: 0%;
+		transform: translateX(0%);
+	}
+
+	80%,
+	100% {
+		left: 100%;
+		transform: translateX(-100%);
+	}
+}
+
+.text-moving-container {
+	height: 100%;
+	position: absolute;
+	top: 0;
+	white-space: nowrap;
+
+	span {
+		display: inline-block;
+		margin-top: 0.5rem;
+	}
+}
+
+.text-moving-animate {
+	animation: text-moving-leftright 4s infinite alternate ease-in-out;
+
+	span {
+		margin-left: 2rem;
+		margin-right: 2rem;
+	}
+}
+
+.home-activity-list {
+	--padding-item: 1rem;
+
+	margin-left: calc(var(--padding-item) * -1);
+	margin-right: calc(var(--padding-item) * -1);
+	margin-top: 3rem;
+	margin-bottom: 6rem;
+
+	.slick-slider{
+		height: 200px !important;
+	}
+	.activity {
+		&-slider {
+			margin-left: 1rem;
+
+			.slick-slide {
+				max-width: 80% !important;
+			}
+
+			.slick-track {
+				height: 75px !important;
+			}
+		}
+
+		&-photo {
+			img {
+				border-radius: 20px;
+				height: 200px;
+				object-fit: cover;
+				width: 100%;
+			}
+		}
+
+		&-wrapper {
+			border-radius: 15px;
+			padding: 0 var(--padding-item);
+		}
+
+		&-detail {
+			background-color: transparent;
+			border-radius: 0 0 20px 20px;
+			overflow: hidden;
+			padding: 1.5rem 2rem;
+			position: relative;
+
+			&__title {
+				color: var(--system-white-text-color, #ffff);
+				font-size: 1.25rem;
+				font-weight: bold;
+			}
+		}
+
+		&-icon {
+			margin: 2rem 0;
+
+			svg {
+				border-radius: 5px;
+			}
+		}
+
+		&-description {
+			color: var(--system-text-white-color, #000);
+			font-size: 1.25rem;
+			font-weight: 600;
+			width: 70% !important;
+
+			.activity-time {
+				color: var(--system-text-white-color, #999);
+				margin-left: 2rem;
+			}
+		}
+
+		&-link {
+			color: var(--primary);
+			font-size: 1.25rem;
+			padding-right: var(--padding-item);
+			width: 30%;
+		}
+	}
+
+	.slick-dots {
+		transform: translateY(2rem);
+		li {
+			height: auto !important;
+
+			button {
+				background: #e0e3ed;
+				border-radius: 100px;
+				height: 0.5rem;
+				padding: 0;
+				width: 2rem;
+
+				&::before {
+					content: '';
+					height: 0;
+					width: 0;
+				}
+			}
+		}
+
+		.slick-active {
+			button {
+				background: var(--primary);
+			}
+		}
+	}
+}

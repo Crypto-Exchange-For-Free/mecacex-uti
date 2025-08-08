@@ -1,0 +1,29 @@
+export const LAUNCHPAD_FETCH = 'launchpad/FETCH';
+export const LAUNCHPAD_DATA = 'launchpad/DATA';
+export const LAUNCHPAD_ERROR = 'launchpad/ERROR';
+
+export const LAUNCHPAD_DETAIL_FETCH = 'launchpad/DETAIL_FETCH';
+export const LAUNCHPAD_DETAIL_DATA = 'launchpad/DETAIL_DATA';
+export const LAUNCHPAD_DETAIL_ERROR = 'launchpad/DETAIL_ERROR';
+
+export const LAUNCHPAD_ESTIMATE_BONUS_FETCH = 'launchpad/ESTIMATE_BONUS_FETCH';
+export const LAUNCHPAD_ESTIMATE_BONUS_DATA = 'launchpad/ESTIMATE_BONUS_DATA';
+export const LAUNCHPAD_ESTIMATE_BONUS_ERROR = 'launchpad/ESTIMATE_BONUS_ERROR';
+export const UPDATE_ESTIMATE_BONUS_FORM = 'launchpad/UPDATE_ESTIMATE_BONUS_FORM';
+export const RESET_ESTIMATE_BONUS = 'launchpad/RESET_ESTIMATE_BONUS';
+
+export const LAUNCHPAD_PAYMENT_POST = 'launchpad/PAYMENT_POST';
+export const LAUNCHPAD_PAYMENT_DATA = 'launchpad/PAYMENT_DATA';
+export const LAUNCHPAD_PAYMENT_ERROR = 'launchpad/PAYMENT_ERROR';
+export const LAUNCHPAD_PAYMENT_RESET = 'launchpad/PAYMENT_RESET';
+
+export const LAUNCHPAD_HISTORY_FETCH = 'launchpad/HISTORY_FETCH';
+export const LAUNCHPAD_HISTORY_DATA = 'launchpad/HISTORY_DATA';
+export const LAUNCHPAD_HISTORY_ERROR = 'launchpad/HISTORY_ERROR';
+export const LAUNCHPAD_HISTORY_WORKER_FETCH = 'launchpad/HISTORY_WORKER_FETCH';
+export const LAUNCHPAD_HISTORY_WORKER_STOP = 'launchpad/LAUNCHPAD_HISTORY_WORKER_STOP';
+
+export const SHOW_MODAL = 'SHOW_MODAL';
+export const HIDE_MODAL = 'HIDE_MODAL';
+export const SET_MODAL_VIEW = 'SET_MODAL_VIEW';
+export const SET_MODAL_TYPE = 'SET_MODAL_TYPE';

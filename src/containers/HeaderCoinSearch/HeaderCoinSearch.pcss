@@ -1,0 +1,102 @@
+.header-coin-search {
+    --grey-font: rgba(68, 71, 82, 1);
+
+    min-width: 140px;
+    position: relative;
+
+    &__container {
+        border: 1px solid var(--border-color);
+        border-radius: 50px;
+
+        > * {
+            display: inline-block !important;
+        }
+
+        img.header-coin-search__icon {
+            height: 16px;
+            margin: 12.5px;
+            transform: translateY(-1px);
+            width: 16px;
+        }
+
+        .header-coin-search__input {
+            background-color: transparent;
+            border: none;
+            transform: translateY(1px);
+            width: calc(100% - 41px);
+
+            &:focus {
+                outline: none;
+            }
+
+            &::placeholder {
+                color: var(--grey-font);
+            }
+        }
+    }
+
+    &__list {
+        background-color: var(--header-dropdown-bg-color);
+        border-radius: 10;
+        border-radius: 10px;
+        max-height: 308px;
+        overflow-y: scroll;
+        padding: 8px;
+        position: absolute;
+        top: 51px;
+        transition: all 0.2s ease;
+        width: 150%;
+        z-index: 9;
+
+        &__item {
+            border-radius: 5px;
+            color: var(--system-text-white-color);
+            display: block;
+            font-size: 400;
+            padding: 3px;
+            text-decoration: none;
+
+            > * {
+                display: inline-block !important;
+            }
+
+            > * + * {
+                margin-left: 10px;
+            }
+
+            &__icon {
+                height: 30px;
+                margin: 1px;
+                width: 30px !important;
+            }
+
+            &__id {
+                font-weight: 700;
+            }
+
+            &__name {
+                color: var(--system-text-white-color);
+                opacity: 0.7;
+            }
+
+            &:hover {
+                background-color: var(--header-dropdown-hover-bg-color);
+                color: var(--system-text-white-color);
+                cursor: pointer;
+                text-decoration: none;
+            }
+        }
+
+        &__not-found {
+            color: var(--system-text-white-color);
+            opacity: 0.7;
+            padding: 10px;
+            text-align: center;
+            width: 100%;
+
+            &:hover {
+                cursor: not-allowed;
+            }
+        }
+    }
+}

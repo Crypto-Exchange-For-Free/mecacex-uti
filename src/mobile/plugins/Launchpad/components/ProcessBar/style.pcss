@@ -1,0 +1,57 @@
+.launchpad-process-bar-mobile {
+    --bg: rgba(103, 113, 133, 0.1);
+    --bg-tag: rgba(58, 204, 138, 0.1);
+    --bg-commission: rgba(255, 163, 0, 0.1);
+    --cl--commission: rgba(255, 163, 0, 1);
+    --bg-end: rgba(197, 197, 197, 0.1);
+    --cl--end: rgba(197, 197, 197, 1);
+    border-radius: 100px;
+    width: 100%;
+    height: 20px;
+    background: var(--bg);
+    position: relative;
+
+    &__progress {
+        height: 100%;
+        border-radius: 100px;
+    }
+
+    &__label {
+        position: absolute;
+        top: -20px;
+        right: 0;
+        font-size: 12px;
+        color: var(--primary);
+    }
+
+    &--upcoming &__progress {
+        background-color: var(--bg-commission);
+    }
+
+    &--active &__progress {
+        background-color: var(--bg-tag);
+    }
+
+    &--completed &__progress {
+        background-color: var(--bg-end);
+    }
+    &__content {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        font-size: var(--fs-caption);
+        width: max-content;
+        &--upcoming {
+            color: var(--cl--commission);
+        }
+
+        &--active {
+            color: var(--primary);
+        }
+
+        &--completed {
+            color: var(--cl--end);
+        }
+    }
+}

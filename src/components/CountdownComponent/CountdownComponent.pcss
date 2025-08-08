@@ -1,0 +1,39 @@
+.countdown-component {
+    color: var(--main-color);
+    .unit{
+        margin-right: 10px;
+    }
+}
+.countdown-component.sell {
+    color: rgb(var(--rgb-asks));
+}
+
+.countdown {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    &-group {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        &-wapper {
+            position: relative;
+        }
+    }
+
+    &-number {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+        font-weight: 800;
+        font-size: 24px;
+        color: var(--primary-color);
+    }
+    &-label {
+        font-weight: 600;
+        font-size: 14px;
+        color: #677185;
+    }
+}

@@ -1,0 +1,328 @@
+.footerDesktop-screen {
+	--email-boder-color: rgb(48, 49, 57);
+	--email-background-color: rgb(35, 37, 48);
+	--email-button-color: rgba(35, 37, 48, 1);
+
+	background: rgb(23, 23, 26);
+	background-size: contain;
+	color: white;
+	font-size: var(--fs-text);
+	margin-bottom: -20px;
+
+	.container-footer-screen {
+		margin: 0 20px;
+
+		@media screen and (min-width: 1200px) {
+			margin: 0 5%;
+		}
+	}
+
+	.footer {
+		padding-bottom: 20px;
+		padding-top: 45px;
+
+		&__logo {
+            flex-basis: 35%;
+
+			.logo {
+				width: 20rem;
+			}
+
+			&__img {
+                > img {
+                    width: 14rem;
+                }
+
+				&:hover {
+					img {
+						transform: translateY(-4px);
+						transition: all 0.5s;
+					}
+				}
+			}
+
+			&__desc {
+				color: var(--default-text-color);
+				max-width: 250px;
+				padding-top: 20px;
+			}
+
+            p.footer__info__item  {
+                margin: 0 64px 0 0;
+                display: block;
+                color: var(--system-text-white-color);
+                opacity: 0.33;
+
+                &:hover {
+                    opacity: 1;
+                }
+            }
+		}
+
+		&__info {
+            &:last-child {
+                flex-basis: 30%;
+            }
+
+			&__field-email {
+				background-color: var(--email-background-color);
+				border: 2px solid var(--email-boder-color);
+				border-radius: 100px;
+				margin-bottom: 20px;
+				padding: 8px;
+                display: flex;
+                align-items: center;
+
+				input {
+					background-color: transparent;
+					border: none;
+					margin-left: 4%;
+                    font-size: var(--fs-text);
+                    flex-basis: 64%;
+                    min-width: 0;
+
+                    &::placeholder {
+                        font-size: var(--fs-text);
+                        color: rgba(255, 255, 255, 0.58);
+                    }
+
+					&:focus {
+						outline: none;
+					}
+				}
+
+				button {
+					background-color: var(--main-color);
+					border: none;
+					border-radius: 100px;
+					color: rgba(35, 37, 48, 1);
+					font-size: var(--fs-text);
+					font-weight: 600;
+					height: 48px;
+					flex-basis: 36%;
+
+					&:hover {
+						background-color: var(--password-strength-meter-strong);
+						box-shadow: 0 10px 20px rgb(7 125 117 / 23%);
+					}
+				}
+			}
+
+			&__description {
+				color: var(--default-text-color);
+				opacity: 0.6;
+			}
+
+			&__title {
+				font-size: 18px;
+				font-weight: 700;
+				letter-spacing: 0.5px;
+			}
+
+			&__item {
+				color: var(--system-text-white-color);
+				display: list-item;
+				margin-left: 16px;
+                opacity: 0.78;
+				padding-bottom: 2px;
+
+				&__icon {
+					color: var(--main-color);
+					margin-right: 10px;
+				}
+
+				a {
+					color: var(--default-text-color);
+
+					&:hover {
+						color: white;
+						cursor: pointer;
+						text-decoration: none;
+						transition: all 0.4s;
+                        opacity: 1;
+					}
+				}
+
+				link {
+					color: var(--default-text-color);
+
+					&:hover {
+						color: white;
+						transition: all 0.4s;
+					}
+				}
+
+				&:hover {
+					color: white;
+                    opacity: 1;
+					transition: all 0.4s;
+				}
+			}
+		}
+
+		&__news {
+			&__title {
+				font-size: 18px;
+				font-weight: 500;
+				letter-spacing: 0.5px;
+			}
+
+			&__take-email {
+				&__label {
+					color: var(--default-text-color);
+				}
+
+				&__input {
+					&::placeholder {
+						color: white;
+						opacity: 0.7;
+					}
+
+					background-color: rgb(72, 74, 90);
+					border: 0.5px solid white;
+					border-radius: 10px;
+					color: white;
+					height: 40px;
+					outline: none;
+					padding-left: 10px;
+					width: 200px;
+				}
+
+				&__btn {
+					background: #efb91c;
+					border-radius: 7px;
+					cursor: pointer;
+					margin-left: 15px;
+					padding: 9.5px;
+
+					&:hover {
+						background: rgb(27, 226, 143);
+						transition: all 0.3 ease-out;
+					}
+				}
+			}
+
+			&__list-icon {
+				align-items: center;
+				display: flex;
+				flex-direction: row;
+				justify-content: flex-end;
+				margin-top: -18px;
+
+				a {
+					outline: none;
+					text-decoration: none;
+				}
+
+				&__item {
+					a {
+						color: white;
+						outline: none;
+						text-decoration: none;
+					}
+
+					padding-left: 20px;
+				}
+			}
+		}
+
+		&__copyright {
+			color: var(--default-text-color);
+			font-size: var(--fs-text);
+			padding-bottom: 1.8rem;
+			padding-top: 1.8rem;
+			text-align: center;
+
+			a {
+				font-size: 18px;
+				outline: none;
+				text-decoration: none;
+			}
+		}
+	}
+
+	.white-line {
+		border-bottom: 0.1px solid rgba(48, 49, 57, 1);
+	}
+
+    @media screen and (max-width: 1300px) {
+        .footer__info__field-email {
+            button {
+                font-size: var(--fs-caption);
+                font-weight: 700;
+            }
+            input {
+                font-size: var(--fs-caption);
+
+                &::placeholder {
+                    font-size: var(--fs-caption);
+                }
+            }
+        }
+    }
+
+    @media screen and (max-width: 1100px) {
+        .footer__info__field-email {
+            padding: 4px;
+
+            button {
+                font-size: var(--fs-caption);
+                font-weight: 700;
+                flex-basis: 42%;
+                height: 36px;
+            }
+            input {
+                flex-basis: 58%;
+                font-size: var(--fs-caption);
+
+                &::placeholder {
+                    font-size: var(--fs-caption);
+                }
+            }
+        }
+    }
+
+	@media screen and (max-width: 900px) {
+		font-size: var(--fs-text);
+
+		.footer__info__title {
+			font-size: 17px;
+		}
+
+		.footer__news__title {
+			font-size: 17px;
+		}
+
+		.footer__news__take-email__input {
+			padding-left: 5px;
+			width: 120px;
+		}
+
+		.footer__news__list-icon__item {
+			font-size: 30px;
+		}
+	}
+
+	@media screen and (max-width: 800px) {
+		font-size: var(--fs-caption);
+
+		.footer__info__title {
+			font-size: 15px;
+		}
+
+		.footer__news__title {
+			font-size: 15px;
+		}
+
+		.footer__news__take-email__input {
+			width: 100px;
+		}
+	}
+}
+
+/* // pcss cũ để ko bị mất class cho những thằng liên quan */
+
+/*
+.pg-logo__img {
+	height: calc(var(--gap) * 8.33);
+} */

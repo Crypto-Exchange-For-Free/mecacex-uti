@@ -1,0 +1,65 @@
+.referralMobile-friends {
+    &__body {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+    }
+    &__card {
+        padding: 13px 0;
+        border-bottom: 1px solid var(--beneficiaries-primary-0-1);
+        border-radius: 3px;
+        display: flex;
+        gap: 4px;
+        flex-direction: column;
+        width: 100%;
+        &__email,
+        &__uid {
+            color: white;
+            font-size: var(--fs-component);
+            font-family: Poppins;
+            font-weight: 600;
+            line-height: 17.71px;
+            word-wrap: break-word;
+        }
+        &__date {
+            color: #868e9b;
+            font-size: 12px;
+            font-family: Poppins;
+            font-weight: 400;
+            line-height: 15.18px;
+            word-wrap: break-word;
+        }
+        &__lable {
+            color: var(--customization-text-contrast-color);
+        }
+        &__row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: var(--fs-text);
+            color: var(--customization-text-contrast-color);
+        }
+    }
+    & > &__pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        list-style: none;
+        padding: 0;
+        font-size: var(--fs-text);
+    }
+    &__active {
+        background-color: var(--primary);
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 100vh;
+        color: black;
+        font-weight: bold;
+    }
+}

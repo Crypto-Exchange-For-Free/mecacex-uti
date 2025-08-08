@@ -1,0 +1,84 @@
+#udon-market__pagination {
+	--li-bg-color: rgba(32, 34, 43, 1);
+	--li-border-color: rgba(35, 37, 48, 1);
+	--li-font-color: rgba(195, 195, 195, 1);
+	--active-li-font-color: rgba(32, 34, 43, 1);
+
+	padding: 40px 0 20px 0;
+	width: 100%;
+
+	.pagination {
+		display: inline-block;
+		margin-bottom: 0;
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+
+	.pagination li {
+		background-color: var(--li-bg-color);
+		border: 1px solid var(--li-border-color);
+		border-radius: 50%;
+		color: var(--li-font-color);
+		cursor: pointer;
+		display: inline-block;
+		font-size: 1.2rem;
+		height: 32px;
+		margin: 0 5px;
+		outline: none;
+		outline-style: initial;
+		text-align: center;
+		width: 32px;
+
+		a {
+			padding: 4px 4px 4px 6px;
+		}
+	}
+
+	.next,
+	.previous {
+		background-color: transparent !important;
+		border-color: transparent !important;
+		color: #848e9c !important;
+		font-size: 1.4rem !important;
+		padding: 4px;
+	}
+
+	.active {
+		background-color: var(--main-color) !important;
+		color: var(--active-li-font-color) !important;
+	}
+
+	.disabled {
+		cursor: default;
+	}
+}
+
+.market-table {
+    &__table {
+        tbody {
+            &::before {
+                content: "";
+                height: 1px;
+            }
+
+            tr {
+                transition: 0.3s ease;
+
+                &:hover {
+                    transform: translate(1px, -1px);
+                    background-color: rgba(255, 255, 255, 0.05);
+
+                    td {
+                        &:first-child {
+                            border-radius: 8px 0 0 8px;
+                        }
+
+                        &:last-child {
+                            border-radius: 0 8px 8px 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

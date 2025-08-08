@@ -1,0 +1,27 @@
+.expert-card {
+    --card-width: 44vw;
+
+    margin: 0 1vw;
+    text-align: center;
+    width: var(--card-width);
+
+    &__avatar {
+        border-radius: 8px;
+        height: calc(var(--card-width) * 1.2);
+        margin: auto;
+        object-fit: cover;
+        width: calc(var(--card-width) - 8px);
+    }
+
+    &__name {
+        color: var(--system-text-white-color);
+        font-size: 4vw;
+        font-weight: 400;
+        margin-top: 6px;
+    }
+
+    &__role {
+        color: #6d737a;
+        font-size: 3vw;
+    }
+}

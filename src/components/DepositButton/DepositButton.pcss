@@ -1,0 +1,25 @@
+.DepositLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: 'Poppins', sans-serif;
+    padding: 3px 9px;
+    border-radius: 20px;
+    line-height: 17.71px;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--fs-component);
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+
+    &:hover {
+        background-color: var(--amount-info-bg-color);
+        color: white;
+        border-color: var(--amount-info-bg-color);
+    }
+
+    & > svg {
+        width: 20px;
+    }
+}

@@ -1,0 +1,47 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+{
+    "httpStatusCode": 200,
+    "data": {
+        "tokens": [
+            {
+                "id": 9,
+                "currencyId": "btc",
+                "title": "Bitcoin",
+                "information": "Bitcoin (BTC) is the first and most widely recognized cryptocurrency. It was created in 2008 by an anonymous entity known as Satoshi Nakamoto and launched in January 2009. Bitcoin operates on a decentralized peer-to-peer network, eliminating the need for intermediaries like banks in financial transactions.",
+                "officialWebsite": "https://bitcoin.org/",
+                "releaseDate": "2009-01-01T21:22:13.000Z",
+                "maximumSupply": 21000000,
+                "createdAt": "2024-10-11T21:23:35.000Z",
+                "updatedAt": "2024-10-11T21:23:35.000Z",
+                "position": 1,
+                "blockchainType": "mainnet",
+                "blockchainExplorerDisplay": "Blockchain explorer",
+                "blockchainExplorerUrl": "https://bitcoin.org/"
+            },
+            {
+                "id": 12,
+                "currencyId": "eth",
+                "title": "Ethereum",
+                "information": "Ethereum is a decentralized, open-source blockchain platform that enables developers to build and deploy decentralized applications (dApps) and smart contracts. Launched in 2015 by Vitalik Buterin, Ethereum has since become one of the most widely used blockchains in the world, with its native cryptocurrency Ether (ETH) serving as the fuel for transactions and computations within the network.",
+                "officialWebsite": "https://www.ethereum.org/",
+                "releaseDate": "2015-01-01T11:14:05.000Z",
+                "maximumSupply": 1000000000,
+                "createdAt": "2024-10-12T11:14:54.000Z",
+                "updatedAt": "2024-10-12T11:14:54.000Z",
+                "position": 3,
+                "blockchainType": "mainnet",
+                "blockchainExplorerDisplay": "Blockchain explorer",
+                "blockchainExplorerUrl": "https://www.ethereum.org/"
+            }
+        ],
+        "page": 1,
+        "totalItemCount": 2,
+        "totalPageCount": 1
+    }
+}

@@ -1,0 +1,76 @@
+:root {
+	--primary: #3acc8a;
+}
+html.theme-dark .group-wWM3zP_M- {
+	background-color: transparent;
+}
+
+.isActive-2mI1-NUL- .icon-1Y-3MM9F- {
+	color: var(--primary) !important;
+}
+html.theme-dark .button-2ioYhFEY-.isInteractive-20uLObIc-.isActive-22S-lGpa- {
+	color: var(--primary);
+}
+html.theme-dark .button-2ioYhFEY-.isInteractive-20uLObIc-.isActive-22S-lGpa-:hover {
+	color: var(--primary);
+}
+.chart-controls-bar .chart-controls-bar {
+	background-color: transparent !important;
+}
+
+body,
+.chart-controls-bar,
+#footer-chart-panel {
+	background-color: transparent !important;
+}
+html.theme-dark .drawingToolbar-U3_QXRof- {
+	background-color: transparent !important;
+}
+html.theme-dark .group-2JyOhh7Z- {
+	background-color: inherit !important;
+}
+
+/* body
+	> div.js-rootresizer__contents
+	> div.layout__area--center
+	> div.chart-container.active
+	> div.chart-container-border
+	> div.chart-widget.chart-widget--themed-dark
+	> table
+	> tr:nth-child(1)
+	> td.chart-markup-table.pane
+	> div
+	> canvas:nth-child(2) {
+	background-color: #1b1c22;
+} */
+/* body
+	> div.js-rootresizer__contents
+	> div.layout__area--center
+	> div.chart-container.active
+	> div.chart-container-border
+	> div.chart-widget.chart-widget--themed-dark
+	> table
+	> tr:nth-child(1)
+	> td:nth-child(3)
+	> div
+	> canvas:nth-child(2) {
+	background-color: #1b1c22;
+} */
+/* body
+	> div.js-rootresizer__contents
+	> div.layout__area--center
+	> div.chart-container.active
+	> div.chart-container-border
+	> div.chart-widget.chart-widget--themed-dark
+	> table
+	> tr:nth-child(3)
+	> td.chart-markup-table.time-axis
+	> div
+	> canvas:nth-child(2) {
+	background-color: #1b1c22;
+} */
+html.theme-dark .item-2xPVYue0-.isActive-2j-GhQs_-,
+html.theme-dark .item-2xPVYue0-.isActive-2j-GhQs_-:active {
+	background-color: var(--primary) !important;
+	color: white;
+}

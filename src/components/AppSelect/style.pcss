@@ -1,0 +1,35 @@
+.app-select {
+    --select-background-color: rgba(32, 34, 43, 1);
+    --select-font-color: rgba(109, 112, 126, 1);
+    &.ant-select-single {
+        background-color: var(--select-background-color) !important;
+        border: none;
+        color: var(--select-font-color);
+        display: block;
+        font-size: 1rem;
+        font-weight: 400;
+        line-height: 1.5;
+        margin-right: 10px;
+        outline: none;
+        min-width: fit-content;
+        & .ant-select-selector {
+            border-radius: 5px;
+
+            .ant-select-selection-placeholder {
+                pointer-events: unset;
+            }
+        }
+
+        .ant-select-selection-item {
+            color: var(--white);
+        }
+    }
+}
+.ant-select-focused:not(.ant-select-disabled).ant-select:not(.ant-select-customize-input)
+    .ant-select-selector {
+    border-color: var(--primary-color);
+}
+
+.ant-select:not(.ant-select-disabled):hover .ant-select-selector {
+    border-color: rgba(var(--rgb-primary-color), 0.5);
+}

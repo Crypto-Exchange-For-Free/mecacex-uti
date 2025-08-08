@@ -1,0 +1,43 @@
+#withdraw-screen {
+	--border-color: rgba(35, 37, 48, 1);
+
+	color: #fff;
+	display: flex;
+	position: relative;
+	overflow: hidden;
+
+	.withdraw-wrapper {
+		flex-grow: 1;
+
+		.withdraw__title {
+			font-size: var(--fs-title);
+			font-weight: 900;
+			margin: 10px 0 24px 20px;
+		}
+	}
+
+	.withdraw-container {
+		background: var(--body-background-color);
+		border: var(--border-color) 1px solid;
+		min-height: 800px;
+
+		&__address {
+			width: 100%;
+		}
+
+		&__wallet-step-column {
+			display: inline-block;
+		}
+	}
+
+	.withdraw-history .td-pg-wallet table thead tr th {
+		background: var(--profile-header-background-color);
+		padding-bottom: 5px;
+		padding-top: 5px;
+	}
+
+	.approve-title {
+		color: var(--primary);
+		font-weight: bold;
+	}
+}

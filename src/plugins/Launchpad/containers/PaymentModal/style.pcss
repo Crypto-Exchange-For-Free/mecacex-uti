@@ -1,0 +1,138 @@
+.payment-modal {
+    border-radius: 12px;
+    padding: 0px 10px 10px 10px;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 500px;
+
+    &__header {
+        font-size: 24px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 16px;
+        color: #fff;
+    }
+
+    &__body {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    &__group {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px;
+        font-size: 16px;
+
+        img {
+            height: 24px;
+            width: 24px;
+            overflow: hidden;
+            border-radius: 100%;
+        }
+
+        &__lable {
+            font-weight: 400;
+            font-size: 14px;
+            color: #868e9b;
+        }
+
+        &__value {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            color: #fff;
+            font-weight: bold;
+
+            &--hightline {
+                color: #ff9500;
+                font-size: 18px;
+                font-weight: 600;
+            }
+        }
+
+        &:nth-child(3) {
+            border-bottom: 1px solid #555;
+        }
+
+        &:nth-child(4) {
+            background-color: var(--bids-level-1);
+            border-radius: 4px;
+            color: var(--primary);
+        }
+    }
+
+    &__details {
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        color: #28a745;
+    }
+
+    &__agreement {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--primary);
+        margin: 20px 10px;
+        input {
+            cursor: pointer;
+        }
+
+        label {
+            cursor: pointer;
+            margin: 0;
+        }
+    }
+
+    &__button {
+        border-radius: 40px;
+        padding: 10px 24px;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 150%;
+        text-align: center;
+        color: #fff;
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        background-color: #3acc8a;
+        border: none;
+        outline: none;
+        cursor: pointer;
+
+        &--mt{
+            margin-top: 10px;
+        }
+
+        &:disabled {
+            background: #555;
+            cursor: not-allowed;
+        }
+    }
+
+    &__loading {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        animation: fadeIn 0.5s ease-in-out;
+        padding: 8px 12px;
+        border-radius: 4px;
+        font-size: 12px;
+        width: max-content;
+        margin: 0 auto;
+
+        .loading-label {
+            margin-right: 10px;
+            animation: slideIn 0.5s ease-in-out;
+        }
+
+        &--payment {
+            color: var(--primary);
+        }
+    }
+}

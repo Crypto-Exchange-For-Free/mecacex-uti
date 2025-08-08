@@ -1,0 +1,28 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+[
+	{
+		"competition_id": "1",
+		"rank": "1",
+		"prize": "10000"
+	},
+	{
+		"competition_id": "1",
+		"rank": "2",
+		"prize": "10000"
+	},
+	{
+		"competition_id": "1",
+		"rank": "3",
+		"prize": "10000"
+	},{
+		"competition_id": "1",
+		"rank": "4",
+		"prize": "10000"
+	}
+]

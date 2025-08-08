@@ -1,0 +1,3 @@
+export const COMPETITION_AWARDS_EARN_FETCH = 'competition/AWARDS_EARN_FETCH';
+export const COMPETITION_AWARDS_EARN_DATA = 'competition/AWARDS_EARN_DATA';
+export const COMPETITION_AWARDS_EARN_ERROR = 'competition/AWARDS_EARN_ERROR';

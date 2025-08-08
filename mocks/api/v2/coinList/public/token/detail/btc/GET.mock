@@ -1,0 +1,45 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+{
+    "httpStatusCode": 200,
+    "data": {
+        "id": 11,
+        "currencyId": "btc",
+        "title": "Bitcoin",
+        "information": "Bitcoin (BTC) is the first and most widely recognized cryptocurrency. It was created in 2008 by an anonymous entity known as Satoshi Nakamoto and launched in January 2009. Bitcoin operates on a decentralized peer-to-peer network, eliminating the need for intermediaries like banks in financial transactions.",
+        "officialWebsite": "https://bitcoin.org/",
+        "releaseDate": "2009-01-01T21:22:13.000Z",
+        "maximumSupply": 21000000,
+        "createdAt": "2024-10-11T21:23:35.000Z",
+        "updatedAt": "2024-10-11T21:23:35.000Z",
+        "position": 2,
+        "blockchainType": null,
+        "blockchainExplorerDisplay": null,
+        "blockchainExplorerUrl": null,
+        "tokenSocials": [
+            {
+                "id": 1,
+                "tokenId": 11,
+                "url": "https://bitcoin.org/",
+                "socialType": "reddit"
+            },
+            {
+                "id": 2,
+                "tokenId": 11,
+                "url": "https://bitcoin.org/",
+                "socialType": "twitter"
+            },
+            {
+                "id": 3,
+                "tokenId": 11,
+                "url": "https://bitcoin.org/",
+                "socialType": "telegram"
+            }
+        ]
+    }
+}

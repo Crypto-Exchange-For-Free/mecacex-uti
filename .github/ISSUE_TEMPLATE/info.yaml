@@ -1,0 +1,13 @@
+name: New Feature or Enhancement
+description: Request for additional information related to Exchange
+labels: ['enhance']
+
+body:
+    - type: textarea
+      id: info-request
+      attributes:
+          label: Information about
+          placeholder: |
+              Please Detail Feature Here
+      validations:
+          required: true

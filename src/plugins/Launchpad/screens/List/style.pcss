@@ -1,0 +1,61 @@
+.launchpad {
+    --white-breadcrumb: #f2f4f6;
+    --defaudt-breadcrumb: #868e9b;
+
+    max-width: calc(1172px - 10px);
+    padding: 0 10px;
+    margin: 0 auto;
+
+    &__container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    &__history {
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 150%;
+        text-decoration: underline;
+        text-decoration-skip-ink: none;
+        text-align: center;
+        color: #3acc8a;
+    }
+
+    &__breadcrumb {
+        display: flex;
+        align-items: center;
+        margin-top: 35px;
+
+        &-link {
+            color: var(--defaudt-breadcrumb);
+            text-decoration: none;
+            cursor: pointer;
+            &:hover {
+                color: var(--white-breadcrumb);
+                text-decoration: none;
+            }
+        }
+
+        &-title {
+            color: var(--white-breadcrumb);
+        }
+
+        &-separator {
+            margin: 0 0.5rem;
+        }
+    }
+
+    &__title {
+        padding: 30px 0;
+        color: rgb(var(--rgb-text-white));
+        font-size: var(--fs-title-large);
+        font-weight: var(--font-weight-bold);
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+}

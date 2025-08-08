@@ -1,0 +1,43 @@
+.mobile-personal-verify {
+    --input-border-color: #42474f;
+    --input-bg-color: #20222b;
+    min-height: 85vh;
+    position: relative;
+	padding: 20px 0;
+    &__bottom {
+        &__button {
+            &__enabled,
+            &__disabled {
+                background: var(--main-color);
+                border: navajowhite;
+                border-radius: 30px;
+                color: #fff;
+                outline: none;
+                padding: 10px 60px;
+                position: absolute;
+                bottom: 0;
+                right: 1.5em;
+                width: 90%;
+                margin-bottom: 50px;
+            }
+
+            &__disabled {
+                background: var(--button-primary-cta-background-color-disabled);
+                cursor: not-allowed;
+                color: #677185;
+            }
+            &__enabled {
+                background: var(--main-color);
+                cursor: pointer;
+            }
+        }
+    }
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus {
+        border: 1px solid var(--input-border-color);
+        -webkit-box-shadow: 0 0 0 1000px var(--input-bg-color) inset;
+        -webkit-text-fill-color: var(--input-text-color);
+        transition: background-color 5000s ease-in-out 0s;
+    }
+}

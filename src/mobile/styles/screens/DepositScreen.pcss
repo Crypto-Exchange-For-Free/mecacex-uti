@@ -1,0 +1,389 @@
+.td-mobile-screen-deposit {
+	--input-button-bg-color: rgba(35, 37, 48, 1);
+	--copyable-text-field-background: rgba(51, 55, 69, 1);
+	--copyable-text-field-font-color: rgba(134, 142, 155, 1);
+
+	padding: 0 var(--mobile-main-padding-size);
+	padding-bottom: 3em;
+
+	&__header {
+		align-items: center;
+		background-color: transparent;
+		box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+		display: flex;
+		height: 3.75em;
+		left: 0;
+		padding: 1em;
+		top: 0;
+		width: 100%;
+		z-index: 9999;
+
+		&__back,
+		&__close {
+			cursor: pointer;
+		}
+
+		&__title {
+			color: var(--system-text-white-color);
+			font-size: var(--fs-title);
+			font-weight: 600;
+			margin: 0 0 0 24px;
+			text-align: left;
+		}
+	}
+
+	&__body {
+		background: var(--body-background-color);
+		border: 1px solid var(--border-color);
+		border-radius: 20px;
+		box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+		min-height: 50vh;
+		min-height: 540px;
+		padding: 0.5em var(--mobile-main-padding-size);
+		position: relative;
+
+		&__container {
+			display: flex;
+
+            .wallet-step-column{
+                &__item {
+                    &:not(&:first-child) {
+                        margin-top: 99px;
+                    }
+                }
+            }
+
+			.deposit-step-title {
+				font-size: var(--fs-component);
+			}
+
+			.wallet-step-column {
+				margin: 1.625em 0.625em 0 1em;
+
+				img {
+					transform: translateY(-0.5px);
+				}
+			}
+
+            #mobile-deposit-info {
+                .coin-modal__header__title {
+                    font-size: var(--fs-subtitle);
+                    font-weight: 600;
+                    color: var(--system-text-white-color);
+                }
+            }
+
+			.deposit-info {
+				&__wrapper {
+					display: none;
+				}
+
+				&__search-coin {
+					.deposit-step-title {
+						color: var(--system-text-white-color);
+					}
+
+					.wallet-select-currency-info {
+						font-size: var(--fs-component);
+					}
+				}
+			}
+
+			&__network {
+				margin-top: 40px;
+
+				.deposit-step-title {
+					color: var(--system-text-white-color);
+					margin-left: 0;
+				}
+
+				.deposit-address__select-container {
+					width: 100%;
+                    z-index: 15;
+				}
+
+				.cr-deposit-crypto__create-btn {
+					> button {
+						background: var(--main-color);
+						border-radius: 100px;
+						color: var(--system-text-white-color);
+						font-size: var(--fs-text);
+						font-weight: 600;
+						padding: 8px 16px;
+					}
+				}
+
+				#mobile-deposit-address {
+					position: relative;
+
+					.react-dropdown {
+						margin-bottom: 38px;
+					}
+
+					.react-tabs__loading {
+						height: calc(100% + 60px);
+						position: absolute;
+						text-align: center;
+						top: -72px;
+						width: 100%;
+						z-index: 999;
+					}
+
+					.blur-disabled {
+						align-items: center;
+						display: flex;
+						flex-direction: column;
+						margin-top: 0;
+						text-align: center;
+
+						svg {
+							display: block;
+						}
+					}
+
+					.cr-deposit-crypto {
+						position: relative;
+
+						&__address {
+							border: none;
+							padding: 0;
+
+							&__label {
+								font-size: var(--fs-text);
+							}
+
+							.cr-deposit-crypto__copyable {
+								margin-top: calc(var(--gap) * 2);
+							}
+
+							.cr-copyable-text-field {
+								&__area {
+									background-color: var(--copyable-text-field-background);
+									border: none;
+									border-radius: 8px;
+									color: var(--copyable-text-field-font-color);
+									font-size: var(--fs-text);
+									font-weight: 500;
+									outline: none;
+									padding: 12px 88px 12px 14px;
+									resize: none;
+									width: 100%;
+								}
+
+								.input-group-append {
+									height: 0;
+
+									button {
+										display: none;
+									}
+								}
+							}
+						}
+
+						&__address-utility {
+							position: absolute;
+							right: 5px;
+							top: 2.65rem;
+
+							&__buttons {
+								display: flex;
+								position: absolute;
+								right: 0;
+							}
+
+							&__wrapper {
+								background-color: var(--input-button-bg-color);
+								border-radius: 100px;
+								display: inline-block;
+								margin-left: 10px;
+								padding: 0.375em 0.5em;
+								width: 100%;
+								width: fit-content;
+
+								&--copy {
+									padding: 0.25em 0.25em;
+								}
+							}
+
+							&__qr-code {
+								&__data {
+									background: transparent;
+									margin-top: 42px;
+									width: fit-content;
+
+									.qr-code {
+										background: white;
+										padding: 6px;
+										position: absolute;
+										right: 0;
+										width: fit-content;
+										z-index: 1000;
+
+										&::before {
+											background: white;
+											content: "";
+											height: 8px;
+											left: auto;
+											position: absolute;
+											right: 12px;
+											top: -4px;
+											transform: rotate(45deg);
+											width: 8px;
+										}
+									}
+								}
+							}
+						}
+
+						.custom-input {
+							width: 100%;
+
+							input {
+								background-color: rgba(51, 55, 69, 1) !important;
+								color: var(--system-text-grey-color);
+								padding-right: 25%;
+								width: 100%;
+							}
+						}
+					}
+
+                    .coin-modal__header__title {
+                        font-size: var(--fs-subtitle);
+                        font-weight: 600;
+                        color: var(--system-text-white-color);
+                    }
+
+					.content {
+						.pg-wallet__enable-2fa-message {
+							font-size: var(--fs-text);
+						}
+
+						.pg-wallet__enable-2fa-button {
+							background: var(--primary);
+							border-radius: 23.5px;
+							font-size: var(--fs-component);
+							font-weight: 600;
+						}
+
+						.wallet-deposit-body {
+							.deposit-address-note {
+								font-size: var(--fs-text);
+							}
+						}
+					}
+				}
+			}
+		}
+
+		&__form {
+			.tab-body {
+				background: var(--body-background-color);
+
+				.deposit-address {
+					&__title {
+						color: var(--muted-background-color);
+						font-size: var(--fs-text);
+						line-height: 16px;
+					}
+
+					&__text {
+						background-color: transparent;
+						border: none;
+						-webkit-box-orient: vertical;
+						color: #fff;
+						display: -webkit-box;
+						font-size: var(--fs-text);
+						font-weight: 600;
+						-webkit-line-clamp: 1;
+						line-height: 16px;
+						outline: none;
+						overflow: hidden;
+						width: 100%;
+					}
+
+					&__copy-btn {
+						background: var(--main-color);
+						border: none;
+						border-radius: var(--mobile-border-radius-round);
+						color: #fff;
+						font-size: var(--fs-component);
+						font-weight: 600;
+						line-height: 19px;
+						outline: none;
+						padding: 0.5em 1.5em;
+					}
+				}
+			}
+
+			.deposit-disabled {
+				align-items: center;
+				-webkit-backdrop-filter: blur(30px);
+				backdrop-filter: blur(30px);
+				background: var(--body-background-color-level-8);
+				color: #fff;
+				display: grid;
+				font-size: var(--fs-component);
+				height: 100%;
+				left: 0;
+				min-height: 300px;
+				place-items: center;
+				position: absolute;
+				right: 0;
+				text-align: center;
+				top: 0;
+				width: 100%;
+				z-index: 99;
+			}
+		}
+
+		&__title {
+			color: #fff;
+			margin-top: 1em;
+		}
+	}
+
+	&__notes {
+		&__header {
+			font-size: var(--fs-component);
+		}
+
+		&__body {
+			p {
+				color: #fff;
+				font-size: var(--fs-text);
+				font-weight: 600;
+				line-height: 16px;
+			}
+		}
+	}
+
+    .deposit-info-tip {
+        min-height: 0;
+
+        > div {
+            padding: 4px;
+        }
+
+        &__title {
+            font-size: var(--fs-component);
+            font-weight: 600;
+            color: var(--system-text-white-color);
+        }
+
+        &__list {
+            &__item {
+                margin-top: 4px;
+                display: flex;
+                justify-content: space-between;
+
+                &__value {
+                    color: var(--main-color);
+
+                    &__unit {
+                        color: var(--system-text-white-color);
+                    }
+                }
+            }
+        }
+    }
+}

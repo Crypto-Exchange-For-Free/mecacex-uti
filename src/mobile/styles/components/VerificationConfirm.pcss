@@ -1,0 +1,94 @@
+.mobile-verification-confirm {
+    h2 {
+        text-align: left;
+        font-size: var(--fs-title);
+        color: var(--main-color);
+        margin-top: 16px;
+    }
+
+    &__body {
+        margin-top: 2rem;
+        padding: 0 1rem;
+        padding-bottom: 1rem;
+        &___info-item {
+            background: var(--body-background-color);
+            border: 1px solid #232530;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin-bottom: 20px !important;
+        }
+        div {
+            flex-direction: column;
+            margin-bottom: 4px;
+        }
+        p {
+            font-size: var(--fs-subtitle);
+            color: var(--system-text-white-color);
+        }
+        h5 {
+            color: #868e9b;
+            font-size: var(--fs-component);
+            span {
+                color: white;
+            }
+        }
+
+        &__heading {
+            color: var(--main-color);
+            font-size: var(--fs-subtitle);
+            text-align: center;
+            margin-top: 14px;
+        }
+
+        &__desc {
+            color: #ffff;
+            font-size: 14px;
+            margin-top: 6px;
+            text-align: center;
+            font-weight: 300;
+        }
+
+        button {
+            background: var(--main-color);
+            border: navajowhite;
+            border-radius: 30px;
+            color: #fff;
+            cursor: pointer;
+            margin-top: 1rem;
+            outline: none;
+            width: 100%;
+            height: 41px;
+            font-size: var(--fs-subtitle);
+        }
+    }
+    &__modal-body {
+        &--success {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            p {
+                font-size: var(--fs-title);
+                color: var(--system-text-white-color);
+            }
+        }
+        &--success,
+        &--failed {
+            button {
+                width: 90%;
+                margin-top: 14px;
+                border-radius: 20px;
+                background-color: var(--main-color);
+                color: var(--system-text-white-color);
+                font-size: var(--fs-subtitle);
+                height: 40px;
+                border: none;
+            }
+        }
+    }
+}
+.kyc-confirm-modal {
+    .new__modal-header {
+        display: none;
+    }
+}

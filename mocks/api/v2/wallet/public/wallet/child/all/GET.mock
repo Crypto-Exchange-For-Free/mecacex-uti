@@ -1,0 +1,45 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+
+[
+  {
+    "id": "eth-bep20",
+    "parent_id": "eth",
+    "blockchain_key": "bsc-main"
+  },
+  {
+    "id": "usdt-bep20",
+    "parent_id": "usdt",
+    "blockchain_key": "bsc-main"
+  },
+  {
+    "id": "usdt-trc20",
+    "parent_id": "usdt",
+    "blockchain_key": "trx-main"
+  },
+  {
+    "id": "busd-bep20",
+    "parent_id": "busd",
+    "blockchain_key": "bsc-main"
+  },
+  {
+    "id": "usdc-bep20",
+    "parent_id": "usdc",
+    "blockchain_key": "bsc-main"
+  },
+  {
+    "id": "tusd-bep20",
+    "parent_id": "tusd",
+    "blockchain_key": "bsc-main"
+  },
+  {
+    "id": "ada-bep20",
+    "parent_id": "ada",
+    "blockchain_key": "bsc-main"
+  }
+]

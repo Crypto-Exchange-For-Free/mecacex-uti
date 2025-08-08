@@ -1,0 +1,25 @@
+HTTP/2 200
+Content-Type: application/json; charset=utf-8
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, POST, DELETE, PUT, PATCH, OPTIONS, HEAD
+Access-Control-Max-Age: 3600
+Access-Control-Allow-Credentials: true
+
+[
+	
+{
+	"id":1,
+	"status":"ended",
+	"currency_id":"usdt",
+	"type":"trade",
+	"currency_image":"https://s2.coinmarketcap.com/static/img/coins/200x200/825.png",
+	"total_prize": "500",
+	"market_ids": "btc/usdt",
+	"next_update":"2001-01-01",
+	"start_date":"2001-01-01",
+	"end_date":"2001-01-01",
+	"limit_display": 13,
+	"min_value":"1000"
+}
+]
+

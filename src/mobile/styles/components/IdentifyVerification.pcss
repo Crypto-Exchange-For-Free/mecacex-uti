@@ -1,0 +1,134 @@
+.mobile-identify-verification {
+    .form-group {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 2rem;
+
+        .form-control {
+            background: var(--input-bg-color);
+            border: 1px solid var(--input-border-color);
+            border-radius: 8px;
+            &:focus-visible {
+                border: 1px solid var(--main-color);
+            }
+        }
+    }
+
+    &__form {
+        h2 {
+            color: var(--main-color);
+            font-size: var(--fs-title);
+            margin-bottom: 0 !important;
+            margin-top: 16px;
+        }
+
+        h4 {
+            color: #fff;
+            font-size: var(--fs-subtitle);
+            margin-bottom: 16px !important;
+            margin-top: 10px;
+            font-weight: 400;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 2rem;
+
+            &__selected {
+                background: var(--body-background-color);
+                border: 1px solid;
+                border-radius: 30px;
+                color: #ffff;
+                height: 45px;
+                padding: 0 20px;
+
+                #country {
+                    align-items: center;
+                    background: var(--header-background-color);
+                    border: navajowhite;
+                    color: #ffff;
+                    display: flex;
+                    justify-content: center;
+                    margin-top: 12px;
+                    width: 100%;
+
+                    &:focus-visible {
+                        outline: none;
+                    }
+                }
+            }
+        }
+    }
+
+    &__sub-title {
+        color: #ffff;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 24px;
+    }
+
+    &__content {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 20px;
+        margin-bottom: 26px;
+    }
+
+    &__action {
+        margin-top: 6rem;
+
+        .btn__anebled {
+            background: var(--main-color);
+            border: navajowhite;
+            border-radius: 30px;
+            color: #fff;
+            cursor: pointer;
+            outline: none;
+            padding: 12px 60px;
+        }
+
+        .btn_disabled {
+            background: var(--button-primary-cta-background-color-disabled);
+            border: navajowhite;
+            border: none;
+            border-radius: 30px;
+
+            /* color: var(--button-primary-cta-text-color-disabled); */
+            cursor: not-allowed;
+            outline: none;
+            padding: 12px 60px;
+        }
+    }
+
+    &__document-photo-type {
+        .document-photo-type__group {
+            align-items: center;
+            background: var(--input-bg-color);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            height: 60px;
+            padding: 0 10px;
+            &.passport__actived, &.driver__actived, &.identify__actived{
+                border: 1px solid var(--main-color);
+            }
+            .passport__actived,  .driver__actived,  .identify__actived  {
+                color: var(--main-color);
+                fill: var(--main-color);
+            }
+
+            &__name {
+                align-items: center;
+                display: flex;
+                flex-direction: row;
+
+                p {
+                    margin-bottom: 0 !important;
+                }
+            }
+        }
+    }
+}

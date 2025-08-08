@@ -1,0 +1,31 @@
+.table-dark {
+	background-color: var(--body-background-color);
+	border-color: var(--header-background-color);
+
+	tr,
+	th {
+		background-color: var(--body-background-color);
+		border-color: var(--header-background-color);
+
+		td,
+		th {
+			background-color: var(--body-background-color);
+			border-color: var(--header-background-color);
+		}
+	}
+}
+
+.background-image-animation {
+	animation: animatedBackground 10s linear infinite alternate;
+	background-position: 0 0;
+}
+
+@keyframes animatedBackground {
+	from {
+		background-position: 50% 22%;
+	}
+
+	to {
+		background-position: 100% 22%;
+	}
+}
